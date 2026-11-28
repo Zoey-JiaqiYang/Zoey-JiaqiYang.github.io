@@ -8425,5 +8425,217 @@
         ]
       }
     ]
+  },
+  {
+    "id": "sea-critters",
+    "added": "2026-11-29",
+    "name": "海洋与小动物",
+    "icon": "🐳",
+    "prompt": "这个叫什么？",
+    "items": [
+      {
+        "emoji": "🦘",
+        "w": "roo",
+        "ph": "/ruː/",
+        "pos": "n.",
+        "zh": "袋鼠（澳洲口语）",
+        "ex": "Watch out for roos on the road at dusk.",
+        "tip": "kangaroo 的简称；joey 是小袋鼠",
+        "accept": [
+          "roo",
+          "kangaroo",
+          "joey"
+        ],
+        "near": [
+          "seal"
+        ]
+      },
+      {
+        "emoji": "🐋",
+        "w": "whale watching",
+        "ph": "/ˈweɪl ˌwɒtʃɪŋ/",
+        "pos": "n.",
+        "zh": "观鲸",
+        "ex": "We went whale watching off Hervey Bay.",
+        "tip": "澳洲每年 6–11 月是观鲸季",
+        "accept": [
+          "whale watching",
+          "whale",
+          "whales"
+        ],
+        "near": [
+          "dolphin"
+        ]
+      },
+      {
+        "emoji": "🐬",
+        "w": "dolphin",
+        "ph": "/ˈdɒlfɪn/",
+        "pos": "n.",
+        "zh": "海豚",
+        "ex": "A pod of dolphins swam right past the surfers.",
+        "tip": "pod = 一群（鲸/海豚）",
+        "accept": [
+          "dolphin",
+          "dolphins",
+          "pod of dolphins"
+        ],
+        "near": [
+          "whale watching"
+        ]
+      },
+      {
+        "emoji": "🦀",
+        "w": "crab",
+        "ph": "/kræb/",
+        "pos": "n.",
+        "zh": "螃蟹",
+        "ex": "We had chilli crab at the fish market.",
+        "tip": "mud crab 青蟹；crabby 脾气差的",
+        "accept": [
+          "crab",
+          "crabs",
+          "mud crab"
+        ],
+        "near": [
+          "crayfish"
+        ]
+      },
+      {
+        "emoji": "🦞",
+        "w": "crayfish",
+        "ph": "/ˈkreɪfɪʃ/",
+        "pos": "n.",
+        "zh": "龙虾（澳洲叫法）",
+        "ex": "Crayfish are pricey around Christmas.",
+        "tip": "澳洲说 crayfish / cray，美国说 lobster",
+        "accept": [
+          "crayfish",
+          "lobster",
+          "cray",
+          "rock lobster"
+        ],
+        "near": [
+          "crab"
+        ]
+      },
+      {
+        "emoji": "🪼",
+        "w": "bluebottle",
+        "ph": "/ˈbluːbɒtl/",
+        "pos": "n.",
+        "zh": "僧帽水母（澳洲海滩常见）",
+        "ex": "I got stung by a bluebottle at Bondi.",
+        "tip": "被蛰用热水冲；jellyfish 是水母统称",
+        "accept": [
+          "bluebottle",
+          "jellyfish",
+          "stinger"
+        ],
+        "near": [
+          "octopus"
+        ]
+      },
+      {
+        "emoji": "🐙",
+        "w": "octopus",
+        "ph": "/ˈɒktəpəs/",
+        "pos": "n.",
+        "zh": "章鱼",
+        "ex": "Grilled octopus is my favourite tapas.",
+        "tip": "复数 octopuses",
+        "accept": [
+          "octopus",
+          "octopuses"
+        ],
+        "near": [
+          "calamari"
+        ]
+      },
+      {
+        "emoji": "🦑",
+        "w": "calamari",
+        "ph": "/ˌkæləˈmɑːri/",
+        "pos": "n.",
+        "zh": "鱿鱼（作为菜）",
+        "ex": "Salt and pepper calamari is a pub classic.",
+        "tip": "活的叫 squid，做成菜常叫 calamari",
+        "accept": [
+          "calamari",
+          "squid"
+        ],
+        "near": [
+          "octopus"
+        ]
+      },
+      {
+        "emoji": "🦭",
+        "w": "seal",
+        "ph": "/siːl/",
+        "pos": "n.",
+        "zh": "海豹",
+        "ex": "We saw seals sunbaking on the rocks.",
+        "tip": "sunbake 晒太阳（澳洲说法），美国说 sunbathe",
+        "accept": [
+          "seal",
+          "seals",
+          "sea lion"
+        ],
+        "near": [
+          "dolphin"
+        ]
+      },
+      {
+        "emoji": "🐸",
+        "w": "frog",
+        "ph": "/frɒɡ/",
+        "pos": "n.",
+        "zh": "青蛙",
+        "ex": "The frogs are so loud after the rain.",
+        "tip": "have a frog in your throat = 嗓子哑",
+        "accept": [
+          "frog",
+          "frogs",
+          "toad"
+        ],
+        "near": [
+          "bull ant"
+        ]
+      },
+      {
+        "emoji": "🐜",
+        "w": "bull ant",
+        "ph": "/ˈbʊl ænt/",
+        "pos": "n.",
+        "zh": "斗牛犬蚁（澳洲大蚂蚁）",
+        "ex": "Don't step there — it's a bull ant nest.",
+        "tip": "澳洲特有，咬人很疼",
+        "accept": [
+          "bull ant",
+          "ant",
+          "ants",
+          "bull ants"
+        ],
+        "near": [
+          "frog"
+        ]
+      },
+      {
+        "emoji": "🦋",
+        "w": "butterfly",
+        "ph": "/ˈbʌtəflaɪ/",
+        "pos": "n.",
+        "zh": "蝴蝶",
+        "ex": "I've got butterflies in my stomach before the pitch.",
+        "tip": "have butterflies = 紧张、心里发慌",
+        "accept": [
+          "butterfly",
+          "butterflies"
+        ],
+        "near": [
+          "bluebottle"
+        ]
+      }
+    ]
   }
 ]
