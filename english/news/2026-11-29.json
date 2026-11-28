@@ -1,0 +1,210 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T01:54:33+11:00",
+  "items": [
+    {
+      "category": "markets",
+      "title_en": "Chinese stocks have their best day in about two years after Beijing pledges market support",
+      "title_zh": "国常会罕见午间发声力挺股市，A股迎来约两年来最大单日涨幅",
+      "search_zh": "国务院常务会议 国家队 稳市 中长期资金入市 A股大涨 沪指 3.7% 沪深300 科创50 11月27日",
+      "summary_en": "Chinese shares had their best day in about two years on Friday after China's cabinet, the State Council, unexpectedly promised stronger support for the stock market. In a rare midday statement, the cabinet said state-backed investors, known as the \"national team\", should play a bigger role in steadying the market, and that more long-term funds should be guided into shares. The Shanghai Composite Index closed up about 3.7% and the CSI 300 rose more than 4%, while the tech-heavy STAR 50 index jumped about 15%. According to Xinhua, it was the first time the phrase \"national team\" had appeared in an official release from a State Council meeting.",
+      "summary_zh": "周五，在中国国务院出人意料地承诺加大对股市的支持后，中国股市迎来了约两年来表现最好的一天。国务院在一份罕见的午间公告中表示，被称为“国家队”的国有背景投资者应在稳定市场方面发挥更大作用，并应引导更多中长期资金进入股市。上证综指收盘上涨约3.7%，沪深300指数涨超4%，以科技股为主的科创50指数则大涨约15%。据新华社报道，这是“国家队”一词首次出现在国务院常务会议的官方发布稿中。",
+      "why_zh": "中国股市的大涨会影响全球投资者情绪，也和澳洲的出口、矿业股等息息相关。“state-backed（国家支持的）”“tech-heavy（以科技股为主的）”是财经新闻里的常用表达。",
+      "image": "",
+      "image_credit": "",
+      "source": "Bloomberg; Reuters via Yahoo Finance; N Globe; 21st Century Business Herald (21经济网); Sohu; Sina Finance",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-27/china-s-cabinet-stresses-market-support-in-midday-release",
+      "vocab": [
+        {
+          "word": "state-backed",
+          "phonetic": "/ˌsteɪt ˈbækt/",
+          "pos": "adj.",
+          "zh": "由国家支持的，有国资背景的",
+          "example": "In a rare midday statement, the cabinet said state-backed investors, known as the \"national team\", should play a bigger role in steadying the market, and that more long-term funds should be guided into shares."
+        },
+        {
+          "word": "tech-heavy",
+          "phonetic": "/ˌtek ˈhevi/",
+          "pos": "adj.",
+          "zh": "以科技股为主的，科技成分很重的",
+          "example": "The Shanghai Composite Index closed up about 3.7% and the CSI 300 rose more than 4%, while the tech-heavy STAR 50 index jumped about 15%."
+        }
+      ],
+      "explain": {
+        "one_liner": "国务院中午突然发声要“国家队”帮忙稳股市，A股当天大涨，创下约两年来最好的单日表现。",
+        "facts": [
+          {
+            "icon": "🏛️",
+            "name": "国务院",
+            "text": "中国的内阁，这次在中午发布公告，承诺加大对股市的支持，这种午间发布很少见。"
+          },
+          {
+            "icon": "🛡️",
+            "name": "“国家队”",
+            "text": "指有国家背景的投资者，公告说要让它们在稳定市场方面发挥更大作用。"
+          },
+          {
+            "icon": "💰",
+            "name": "中长期资金",
+            "text": "公告还提出要引导更多中长期资金进入股市。"
+          },
+          {
+            "icon": "📈",
+            "name": "指数表现",
+            "text": "上证综指涨约3.7%，沪深300涨超4%，科创50大涨约15%。"
+          },
+          {
+            "icon": "📰",
+            "name": "新华社",
+            "text": "报道说这是“国家队”一词首次出现在国务院常务会议的官方发布稿中。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "国务院公告",
+            "b": "A股",
+            "type": "cause",
+            "label": "推动股市大涨"
+          },
+          {
+            "a": "国务院",
+            "b": "“国家队”",
+            "type": "good",
+            "label": "要求发挥更大稳市作用"
+          },
+          {
+            "a": "中长期资金",
+            "b": "股市",
+            "type": "good",
+            "label": "被引导进入"
+          }
+        ],
+        "points": [
+          "周五中国股市迎来约两年来最好的一天。",
+          "起因是国务院罕见地在中午发布公告，承诺加大对股市的支持。",
+          "公告要求“国家队”发挥更大稳市作用，并引导更多中长期资金入市。",
+          "科技股为主的科创50涨幅最大，约15%。"
+        ],
+        "relevance": "中国是澳洲最大的贸易伙伴，中国市场情绪变好，往往也会带动澳洲的矿业股和对华业务相关的品牌。做营销的人可以留意：股市大涨常常会让消费者“感觉更有钱”，可能影响华人客户的消费信心。另外，这件事也说明一个“时机”的道理——同样的消息，选在什么时候发布，效果可以完全不同。",
+        "phrase": {
+          "en": "shore up",
+          "zh": "支撑，稳住（市场、信心等）"
+        }
+      }
+    },
+    {
+      "category": "australia",
+      "title_en": "Giant dinosaur exhibition opens at Sydney's Australian Museum to kick off its 200th year",
+      "title_zh": "“世界最大恐龙”来悉尼了！澳大利亚博物馆恐龙大展开幕，拉开200周年庆序幕",
+      "search_zh": "澳大利亚博物馆 恐龙展 巴塔哥巨龙 Patagotitan 悉尼 200周年 阿根廷 巴塔哥尼亚 The World's Biggest Dinosaur",
+      "summary_en": "A new exhibition built around one of the largest dinosaurs ever discovered opened at the Australian Museum in Sydney on Saturday, 28 November. Its centrepiece is a full-size replica skeleton of Patagotitan mayorum, a giant dinosaur from Patagonia in Argentina that was more than 35 metres long. The exhibition, called The World's Biggest Dinosaur: Dinosaurs of Patagonia, features 13 dinosaur species in total. The opening is the first major event in a year-long programme celebrating the museum's 200th anniversary.",
+      "summary_zh": "一场以有史以来发现的最大恐龙之一为主角的新展览，于11月28日（周六）在悉尼的澳大利亚博物馆开幕。展览的核心展品是巴塔哥巨龙（Patagotitan mayorum）的等比例复制骨架，这种巨型恐龙来自阿根廷的巴塔哥尼亚地区，身长超过35米。这场名为“世界最大的恐龙：巴塔哥尼亚恐龙”的展览一共展示了13种恐龙。此次开幕是该博物馆为庆祝200周年而举办的为期一年系列活动中的第一个大型活动。",
+      "why_zh": "这是悉尼这个夏天很适合周末去看的大展，也是一个博物馆用“超级大IP”来做周年庆的好例子。“centrepiece（核心展品）”“anniversary（周年纪念）”在活动和展览新闻里很常用。",
+      "image": "",
+      "image_credit": "",
+      "source": "Australian Museum; Concrete Playground; Sydney Travel Guide; CAMD; Cream Magazine",
+      "url": "https://australian.museum/about/organisation/media-centre/the-worlds-biggest-dinosaur-comes-to-sydney/",
+      "vocab": [
+        {
+          "word": "centrepiece",
+          "phonetic": "/ˈsentəpiːs/",
+          "pos": "n.",
+          "zh": "核心部分，最重要的展品",
+          "example": "Its centrepiece is a full-size replica skeleton of Patagotitan mayorum, a giant dinosaur from Patagonia in Argentina that was more than 35 metres long."
+        },
+        {
+          "word": "anniversary",
+          "phonetic": "/ˌænɪˈvɜːsəri/",
+          "pos": "n.",
+          "zh": "周年纪念",
+          "example": "The opening is the first major event in a year-long programme celebrating the museum's 200th anniversary."
+        }
+      ],
+      "explain": {
+        "one_liner": "悉尼的澳大利亚博物馆迎来一只超过35米长的巨型恐龙，用一场恐龙大展开启200岁生日年。",
+        "facts": [
+          {
+            "icon": "🏛️",
+            "name": "澳大利亚博物馆",
+            "text": "位于悉尼，今年开始庆祝200周年，恐龙展是第一个大型活动。"
+          },
+          {
+            "icon": "🦕",
+            "name": "巴塔哥巨龙",
+            "text": "有史以来发现的最大恐龙之一，来自阿根廷巴塔哥尼亚，身长超过35米。"
+          },
+          {
+            "icon": "🦴",
+            "name": "复制骨架",
+            "text": "展览的核心展品是它的等比例复制骨架。"
+          },
+          {
+            "icon": "📅",
+            "name": "开幕时间",
+            "text": "11月28日（周六）开幕，展览一共有13种恐龙。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "巴塔哥巨龙",
+            "b": "恐龙展",
+            "type": "good",
+            "label": "核心展品"
+          },
+          {
+            "a": "200周年",
+            "b": "恐龙展",
+            "type": "cause",
+            "label": "周年庆的第一个大型活动"
+          },
+          {
+            "a": "阿根廷巴塔哥尼亚",
+            "b": "巴塔哥巨龙",
+            "type": "neutral",
+            "label": "恐龙的发现地"
+          }
+        ],
+        "points": [
+          "悉尼澳大利亚博物馆的恐龙大展在11月28日开幕。",
+          "主角是来自阿根廷的巴塔哥巨龙，身长超过35米。",
+          "展览一共展示13种恐龙。",
+          "这是博物馆200周年庆系列活动中的第一个大型活动。"
+        ],
+        "relevance": "“世界最大的恐龙”这个标题本身就是一句很强的营销口号：简单、好记、让人想去拍照打卡。博物馆把大展和200周年绑在一起，是“用一个大事件撬动一整年传播”的典型做法。做营销的人如果要策划周年庆，可以参考这种“先用重磅内容开场，再持续一年做活动”的节奏。",
+        "phrase": {
+          "en": "kick off",
+          "zh": "开始，拉开序幕"
+        }
+      }
+    },
+    {
+      "category": "entertainment",
+      "title_en": "Jackson Yee marks his 26th birthday with a road-trip music video for new single \"Namuuhan\"",
+      "title_zh": "易烊千玺26岁生日发布新歌《Namuuhan》MV，房车自驾草原公路片刷屏",
+      "search_zh": "易烊千玺 26岁生日 生日单曲 Namuuhan MV 房车 草原 作词",
+      "summary_en": "Chinese actor and singer Jackson Yee (Yi Yangqianxi) has celebrated his 26th birthday by releasing a music video for his new single, \"Namuuhan\". The song came out on Chinese music platforms on 25 November, and the full video was released on his birthday, 28 November. The title comes from the Mongolian language and, according to the official explanation, roughly means \"calm and vast\", and Yee co-wrote the lyrics himself. The video, which has been trending on Weibo, follows him on a road trip in a camper van across open grassland.",
+      "summary_zh": "中国演员兼歌手易烊千玺发布了新单曲《Namuuhan》的MV，以此庆祝自己的26岁生日。这首歌于11月25日在国内音乐平台上线，完整版MV则在他生日当天、11月28日发布。歌名来自蒙古语，根据官方的解释，大意是“平静辽阔”，而且易烊千玺亲自参与了作词。这支在微博上引发热议的MV，记录了他开着房车穿越辽阔草原的自驾之旅。",
+      "why_zh": "明星生日发歌是很常见的“粉丝营销”方式，这次的公路片风格也让很多网友眼前一亮。“co-wrote（共同创作）”“grassland（草原）”都是聊音乐和旅行时用得上的词。",
+      "image": "",
+      "image_credit": "",
+      "source": "Sina Entertainment (新浪娱乐); Weibo",
+      "url": "https://k.sina.com.cn/article_7879776328_1d5abd84806802k44a.html",
+      "vocab": [
+        {
+          "word": "co-wrote",
+          "phonetic": "/ˌkəʊ ˈrəʊt/",
+          "pos": "v.",
+          "zh": "共同创作，合写（co-write的过去式）",
+          "example": "The title comes from the Mongolian language and, according to the official explanation, roughly means \"calm and vast\", and Yee co-wrote the lyrics himself."
+        },
+        {
+          "word": "grassland",
+          "phonetic": "/ˈɡrɑːslænd/",
+          "pos": "n.",
+          "zh": "草原，草地",
+          "example": "The video, which has been trending on Weibo, follows him on a road trip in a camper van across open grassland."
+        }
+      ]
+    }
+  ]
+}
