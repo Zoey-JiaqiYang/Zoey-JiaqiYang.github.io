@@ -8637,5 +8637,209 @@
         ]
       }
     ]
+  },
+  {
+    "id": "stationery-fun",
+    "added": "2026-11-30",
+    "name": "文具与小玩意",
+    "icon": "🎨",
+    "prompt": "这个叫什么？",
+    "items": [
+      {
+        "emoji": "🖊️",
+        "w": "biro",
+        "ph": "/ˈbaɪrəʊ/",
+        "pos": "n.",
+        "zh": "圆珠笔（澳洲口语）",
+        "ex": "Can I borrow a biro to sign this?",
+        "tip": "澳洲/英国说 biro，美国说 ballpoint pen",
+        "accept": [
+          "biro",
+          "pen",
+          "ballpoint pen"
+        ],
+        "near": [
+          "fountain pen"
+        ]
+      },
+      {
+        "emoji": "✒️",
+        "w": "fountain pen",
+        "ph": "/ˈfaʊntən pen/",
+        "pos": "n.",
+        "zh": "钢笔",
+        "ex": "He signed the contract with a fountain pen.",
+        "tip": "ink 墨水；nib 笔尖",
+        "accept": [
+          "fountain pen",
+          "ink pen"
+        ],
+        "near": [
+          "biro"
+        ]
+      },
+      {
+        "emoji": "🖍️",
+        "w": "crayon",
+        "ph": "/ˈkreɪɒn/",
+        "pos": "n.",
+        "zh": "蜡笔",
+        "ex": "The kids drew all over the wall with crayons.",
+        "tip": "colouring-in = 涂色（澳洲说法）",
+        "accept": [
+          "crayon",
+          "crayons"
+        ],
+        "near": [
+          "paintbrush"
+        ]
+      },
+      {
+        "emoji": "🖌️",
+        "w": "paintbrush",
+        "ph": "/ˈpeɪntbrʌʃ/",
+        "pos": "n.",
+        "zh": "画笔，油漆刷",
+        "ex": "Rinse the paintbrush before the paint dries.",
+        "tip": "roller 滚筒刷",
+        "accept": [
+          "paintbrush",
+          "brush"
+        ],
+        "near": [
+          "crayon"
+        ]
+      },
+      {
+        "emoji": "📓",
+        "w": "notepad",
+        "ph": "/ˈnəʊtpæd/",
+        "pos": "n.",
+        "zh": "笔记本，便签本",
+        "ex": "I always bring a notepad to client meetings.",
+        "tip": "sticky notes / Post-its 便利贴",
+        "accept": [
+          "notepad",
+          "notebook"
+        ],
+        "near": [
+          "tabs"
+        ]
+      },
+      {
+        "emoji": "📑",
+        "w": "tabs",
+        "ph": "/tæbz/",
+        "pos": "n.",
+        "zh": "标签页；索引签",
+        "ex": "I've got way too many tabs open.",
+        "tip": "keep tabs on sb = 盯着、留意",
+        "accept": [
+          "tabs",
+          "tab",
+          "browser tabs"
+        ],
+        "near": [
+          "notepad"
+        ]
+      },
+      {
+        "emoji": "🪡",
+        "w": "thread a needle",
+        "ph": "/ˌθred ə ˈniːdl/",
+        "pos": "phr.",
+        "zh": "穿针",
+        "ex": "Can you thread this needle? My eyes aren't good enough.",
+        "tip": "thread 的 th 发 /θ/",
+        "accept": [
+          "thread a needle",
+          "needle",
+          "sewing needle"
+        ],
+        "near": [
+          "paintbrush"
+        ]
+      },
+      {
+        "emoji": "🪁",
+        "w": "fly a kite",
+        "ph": "/ˌflaɪ ə ˈkaɪt/",
+        "pos": "phr.",
+        "zh": "放风筝",
+        "ex": "It's windy enough to fly a kite at the beach.",
+        "tip": "Go fly a kite! = 走开（老派玩笑话）",
+        "accept": [
+          "fly a kite",
+          "kite"
+        ],
+        "near": [
+          "balloon"
+        ]
+      },
+      {
+        "emoji": "🪀",
+        "w": "yo-yo",
+        "ph": "/ˈjəʊ jəʊ/",
+        "pos": "n./v.",
+        "zh": "悠悠球；反复波动",
+        "ex": "My weight yo-yos every Christmas.",
+        "tip": "动词：价格/体重 yo-yo 上下波动",
+        "accept": [
+          "yo-yo",
+          "yoyo"
+        ],
+        "near": [
+          "fly a kite"
+        ]
+      },
+      {
+        "emoji": "🎈",
+        "w": "balloon",
+        "ph": "/bəˈluːn/",
+        "pos": "n.",
+        "zh": "气球",
+        "ex": "We need fifty balloons for the launch party.",
+        "tip": "blow up a balloon 吹气球；重音在后",
+        "accept": [
+          "balloon",
+          "balloons"
+        ],
+        "near": [
+          "confetti"
+        ]
+      },
+      {
+        "emoji": "🎊",
+        "w": "confetti",
+        "ph": "/kənˈfeti/",
+        "pos": "n.",
+        "zh": "彩色纸屑",
+        "ex": "Confetti went everywhere when we won the award.",
+        "tip": "不可数名词",
+        "accept": [
+          "confetti"
+        ],
+        "near": [
+          "balloon"
+        ]
+      },
+      {
+        "emoji": "🗞️",
+        "w": "the paper",
+        "ph": "/ðə ˈpeɪpə/",
+        "pos": "n.",
+        "zh": "报纸",
+        "ex": "Did you read about it in the paper?",
+        "tip": "newspaper 口语常说 the paper",
+        "accept": [
+          "the paper",
+          "newspaper",
+          "paper"
+        ],
+        "near": [
+          "notepad"
+        ]
+      }
+    ]
   }
 ]
