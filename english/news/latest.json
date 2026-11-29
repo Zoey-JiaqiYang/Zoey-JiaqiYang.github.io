@@ -1,210 +1,266 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T01:54:33+11:00",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T01:54:29+11:00",
   "items": [
     {
-      "category": "markets",
-      "title_en": "Chinese stocks have their best day in about two years after Beijing pledges market support",
-      "title_zh": "国常会罕见午间发声力挺股市，A股迎来约两年来最大单日涨幅",
-      "search_zh": "国务院常务会议 国家队 稳市 中长期资金入市 A股大涨 沪指 3.7% 沪深300 科创50 11月27日",
-      "summary_en": "Chinese shares had their best day in about two years on Friday after China's cabinet, the State Council, unexpectedly promised stronger support for the stock market. In a rare midday statement, the cabinet said state-backed investors, known as the \"national team\", should play a bigger role in steadying the market, and that more long-term funds should be guided into shares. The Shanghai Composite Index closed up about 3.7% and the CSI 300 rose more than 4%, while the tech-heavy STAR 50 index jumped about 15%. According to Xinhua, it was the first time the phrase \"national team\" had appeared in an official release from a State Council meeting.",
-      "summary_zh": "周五，在中国国务院出人意料地承诺加大对股市的支持后，中国股市迎来了约两年来表现最好的一天。国务院在一份罕见的午间公告中表示，被称为“国家队”的国有背景投资者应在稳定市场方面发挥更大作用，并应引导更多中长期资金进入股市。上证综指收盘上涨约3.7%，沪深300指数涨超4%，以科技股为主的科创50指数则大涨约15%。据新华社报道，这是“国家队”一词首次出现在国务院常务会议的官方发布稿中。",
-      "why_zh": "中国股市的大涨会影响全球投资者情绪，也和澳洲的出口、矿业股等息息相关。“state-backed（国家支持的）”“tech-heavy（以科技股为主的）”是财经新闻里的常用表达。",
+      "category": "world",
+      "title_en": "Beach Boys co-founder Mike Love, voice of \"Good Vibrations\" and \"California Girls\", dies at 85",
+      "title_zh": "“夏日之声”落幕：海滩男孩乐队联合创始人迈克·洛夫去世，享年85岁",
+      "search_zh": "迈克·洛夫 Mike Love 海滩男孩 Beach Boys 去世 85岁 Good Vibrations California Girls 布莱恩·威尔逊",
+      "summary_en": "Mike Love, a co-founder and lead singer of the American band the Beach Boys, has died at the age of 85. He formed the group in California in 1961 with his cousins Brian, Dennis and Carl Wilson and their friend Al Jardine. Love sang on classic hits such as \"California Girls\" and co-wrote \"Good Vibrations\", songs that helped define the band's sunny sound of summer. His death comes less than 18 months after that of his cousin and long-time songwriting partner Brian Wilson, who died in June 2025.",
+      "summary_zh": "美国乐队“海滩男孩”（Beach Boys）的联合创始人兼主唱迈克·洛夫（Mike Love）去世，享年85岁。1961年，他在加州与表兄弟布莱恩、丹尼斯和卡尔·威尔逊，以及他们的朋友阿尔·贾丁一起组建了这支乐队。洛夫演唱过《California Girls》等经典名曲，还参与创作了《Good Vibrations》，这些歌曲奠定了乐队阳光般的“夏日之声”。在他去世前不到18个月，他的表兄、长期的创作搭档布莱恩·威尔逊已于2025年6月离世。",
+      "why_zh": "海滩男孩的歌是“夏天、海滩、冲浪”的代名词，在澳洲的夏季广告和活动里也经常出现。“co-founder（联合创始人）”“define（定义、奠定）”在商业和文化报道里都很常用。",
       "image": "",
       "image_credit": "",
-      "source": "Bloomberg; Reuters via Yahoo Finance; N Globe; 21st Century Business Herald (21经济网); Sohu; Sina Finance",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/china-s-cabinet-stresses-market-support-in-midday-release",
+      "source": "ABC News; Variety; Billboard; NPR",
+      "url": "https://www.abc.net.au/news/2026-11-29/mike-love-beach-boys-founder-and-vocalist-dies-at-85/107440244",
       "vocab": [
         {
-          "word": "state-backed",
-          "phonetic": "/ˌsteɪt ˈbækt/",
-          "pos": "adj.",
-          "zh": "由国家支持的，有国资背景的",
-          "example": "In a rare midday statement, the cabinet said state-backed investors, known as the \"national team\", should play a bigger role in steadying the market, and that more long-term funds should be guided into shares."
+          "word": "co-founder",
+          "phonetic": "/ˌkəʊ ˈfaʊndə/",
+          "pos": "n.",
+          "zh": "联合创始人",
+          "example": "Mike Love, a co-founder and lead singer of the American band the Beach Boys, has died at the age of 85."
         },
         {
-          "word": "tech-heavy",
-          "phonetic": "/ˌtek ˈhevi/",
-          "pos": "adj.",
-          "zh": "以科技股为主的，科技成分很重的",
-          "example": "The Shanghai Composite Index closed up about 3.7% and the CSI 300 rose more than 4%, while the tech-heavy STAR 50 index jumped about 15%."
+          "word": "define",
+          "phonetic": "/dɪˈfaɪn/",
+          "pos": "v.",
+          "zh": "定义；奠定……的特色",
+          "example": "Love sang on classic hits such as \"California Girls\" and co-wrote \"Good Vibrations\", songs that helped define the band's sunny sound of summer."
         }
       ],
       "explain": {
-        "one_liner": "国务院中午突然发声要“国家队”帮忙稳股市，A股当天大涨，创下约两年来最好的单日表现。",
+        "one_liner": "唱出《Good Vibrations》《California Girls》的海滩男孩元老迈克·洛夫去世，享年85岁。",
         "facts": [
           {
-            "icon": "🏛️",
-            "name": "国务院",
-            "text": "中国的内阁，这次在中午发布公告，承诺加大对股市的支持，这种午间发布很少见。"
+            "icon": "🎤",
+            "name": "迈克·洛夫",
+            "text": "海滩男孩的联合创始人和主唱之一，去世时85岁。"
           },
           {
-            "icon": "🛡️",
-            "name": "“国家队”",
-            "text": "指有国家背景的投资者，公告说要让它们在稳定市场方面发挥更大作用。"
+            "icon": "🏄",
+            "name": "海滩男孩",
+            "text": "1961年在加州成立的美国乐队，成员里有好几位是表兄弟。"
           },
           {
-            "icon": "💰",
-            "name": "中长期资金",
-            "text": "公告还提出要引导更多中长期资金进入股市。"
+            "icon": "🎶",
+            "name": "代表作",
+            "text": "他演唱过《California Girls》，并参与创作了《Good Vibrations》。"
           },
           {
-            "icon": "📈",
-            "name": "指数表现",
-            "text": "上证综指涨约3.7%，沪深300涨超4%，科创50大涨约15%。"
-          },
-          {
-            "icon": "📰",
-            "name": "新华社",
-            "text": "报道说这是“国家队”一词首次出现在国务院常务会议的官方发布稿中。"
+            "icon": "🕊️",
+            "name": "布莱恩·威尔逊",
+            "text": "洛夫的表兄和长期创作搭档，2025年6月去世。"
           }
         ],
         "relations": [
           {
-            "a": "国务院公告",
-            "b": "A股",
+            "a": "迈克·洛夫",
+            "b": "海滩男孩",
+            "type": "good",
+            "label": "联合创始人"
+          },
+          {
+            "a": "迈克·洛夫",
+            "b": "布莱恩·威尔逊",
+            "type": "neutral",
+            "label": "表兄弟、创作搭档"
+          },
+          {
+            "a": "海滩男孩的歌",
+            "b": "“夏日之声”",
             "type": "cause",
-            "label": "推动股市大涨"
-          },
-          {
-            "a": "国务院",
-            "b": "“国家队”",
-            "type": "good",
-            "label": "要求发挥更大稳市作用"
-          },
-          {
-            "a": "中长期资金",
-            "b": "股市",
-            "type": "good",
-            "label": "被引导进入"
+            "label": "奠定了乐队风格"
           }
         ],
         "points": [
-          "周五中国股市迎来约两年来最好的一天。",
-          "起因是国务院罕见地在中午发布公告，承诺加大对股市的支持。",
-          "公告要求“国家队”发挥更大稳市作用，并引导更多中长期资金入市。",
-          "科技股为主的科创50涨幅最大，约15%。"
+          "海滩男孩联合创始人迈克·洛夫去世，享年85岁。",
+          "乐队1961年在加州由几位表兄弟和朋友组建。",
+          "他唱过《California Girls》，参与创作了《Good Vibrations》。",
+          "他的表兄布莱恩·威尔逊在不到18个月前去世。"
         ],
-        "relevance": "中国是澳洲最大的贸易伙伴，中国市场情绪变好，往往也会带动澳洲的矿业股和对华业务相关的品牌。做营销的人可以留意：股市大涨常常会让消费者“感觉更有钱”，可能影响华人客户的消费信心。另外，这件事也说明一个“时机”的道理——同样的消息，选在什么时候发布，效果可以完全不同。",
+        "relevance": "海滩男孩几乎就是“阳光、海滩、夏天”的声音标签，很多品牌做夏季广告都会借用这种氛围。在澳洲，12月正是夏天和圣诞旺季的开始，经典老歌引发的怀旧情绪在营销里很有感染力。做营销的人也可以留意：名人去世后，品牌如何得体地表达致敬、避免“蹭热度”，是一门需要分寸的功课。",
         "phrase": {
-          "en": "shore up",
-          "zh": "支撑，稳住（市场、信心等）"
+          "en": "good vibrations",
+          "zh": "好心情、好氛围（也常被用作口语，形容让人舒服的感觉）"
         }
       }
     },
     {
       "category": "australia",
-      "title_en": "Giant dinosaur exhibition opens at Sydney's Australian Museum to kick off its 200th year",
-      "title_zh": "“世界最大恐龙”来悉尼了！澳大利亚博物馆恐龙大展开幕，拉开200周年庆序幕",
-      "search_zh": "澳大利亚博物馆 恐龙展 巴塔哥巨龙 Patagotitan 悉尼 200周年 阿根廷 巴塔哥尼亚 The World's Biggest Dinosaur",
-      "summary_en": "A new exhibition built around one of the largest dinosaurs ever discovered opened at the Australian Museum in Sydney on Saturday, 28 November. Its centrepiece is a full-size replica skeleton of Patagotitan mayorum, a giant dinosaur from Patagonia in Argentina that was more than 35 metres long. The exhibition, called The World's Biggest Dinosaur: Dinosaurs of Patagonia, features 13 dinosaur species in total. The opening is the first major event in a year-long programme celebrating the museum's 200th anniversary.",
-      "summary_zh": "一场以有史以来发现的最大恐龙之一为主角的新展览，于11月28日（周六）在悉尼的澳大利亚博物馆开幕。展览的核心展品是巴塔哥巨龙（Patagotitan mayorum）的等比例复制骨架，这种巨型恐龙来自阿根廷的巴塔哥尼亚地区，身长超过35米。这场名为“世界最大的恐龙：巴塔哥尼亚恐龙”的展览一共展示了13种恐龙。此次开幕是该博物馆为庆祝200周年而举办的为期一年系列活动中的第一个大型活动。",
-      "why_zh": "这是悉尼这个夏天很适合周末去看的大展，也是一个博物馆用“超级大IP”来做周年庆的好例子。“centrepiece（核心展品）”“anniversary（周年纪念）”在活动和展览新闻里很常用。",
+      "title_en": "Broc Feeney wins his first Supercars title in a dramatic Adelaide finale",
+      "title_zh": "阿德莱德终极逆转！布罗克·菲尼赢下决赛，首次夺得Supercars年度总冠军",
+      "search_zh": "Broc Feeney 布罗克·菲尼 Supercars 总冠军 阿德莱德 Triple Eight Matt Payne Grove Racing Brodie Kostecki",
+      "summary_en": "Broc Feeney has won his first Supercars Championship, Australia's top touring-car racing series, after a dramatic season finale in Adelaide on Sunday. The Triple Eight driver went into the final race behind Grove Racing's Matt Payne in the standings, so he needed to win and for his rivals to finish off the podium. Feeney won the race, while Payne finished 10th and fellow title contender Brodie Kostecki ran into trouble. Payne's Grove Racing team still had something to celebrate, as it won the teams' championship.",
+      "summary_zh": "周日，在阿德莱德一场跌宕起伏的赛季收官战之后，布罗克·菲尼（Broc Feeney）首次赢得了澳洲顶级房车赛事Supercars的年度总冠军。这位Triple Eight车队的车手在最后一场比赛前的积分排名落后于Grove Racing车队的马特·佩恩（Matt Payne），因此他必须赢下比赛，同时还需要对手们无缘领奖台。结果菲尼赢下了比赛，而佩恩只获得第10名，另一位争冠者布罗迪·科斯特基（Brodie Kostecki）也遇到了麻烦。佩恩所在的Grove Racing车队也并非一无所获，他们赢得了车队总冠军。",
+      "why_zh": "Supercars是澳洲最受关注的赛车运动之一，阿德莱德的收官战每年都吸引大量观众和赞助商。“finale（收官战）”“contender（竞争者）”是体育新闻里的高频词。",
       "image": "",
       "image_credit": "",
-      "source": "Australian Museum; Concrete Playground; Sydney Travel Guide; CAMD; Cream Magazine",
-      "url": "https://australian.museum/about/organisation/media-centre/the-worlds-biggest-dinosaur-comes-to-sydney/",
+      "source": "ABC News; Supercars.com; Autosport; Speedcafe; V8 Sleuth; Auto Action; Touring Car Times",
+      "url": "https://www.abc.net.au/news/2026-11-29/broc-feeney-wins-supercars-championship-adelaide/107440264",
       "vocab": [
         {
-          "word": "centrepiece",
-          "phonetic": "/ˈsentəpiːs/",
+          "word": "finale",
+          "phonetic": "/fɪˈnɑːli/",
           "pos": "n.",
-          "zh": "核心部分，最重要的展品",
-          "example": "Its centrepiece is a full-size replica skeleton of Patagotitan mayorum, a giant dinosaur from Patagonia in Argentina that was more than 35 metres long."
+          "zh": "终场，收官战，大结局",
+          "example": "Broc Feeney has won his first Supercars Championship, Australia's top touring-car racing series, after a dramatic season finale in Adelaide on Sunday."
         },
         {
-          "word": "anniversary",
-          "phonetic": "/ˌænɪˈvɜːsəri/",
+          "word": "contender",
+          "phonetic": "/kənˈtendə/",
           "pos": "n.",
-          "zh": "周年纪念",
-          "example": "The opening is the first major event in a year-long programme celebrating the museum's 200th anniversary."
+          "zh": "竞争者，有望夺冠的人",
+          "example": "Feeney won the race, while Payne finished 10th and fellow title contender Brodie Kostecki ran into trouble."
         }
       ],
       "explain": {
-        "one_liner": "悉尼的澳大利亚博物馆迎来一只超过35米长的巨型恐龙，用一场恐龙大展开启200岁生日年。",
+        "one_liner": "赛前还落后的菲尼在阿德莱德赢下最后一战，加上对手失误，首次拿到Supercars年度总冠军。",
         "facts": [
           {
-            "icon": "🏛️",
-            "name": "澳大利亚博物馆",
-            "text": "位于悉尼，今年开始庆祝200周年，恐龙展是第一个大型活动。"
+            "icon": "🏎️",
+            "name": "Supercars",
+            "text": "澳洲顶级的房车赛车系列赛，赛季收官战在阿德莱德举行。"
           },
           {
-            "icon": "🦕",
-            "name": "巴塔哥巨龙",
-            "text": "有史以来发现的最大恐龙之一，来自阿根廷巴塔哥尼亚，身长超过35米。"
+            "icon": "🏆",
+            "name": "布罗克·菲尼",
+            "text": "Triple Eight车队车手，这是他第一次拿到年度总冠军。"
           },
           {
-            "icon": "🦴",
-            "name": "复制骨架",
-            "text": "展览的核心展品是它的等比例复制骨架。"
+            "icon": "🥈",
+            "name": "马特·佩恩",
+            "text": "Grove Racing车队车手，赛前积分领先，但最后一战只拿到第10名。"
           },
           {
-            "icon": "📅",
-            "name": "开幕时间",
-            "text": "11月28日（周六）开幕，展览一共有13种恐龙。"
+            "icon": "💥",
+            "name": "布罗迪·科斯特基",
+            "text": "另一位争冠者，最后一战没有完赛。"
+          },
+          {
+            "icon": "🤝",
+            "name": "Grove Racing",
+            "text": "虽然车手没夺冠，但车队赢得了车队总冠军。"
           }
         ],
         "relations": [
           {
-            "a": "巴塔哥巨龙",
-            "b": "恐龙展",
-            "type": "good",
-            "label": "核心展品"
+            "a": "布罗克·菲尼",
+            "b": "马特·佩恩",
+            "type": "bad",
+            "label": "争夺年度总冠军"
           },
           {
-            "a": "200周年",
-            "b": "恐龙展",
+            "a": "佩恩第10名、科斯特基遇到麻烦",
+            "b": "菲尼夺冠",
             "type": "cause",
-            "label": "周年庆的第一个大型活动"
+            "label": "让菲尼实现逆转"
           },
           {
-            "a": "阿根廷巴塔哥尼亚",
-            "b": "巴塔哥巨龙",
-            "type": "neutral",
-            "label": "恐龙的发现地"
+            "a": "Grove Racing",
+            "b": "车队总冠军",
+            "type": "good",
+            "label": "赢得"
           }
         ],
         "points": [
-          "悉尼澳大利亚博物馆的恐龙大展在11月28日开幕。",
-          "主角是来自阿根廷的巴塔哥巨龙，身长超过35米。",
-          "展览一共展示13种恐龙。",
-          "这是博物馆200周年庆系列活动中的第一个大型活动。"
+          "菲尼首次赢得Supercars年度总冠军。",
+          "赛前他积分落后，必须赢下比赛并且需要对手无缘领奖台。",
+          "他赢下了比赛，佩恩第10名，科斯特基也遇到了麻烦。",
+          "佩恩的Grove Racing车队拿到了车队总冠军。"
         ],
-        "relevance": "“世界最大的恐龙”这个标题本身就是一句很强的营销口号：简单、好记、让人想去拍照打卡。博物馆把大展和200周年绑在一起，是“用一个大事件撬动一整年传播”的典型做法。做营销的人如果要策划周年庆，可以参考这种“先用重磅内容开场，再持续一年做活动”的节奏。",
+        "relevance": "Supercars是汽车、能源、啤酒等品牌在澳洲最常赞助的体育赛事之一，“最后一战逆转夺冠”这样的剧情正是赞助商最想要的曝光时刻。做营销的人可以学习体育营销如何围绕“悬念”和“英雄故事”做内容。和澳洲同事聊天时，聊聊这场比赛也是很好的破冰话题。",
         "phrase": {
-          "en": "kick off",
-          "zh": "开始，拉开序幕"
+          "en": "go down to the wire",
+          "zh": "（比赛）悬念保持到最后一刻"
         }
       }
     },
     {
-      "category": "entertainment",
-      "title_en": "Jackson Yee marks his 26th birthday with a road-trip music video for new single \"Namuuhan\"",
-      "title_zh": "易烊千玺26岁生日发布新歌《Namuuhan》MV，房车自驾草原公路片刷屏",
-      "search_zh": "易烊千玺 26岁生日 生日单曲 Namuuhan MV 房车 草原 作词",
-      "summary_en": "Chinese actor and singer Jackson Yee (Yi Yangqianxi) has celebrated his 26th birthday by releasing a music video for his new single, \"Namuuhan\". The song came out on Chinese music platforms on 25 November, and the full video was released on his birthday, 28 November. The title comes from the Mongolian language and, according to the official explanation, roughly means \"calm and vast\", and Yee co-wrote the lyrics himself. The video, which has been trending on Weibo, follows him on a road trip in a camper van across open grassland.",
-      "summary_zh": "中国演员兼歌手易烊千玺发布了新单曲《Namuuhan》的MV，以此庆祝自己的26岁生日。这首歌于11月25日在国内音乐平台上线，完整版MV则在他生日当天、11月28日发布。歌名来自蒙古语，根据官方的解释，大意是“平静辽阔”，而且易烊千玺亲自参与了作词。这支在微博上引发热议的MV，记录了他开着房车穿越辽阔草原的自驾之旅。",
-      "why_zh": "明星生日发歌是很常见的“粉丝营销”方式，这次的公路片风格也让很多网友眼前一亮。“co-wrote（共同创作）”“grassland（草原）”都是聊音乐和旅行时用得上的词。",
+      "category": "china",
+      "title_en": "Chinese shoppers turn to budget down jackets as winter arrives",
+      "title_zh": "冬季来临，中国消费者转向平价羽绒服，山姆、优衣库款也热卖",
+      "search_zh": "平价羽绒服 北大399元羽绒服 卖断货 山姆 羽绒服 优衣库 轻羽绒 双十一 性价比 高端羽绒服",
+      "summary_en": "As winter arrives, many Chinese shoppers are choosing cheaper down jackets over expensive premium brands, Reuters reported. A 399-yuan goose-down jacket sold by Peking University sold out in mid-November after going viral on Chinese social media. A budget jacket sold at the warehouse chain Sam's Club also sold out, and Uniqlo's lightweight down jacket was among the top sellers on Tmall during the Singles' Day shopping festival. Analysts say many shoppers increasingly want good design and warmth without paying extra for a famous brand name.",
+      "summary_zh": "路透社报道，随着冬天到来，许多中国消费者正在选择更便宜的羽绒服，而不是昂贵的高端品牌。北京大学一款售价399元的鹅绒羽绒服在网上走红后，于11月中旬卖到断货。会员制仓储超市山姆的一款平价羽绒服也已售罄，而优衣库的轻羽绒服则在“双十一”购物节期间位列天猫最畅销商品之一。分析人士表示，消费者越来越希望买到设计好看、保暖够用的衣服，而不想为知名品牌额外多付钱。",
+      "why_zh": "“平价替代”和“性价比”是中国消费市场的热门趋势，也影响着在华销售的国际品牌。“premium（高端的、溢价的）”“viral（走红的、病毒式传播的）”是营销人每天都会用到的词。",
       "image": "",
       "image_credit": "",
-      "source": "Sina Entertainment (新浪娱乐); Weibo",
-      "url": "https://k.sina.com.cn/article_7879776328_1d5abd84806802k44a.html",
+      "source": "Reuters (via Investing.com, FashionNetwork); CBNData; Guangming Daily (光明网); Sina News",
+      "url": "https://www.investing.com/news/stock-market-news/chinas-premium-puffer-jacketpush-meets-consumer-resistance-5054071",
       "vocab": [
         {
-          "word": "co-wrote",
-          "phonetic": "/ˌkəʊ ˈrəʊt/",
-          "pos": "v.",
-          "zh": "共同创作，合写（co-write的过去式）",
-          "example": "The title comes from the Mongolian language and, according to the official explanation, roughly means \"calm and vast\", and Yee co-wrote the lyrics himself."
+          "word": "premium",
+          "phonetic": "/ˈpriːmiəm/",
+          "pos": "adj.",
+          "zh": "高端的，高价优质的",
+          "example": "As winter arrives, many Chinese shoppers are choosing cheaper down jackets over expensive premium brands, Reuters reported."
         },
         {
-          "word": "grassland",
-          "phonetic": "/ˈɡrɑːslænd/",
-          "pos": "n.",
-          "zh": "草原，草地",
-          "example": "The video, which has been trending on Weibo, follows him on a road trip in a camper van across open grassland."
+          "word": "viral",
+          "phonetic": "/ˈvaɪrəl/",
+          "pos": "adj.",
+          "zh": "（在网上）迅速走红的，病毒式传播的",
+          "example": "A 399-yuan goose-down jacket sold by Peking University sold out in mid-November after going viral on Chinese social media."
         }
-      ]
+      ],
+      "explain": {
+        "one_liner": "今年冬天，中国消费者更爱几百元的平价羽绒服，399元的北大羽绒服都卖断货了。",
+        "facts": [
+          {
+            "icon": "🧥",
+            "name": "北大羽绒服",
+            "text": "北京大学的一款399元鹅绒羽绒服，在网上走红后于11月中旬卖断货。"
+          },
+          {
+            "icon": "🛒",
+            "name": "山姆",
+            "text": "会员制仓储超市，一款平价羽绒服也已售罄。"
+          },
+          {
+            "icon": "🇯🇵",
+            "name": "优衣库",
+            "text": "它的轻羽绒服在“双十一”期间是天猫最畅销的商品之一。"
+          },
+          {
+            "icon": "📰",
+            "name": "路透社",
+            "text": "报道指出，许多消费者选择更便宜的羽绒服，而不是昂贵的高端品牌。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "社交媒体走红",
+            "b": "北大羽绒服",
+            "type": "cause",
+            "label": "带动卖断货"
+          },
+          {
+            "a": "消费者",
+            "b": "高端羽绒服品牌",
+            "type": "bad",
+            "label": "不愿为品牌多付钱"
+          },
+          {
+            "a": "消费者",
+            "b": "平价羽绒服",
+            "type": "good",
+            "label": "更青睐"
+          }
+        ],
+        "points": [
+          "冬天来了，很多中国消费者选择平价羽绒服，而不是高端品牌。",
+          "399元的北大羽绒服走红后在11月中旬卖断货。",
+          "山姆的平价款也售罄，优衣库轻羽绒在双十一期间是天猫畅销款。",
+          "消费者想要好设计、够保暖，但不想为品牌名多付钱。"
+        ],
+        "relevance": "“平价替代”（dupe）和“性价比”是全球都在发生的消费趋势，澳洲年轻消费者也一样爱找“平替”。对营销人来说，这说明光靠品牌名已经很难让人买单，必须讲清楚产品本身的价值。北大羽绒服的走红还说明，一个有故事、有身份认同感的产品，加上社交媒体的传播，可以比大品牌广告更有效。",
+        "phrase": {
+          "en": "bang for your buck",
+          "zh": "物有所值，性价比高"
+        }
+      }
     }
   ]
 }
