@@ -8841,5 +8841,215 @@
         ]
       }
     ]
+  },
+  {
+    "id": "places-in-town",
+    "added": "2026-12-01",
+    "name": "城市地点",
+    "icon": "🏘",
+    "prompt": "这个地方叫什么？",
+    "items": [
+      {
+        "emoji": "🏙️",
+        "w": "CBD",
+        "ph": "/ˌsiː biː ˈdiː/",
+        "pos": "n.",
+        "zh": "市中心商务区",
+        "ex": "I work in the CBD but live out west.",
+        "tip": "澳洲说 CBD（Central Business District），美国说 downtown",
+        "accept": [
+          "CBD",
+          "city centre",
+          "downtown",
+          "the city"
+        ],
+        "near": [
+          "shopping centre"
+        ]
+      },
+      {
+        "emoji": "🏟️",
+        "w": "stadium",
+        "ph": "/ˈsteɪdiəm/",
+        "pos": "n.",
+        "zh": "体育场",
+        "ex": "The stadium was packed for the State of Origin.",
+        "tip": "复数 stadiums 或 stadia；footy ground 也常用",
+        "accept": [
+          "stadium",
+          "stadiums",
+          "arena"
+        ],
+        "near": [
+          "castle"
+        ]
+      },
+      {
+        "emoji": "🏬",
+        "w": "shopping centre",
+        "ph": "/ˈʃɒpɪŋ ˌsentə/",
+        "pos": "n.",
+        "zh": "购物中心",
+        "ex": "Let's meet at Westfield — the shopping centre near the station.",
+        "tip": "澳洲说 shopping centre，美国说 mall",
+        "accept": [
+          "shopping centre",
+          "mall",
+          "shopping center"
+        ],
+        "near": [
+          "CBD"
+        ]
+      },
+      {
+        "emoji": "🏭",
+        "w": "factory",
+        "ph": "/ˈfæktri/",
+        "pos": "n.",
+        "zh": "工厂",
+        "ex": "Our packaging is made in a factory in Melbourne.",
+        "tip": "warehouse 仓库；plant 也指工厂",
+        "accept": [
+          "factory",
+          "plant",
+          "manufacturing plant"
+        ],
+        "near": [
+          "post office"
+        ]
+      },
+      {
+        "emoji": "🏤",
+        "w": "post office",
+        "ph": "/ˈpəʊst ˌɒfɪs/",
+        "pos": "n.",
+        "zh": "邮局",
+        "ex": "I need to pick up a parcel from the post office.",
+        "tip": "澳洲邮政叫 Australia Post / AusPost",
+        "accept": [
+          "post office",
+          "Australia Post",
+          "AusPost"
+        ],
+        "near": [
+          "factory"
+        ]
+      },
+      {
+        "emoji": "⛪",
+        "w": "church",
+        "ph": "/tʃɜːtʃ/",
+        "pos": "n.",
+        "zh": "教堂",
+        "ex": "They're getting married in a little church in the Hunter Valley.",
+        "tip": "cathedral 大教堂",
+        "accept": [
+          "church",
+          "chapel",
+          "cathedral"
+        ],
+        "near": [
+          "temple"
+        ]
+      },
+      {
+        "emoji": "🛕",
+        "w": "temple",
+        "ph": "/ˈtempl/",
+        "pos": "n.",
+        "zh": "寺庙",
+        "ex": "We visited a Buddhist temple in Wollongong.",
+        "tip": "temple 也指太阳穴",
+        "accept": [
+          "temple",
+          "shrine"
+        ],
+        "near": [
+          "church"
+        ]
+      },
+      {
+        "emoji": "🏰",
+        "w": "castle",
+        "ph": "/ˈkɑːsl/",
+        "pos": "n.",
+        "zh": "城堡",
+        "ex": "The kids built a sandcastle on the beach.",
+        "tip": "t 不发音：/ˈkɑːsl/",
+        "accept": [
+          "castle",
+          "sandcastle",
+          "palace"
+        ],
+        "near": [
+          "stadium"
+        ]
+      },
+      {
+        "emoji": "🌉",
+        "w": "bridge",
+        "ph": "/brɪdʒ/",
+        "pos": "n.",
+        "zh": "桥",
+        "ex": "We walked across the Harbour Bridge at sunset.",
+        "tip": "bridge the gap = 弥合差距",
+        "accept": [
+          "bridge",
+          "Harbour Bridge"
+        ],
+        "near": [
+          "statue"
+        ]
+      },
+      {
+        "emoji": "🎢",
+        "w": "roller coaster",
+        "ph": "/ˈrəʊlə ˌkəʊstə/",
+        "pos": "n.",
+        "zh": "过山车",
+        "ex": "This year has been an emotional roller coaster.",
+        "tip": "比喻：情绪大起大落",
+        "accept": [
+          "roller coaster",
+          "rollercoaster"
+        ],
+        "near": [
+          "merry-go-round"
+        ]
+      },
+      {
+        "emoji": "🎠",
+        "w": "merry-go-round",
+        "ph": "/ˈmeri ɡəʊ ˌraʊnd/",
+        "pos": "n.",
+        "zh": "旋转木马",
+        "ex": "My niece rode the merry-go-round five times.",
+        "tip": "也说 carousel",
+        "accept": [
+          "merry-go-round",
+          "carousel"
+        ],
+        "near": [
+          "roller coaster"
+        ]
+      },
+      {
+        "emoji": "🗿",
+        "w": "statue",
+        "ph": "/ˈstætʃuː/",
+        "pos": "n.",
+        "zh": "雕像",
+        "ex": "There's a bronze statue outside the town hall.",
+        "tip": "别和 status（地位）搞混",
+        "accept": [
+          "statue",
+          "sculpture",
+          "monument"
+        ],
+        "near": [
+          "bridge"
+        ]
+      }
+    ]
   }
 ]
