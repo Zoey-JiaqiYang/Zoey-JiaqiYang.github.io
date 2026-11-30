@@ -1,264 +1,274 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T01:54:29+11:00",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T01:56:41+11:00",
   "items": [
     {
-      "category": "world",
-      "title_en": "Beach Boys co-founder Mike Love, voice of \"Good Vibrations\" and \"California Girls\", dies at 85",
-      "title_zh": "“夏日之声”落幕：海滩男孩乐队联合创始人迈克·洛夫去世，享年85岁",
-      "search_zh": "迈克·洛夫 Mike Love 海滩男孩 Beach Boys 去世 85岁 Good Vibrations California Girls 布莱恩·威尔逊",
-      "summary_en": "Mike Love, a co-founder and lead singer of the American band the Beach Boys, has died at the age of 85. He formed the group in California in 1961 with his cousins Brian, Dennis and Carl Wilson and their friend Al Jardine. Love sang on classic hits such as \"California Girls\" and co-wrote \"Good Vibrations\", songs that helped define the band's sunny sound of summer. His death comes less than 18 months after that of his cousin and long-time songwriting partner Brian Wilson, who died in June 2025.",
-      "summary_zh": "美国乐队“海滩男孩”（Beach Boys）的联合创始人兼主唱迈克·洛夫（Mike Love）去世，享年85岁。1961年，他在加州与表兄弟布莱恩、丹尼斯和卡尔·威尔逊，以及他们的朋友阿尔·贾丁一起组建了这支乐队。洛夫演唱过《California Girls》等经典名曲，还参与创作了《Good Vibrations》，这些歌曲奠定了乐队阳光般的“夏日之声”。在他去世前不到18个月，他的表兄、长期的创作搭档布莱恩·威尔逊已于2025年6月离世。",
-      "why_zh": "海滩男孩的歌是“夏天、海滩、冲浪”的代名词，在澳洲的夏季广告和活动里也经常出现。“co-founder（联合创始人）”“define（定义、奠定）”在商业和文化报道里都很常用。",
-      "image": "",
-      "image_credit": "",
-      "source": "ABC News; Variety; Billboard; NPR",
-      "url": "https://www.abc.net.au/news/2026-11-29/mike-love-beach-boys-founder-and-vocalist-dies-at-85/107440244",
-      "vocab": [
-        {
-          "word": "co-founder",
-          "phonetic": "/ˌkəʊ ˈfaʊndə/",
-          "pos": "n.",
-          "zh": "联合创始人",
-          "example": "Mike Love, a co-founder and lead singer of the American band the Beach Boys, has died at the age of 85."
-        },
-        {
-          "word": "define",
-          "phonetic": "/dɪˈfaɪn/",
-          "pos": "v.",
-          "zh": "定义；奠定……的特色",
-          "example": "Love sang on classic hits such as \"California Girls\" and co-wrote \"Good Vibrations\", songs that helped define the band's sunny sound of summer."
-        }
-      ],
-      "explain": {
-        "one_liner": "唱出《Good Vibrations》《California Girls》的海滩男孩元老迈克·洛夫去世，享年85岁。",
-        "facts": [
-          {
-            "icon": "🎤",
-            "name": "迈克·洛夫",
-            "text": "海滩男孩的联合创始人和主唱之一，去世时85岁。"
-          },
-          {
-            "icon": "🏄",
-            "name": "海滩男孩",
-            "text": "1961年在加州成立的美国乐队，成员里有好几位是表兄弟。"
-          },
-          {
-            "icon": "🎶",
-            "name": "代表作",
-            "text": "他演唱过《California Girls》，并参与创作了《Good Vibrations》。"
-          },
-          {
-            "icon": "🕊️",
-            "name": "布莱恩·威尔逊",
-            "text": "洛夫的表兄和长期创作搭档，2025年6月去世。"
-          }
-        ],
-        "relations": [
-          {
-            "a": "迈克·洛夫",
-            "b": "海滩男孩",
-            "type": "good",
-            "label": "联合创始人"
-          },
-          {
-            "a": "迈克·洛夫",
-            "b": "布莱恩·威尔逊",
-            "type": "neutral",
-            "label": "表兄弟、创作搭档"
-          },
-          {
-            "a": "海滩男孩的歌",
-            "b": "“夏日之声”",
-            "type": "cause",
-            "label": "奠定了乐队风格"
-          }
-        ],
-        "points": [
-          "海滩男孩联合创始人迈克·洛夫去世，享年85岁。",
-          "乐队1961年在加州由几位表兄弟和朋友组建。",
-          "他唱过《California Girls》，参与创作了《Good Vibrations》。",
-          "他的表兄布莱恩·威尔逊在不到18个月前去世。"
-        ],
-        "relevance": "海滩男孩几乎就是“阳光、海滩、夏天”的声音标签，很多品牌做夏季广告都会借用这种氛围。在澳洲，12月正是夏天和圣诞旺季的开始，经典老歌引发的怀旧情绪在营销里很有感染力。做营销的人也可以留意：名人去世后，品牌如何得体地表达致敬、避免“蹭热度”，是一门需要分寸的功课。",
-        "phrase": {
-          "en": "good vibrations",
-          "zh": "好心情、好氛围（也常被用作口语，形容让人舒服的感觉）"
-        }
-      }
-    },
-    {
       "category": "australia",
-      "title_en": "Broc Feeney wins his first Supercars title in a dramatic Adelaide finale",
-      "title_zh": "阿德莱德终极逆转！布罗克·菲尼赢下决赛，首次夺得Supercars年度总冠军",
-      "search_zh": "Broc Feeney 布罗克·菲尼 Supercars 总冠军 阿德莱德 Triple Eight Matt Payne Grove Racing Brodie Kostecki",
-      "summary_en": "Broc Feeney has won his first Supercars Championship, Australia's top touring-car racing series, after a dramatic season finale in Adelaide on Sunday. The Triple Eight driver went into the final race behind Grove Racing's Matt Payne in the standings, so he needed to win and for his rivals to finish off the podium. Feeney won the race, while Payne finished 10th and fellow title contender Brodie Kostecki ran into trouble. Payne's Grove Racing team still had something to celebrate, as it won the teams' championship.",
-      "summary_zh": "周日，在阿德莱德一场跌宕起伏的赛季收官战之后，布罗克·菲尼（Broc Feeney）首次赢得了澳洲顶级房车赛事Supercars的年度总冠军。这位Triple Eight车队的车手在最后一场比赛前的积分排名落后于Grove Racing车队的马特·佩恩（Matt Payne），因此他必须赢下比赛，同时还需要对手们无缘领奖台。结果菲尼赢下了比赛，而佩恩只获得第10名，另一位争冠者布罗迪·科斯特基（Brodie Kostecki）也遇到了麻烦。佩恩所在的Grove Racing车队也并非一无所获，他们赢得了车队总冠军。",
-      "why_zh": "Supercars是澳洲最受关注的赛车运动之一，阿德莱德的收官战每年都吸引大量观众和赞助商。“finale（收官战）”“contender（竞争者）”是体育新闻里的高频词。",
+      "title_en": "Australia adds a new $1,500 charge for many visa applications lodged onshore",
+      "title_zh": "在澳洲境内申请签证要多交钱：政府新增1500澳元“境内申请费”",
+      "search_zh": "澳洲 境内申请费 1500澳元 onshore application charge 学生签证 毕业生签证 伴侣签证 父母签证 签证跳签 visa hopping",
+      "summary_en": "The federal government has introduced a new $1,500 charge for many visa applications lodged from inside Australia. The onshore application charge took effect on 28 November and applies to visas including student, temporary graduate, partner, child and parent visas. It is charged for each person in an application, including children, although some groups are exempt. The government says the aim is to encourage people to apply from overseas, reduce net migration and discourage so-called \"visa-hopping\".",
+      "summary_zh": "联邦政府针对许多在澳洲境内递交的签证申请，新增了一项1500澳元的收费。这项“境内申请费”已于11月28日生效，适用的签证包括学生签证、临时毕业生签证、伴侣签证、子女签证和父母签证。申请中的每个人都要单独缴纳，包括孩子，不过部分群体可以豁免。政府表示，这样做的目的是鼓励人们从海外递交申请、降低净移民人数，并遏制所谓的“跳签”（不断在境内换签证）行为。",
+      "why_zh": "这条新闻直接关系到在澳洲的留学生、毕业生和移民家庭，也会影响身边朋友和同事的签证计划。“lodge（递交）”“discourage（阻止、劝阻）”是看政府公告和签证信息时经常遇到的词。",
       "image": "",
       "image_credit": "",
-      "source": "ABC News; Supercars.com; Autosport; Speedcafe; V8 Sleuth; Auto Action; Touring Car Times",
-      "url": "https://www.abc.net.au/news/2026-11-29/broc-feeney-wins-supercars-championship-adelaide/107440264",
+      "source": "ABC News; Agape Henry Crux Lawyers; Migration Buro; No Worries Migration; OnlineKhabar",
+      "url": "https://www.abc.net.au/news/2026-11-30/federal-government-new-visa-fee-1500-for-onshore-applicants/107441992",
       "vocab": [
         {
-          "word": "finale",
-          "phonetic": "/fɪˈnɑːli/",
-          "pos": "n.",
-          "zh": "终场，收官战，大结局",
-          "example": "Broc Feeney has won his first Supercars Championship, Australia's top touring-car racing series, after a dramatic season finale in Adelaide on Sunday."
+          "word": "lodged",
+          "phonetic": "/lɒdʒd/",
+          "pos": "v.",
+          "zh": "（正式）递交，提交（申请）",
+          "example": "The federal government has introduced a new $1,500 charge for many visa applications lodged from inside Australia."
         },
         {
-          "word": "contender",
-          "phonetic": "/kənˈtendə/",
-          "pos": "n.",
-          "zh": "竞争者，有望夺冠的人",
-          "example": "Feeney won the race, while Payne finished 10th and fellow title contender Brodie Kostecki ran into trouble."
+          "word": "discourage",
+          "phonetic": "/dɪsˈkʌrɪdʒ/",
+          "pos": "v.",
+          "zh": "劝阻，阻止，使打消念头",
+          "example": "The government says the aim is to encourage people to apply from overseas, reduce net migration and discourage so-called \"visa-hopping\"."
         }
       ],
       "explain": {
-        "one_liner": "赛前还落后的菲尼在阿德莱德赢下最后一战，加上对手失误，首次拿到Supercars年度总冠军。",
+        "one_liner": "从11月28日起，在澳洲境内申请不少签证，每个人都要多交1500澳元。",
         "facts": [
           {
-            "icon": "🏎️",
-            "name": "Supercars",
-            "text": "澳洲顶级的房车赛车系列赛，赛季收官战在阿德莱德举行。"
+            "icon": "💵",
+            "name": "境内申请费",
+            "text": "新增的1500澳元收费，针对在澳洲境内递交的签证申请。"
           },
           {
-            "icon": "🏆",
-            "name": "布罗克·菲尼",
-            "text": "Triple Eight车队车手，这是他第一次拿到年度总冠军。"
+            "icon": "📅",
+            "name": "生效时间",
+            "text": "11月28日已经开始实施。"
           },
           {
-            "icon": "🥈",
-            "name": "马特·佩恩",
-            "text": "Grove Racing车队车手，赛前积分领先，但最后一战只拿到第10名。"
+            "icon": "🎓",
+            "name": "涉及签证",
+            "text": "包括学生签证、临时毕业生签证、伴侣签证、子女签证和父母签证。"
           },
           {
-            "icon": "💥",
-            "name": "布罗迪·科斯特基",
-            "text": "另一位争冠者，最后一战没有完赛。"
+            "icon": "👨‍👩‍👧",
+            "name": "按人收费",
+            "text": "申请里的每个人都要交，孩子也一样，但部分群体可以豁免。"
           },
           {
-            "icon": "🤝",
-            "name": "Grove Racing",
-            "text": "虽然车手没夺冠，但车队赢得了车队总冠军。"
+            "icon": "🏛️",
+            "name": "联邦政府",
+            "text": "希望人们从海外申请，降低净移民人数，减少“跳签”。"
           }
         ],
         "relations": [
           {
-            "a": "布罗克·菲尼",
-            "b": "马特·佩恩",
-            "type": "bad",
-            "label": "争夺年度总冠军"
+            "a": "联邦政府",
+            "b": "境内签证申请人",
+            "type": "neutral",
+            "label": "新增1500澳元收费"
           },
           {
-            "a": "佩恩第10名、科斯特基遇到麻烦",
-            "b": "菲尼夺冠",
+            "a": "新收费",
+            "b": "从海外递交申请",
             "type": "cause",
-            "label": "让菲尼实现逆转"
+            "label": "政府希望鼓励"
           },
           {
-            "a": "Grove Racing",
-            "b": "车队总冠军",
-            "type": "good",
-            "label": "赢得"
+            "a": "新收费",
+            "b": "“跳签”",
+            "type": "bad",
+            "label": "政府希望遏制"
           }
         ],
         "points": [
-          "菲尼首次赢得Supercars年度总冠军。",
-          "赛前他积分落后，必须赢下比赛并且需要对手无缘领奖台。",
-          "他赢下了比赛，佩恩第10名，科斯特基也遇到了麻烦。",
-          "佩恩的Grove Racing车队拿到了车队总冠军。"
+          "在澳洲境内递交的许多签证申请，要额外交1500澳元。",
+          "新规11月28日生效，学生、毕业生、伴侣、子女和父母签证都在范围内。",
+          "按人头收费，孩子也要交，但部分群体可以豁免。",
+          "政府的目标是鼓励海外申请、降低净移民、减少“跳签”。"
         ],
-        "relevance": "Supercars是汽车、能源、啤酒等品牌在澳洲最常赞助的体育赛事之一，“最后一战逆转夺冠”这样的剧情正是赞助商最想要的曝光时刻。做营销的人可以学习体育营销如何围绕“悬念”和“英雄故事”做内容。和澳洲同事聊天时，聊聊这场比赛也是很好的破冰话题。",
+        "relevance": "很多华人朋友、留学生和同事都在走境内签证的路，这笔新增费用会直接影响他们的预算和计划。对营销人来说，留学、移民、教育和租房等行业的客户群体可能因此变化，相关品牌的沟通内容也需要及时更新。和身边人聊签证话题时，也能准确说出最新规定。",
         "phrase": {
-          "en": "go down to the wire",
-          "zh": "（比赛）悬念保持到最后一刻"
+          "en": "lodge an application",
+          "zh": "递交申请（澳洲政府网站上的常用说法）"
         }
       }
     },
     {
       "category": "china",
-      "title_en": "Chinese shoppers turn to budget down jackets as winter arrives",
-      "title_zh": "冬季来临，中国消费者转向平价羽绒服，山姆、优衣库款也热卖",
-      "search_zh": "平价羽绒服 北大399元羽绒服 卖断货 山姆 羽绒服 优衣库 轻羽绒 双十一 性价比 高端羽绒服",
-      "summary_en": "As winter arrives, many Chinese shoppers are choosing cheaper down jackets over expensive premium brands, Reuters reported. A 399-yuan goose-down jacket sold by Peking University sold out in mid-November after going viral on Chinese social media. A budget jacket sold at the warehouse chain Sam's Club also sold out, and Uniqlo's lightweight down jacket was among the top sellers on Tmall during the Singles' Day shopping festival. Analysts say many shoppers increasingly want good design and warmth without paying extra for a famous brand name.",
-      "summary_zh": "路透社报道，随着冬天到来，许多中国消费者正在选择更便宜的羽绒服，而不是昂贵的高端品牌。北京大学一款售价399元的鹅绒羽绒服在网上走红后，于11月中旬卖到断货。会员制仓储超市山姆的一款平价羽绒服也已售罄，而优衣库的轻羽绒服则在“双十一”购物节期间位列天猫最畅销商品之一。分析人士表示，消费者越来越希望买到设计好看、保暖够用的衣服，而不想为知名品牌额外多付钱。",
-      "why_zh": "“平价替代”和“性价比”是中国消费市场的热门趋势，也影响着在华销售的国际品牌。“premium（高端的、溢价的）”“viral（走红的、病毒式传播的）”是营销人每天都会用到的词。",
+      "title_en": "Shenzhou-23 returns to Earth with the first foreign astronaut to fly on a Chinese mission",
+      "title_zh": "神舟二十三号返回舱平安着陆，带回首位参加中国航天任务的外国航天员",
+      "search_zh": "神舟二十三号 返回舱 东风着陆场 张志远 黎家盈 香港首位航天员 巴基斯坦航天员 天宫 空间站",
+      "summary_en": "China's Shenzhou-23 spacecraft returned to Earth on Monday, landing safely at the Dongfeng landing site in Inner Mongolia. On board were Chinese astronaut Zhang Zhiyuan, Lai Ka-ying, Hong Kong's first astronaut, and Pakistani astronaut Muhammad Zeeshan Ali. Ali became the first foreign astronaut to fly on a Chinese space mission, after a short stay on China's Tiangong space station. Officials said the mission was a complete success and that all three astronauts were in good physical condition.",
+      "summary_zh": "中国神舟二十三号飞船周一返回地球，在内蒙古东风着陆场平安着陆。船上搭载着中国航天员张志远、香港首位航天员黎家盈，以及巴基斯坦航天员穆罕默德·齐山·阿里（Muhammad Zeeshan Ali）。阿里在中国天宫空间站短暂停留后返回，成为首位参加中国航天任务的外国航天员。官方表示，此次任务取得圆满成功，三名航天员身体状态良好。",
+      "why_zh": "中国航天的每一次“首次”都会成为热门话题，这次还有香港首位航天员。“spacecraft（航天器）”“physical condition（身体状况）”在科技新闻和健康话题里都很常用。",
       "image": "",
       "image_credit": "",
-      "source": "Reuters (via Investing.com, FashionNetwork); CBNData; Guangming Daily (光明网); Sina News",
-      "url": "https://www.investing.com/news/stock-market-news/chinas-premium-puffer-jacketpush-meets-consumer-resistance-5054071",
+      "source": "People's Daily Online; RTHK; Reuters (via Yahoo News); Bernama; Xinhua",
+      "url": "https://en.people.cn/n3/2026/1130/c90000-20524382.html",
       "vocab": [
         {
-          "word": "premium",
-          "phonetic": "/ˈpriːmiəm/",
-          "pos": "adj.",
-          "zh": "高端的，高价优质的",
-          "example": "As winter arrives, many Chinese shoppers are choosing cheaper down jackets over expensive premium brands, Reuters reported."
+          "word": "spacecraft",
+          "phonetic": "/ˈspeɪskrɑːft/",
+          "pos": "n.",
+          "zh": "航天器，宇宙飞船",
+          "example": "China's Shenzhou-23 spacecraft returned to Earth on Monday, landing safely at the Dongfeng landing site in Inner Mongolia."
         },
         {
-          "word": "viral",
-          "phonetic": "/ˈvaɪrəl/",
-          "pos": "adj.",
-          "zh": "（在网上）迅速走红的，病毒式传播的",
-          "example": "A 399-yuan goose-down jacket sold by Peking University sold out in mid-November after going viral on Chinese social media."
+          "word": "physical condition",
+          "phonetic": "/ˈfɪzɪkl kənˈdɪʃn/",
+          "pos": "n. phr.",
+          "zh": "身体状况",
+          "example": "Officials said the mission was a complete success and that all three astronauts were in good physical condition."
         }
       ],
       "explain": {
-        "one_liner": "今年冬天，中国消费者更爱几百元的平价羽绒服，399元的北大羽绒服都卖断货了。",
+        "one_liner": "神舟二十三号平安回家，带回了香港首位航天员和首位参加中国航天任务的外国航天员。",
         "facts": [
           {
-            "icon": "🧥",
-            "name": "北大羽绒服",
-            "text": "北京大学的一款399元鹅绒羽绒服，在网上走红后于11月中旬卖断货。"
+            "icon": "🚀",
+            "name": "神舟二十三号",
+            "text": "中国载人飞船，周一在内蒙古东风着陆场平安着陆。"
           },
           {
-            "icon": "🛒",
-            "name": "山姆",
-            "text": "会员制仓储超市，一款平价羽绒服也已售罄。"
+            "icon": "👨‍🚀",
+            "name": "张志远",
+            "text": "随飞船一起返回的中国航天员。"
           },
           {
-            "icon": "🇯🇵",
-            "name": "优衣库",
-            "text": "它的轻羽绒服在“双十一”期间是天猫最畅销的商品之一。"
+            "icon": "🌟",
+            "name": "黎家盈",
+            "text": "香港首位航天员，这次一同返回。"
           },
           {
-            "icon": "📰",
-            "name": "路透社",
-            "text": "报道指出，许多消费者选择更便宜的羽绒服，而不是昂贵的高端品牌。"
+            "icon": "🌍",
+            "name": "穆罕默德·齐山·阿里",
+            "text": "巴基斯坦航天员，首位参加中国航天任务的外国航天员。"
+          },
+          {
+            "icon": "🛰️",
+            "name": "天宫空间站",
+            "text": "中国自己的空间站，阿里在这里短暂停留。"
           }
         ],
         "relations": [
           {
-            "a": "社交媒体走红",
-            "b": "北大羽绒服",
-            "type": "cause",
-            "label": "带动卖断货"
-          },
-          {
-            "a": "消费者",
-            "b": "高端羽绒服品牌",
-            "type": "bad",
-            "label": "不愿为品牌多付钱"
-          },
-          {
-            "a": "消费者",
-            "b": "平价羽绒服",
+            "a": "神舟二十三号",
+            "b": "东风着陆场",
             "type": "good",
-            "label": "更青睐"
+            "label": "平安着陆"
+          },
+          {
+            "a": "穆罕默德·齐山·阿里",
+            "b": "天宫空间站",
+            "type": "neutral",
+            "label": "短暂停留"
+          },
+          {
+            "a": "三名航天员",
+            "b": "任务圆满成功",
+            "type": "good",
+            "label": "身体状态良好"
           }
         ],
         "points": [
-          "冬天来了，很多中国消费者选择平价羽绒服，而不是高端品牌。",
-          "399元的北大羽绒服走红后在11月中旬卖断货。",
-          "山姆的平价款也售罄，优衣库轻羽绒在双十一期间是天猫畅销款。",
-          "消费者想要好设计、够保暖，但不想为品牌名多付钱。"
+          "神舟二十三号周一在内蒙古东风着陆场平安着陆。",
+          "船上有张志远、香港首位航天员黎家盈和巴基斯坦航天员阿里。",
+          "阿里是首位参加中国航天任务的外国航天员。",
+          "官方称任务圆满成功，三人身体状态良好。"
         ],
-        "relevance": "“平价替代”（dupe）和“性价比”是全球都在发生的消费趋势，澳洲年轻消费者也一样爱找“平替”。对营销人来说，这说明光靠品牌名已经很难让人买单，必须讲清楚产品本身的价值。北大羽绒服的走红还说明，一个有故事、有身份认同感的产品，加上社交媒体的传播，可以比大品牌广告更有效。",
+        "relevance": "“首次”“第一位”这样的里程碑，是全球媒体和社交平台最爱传播的故事，也是品牌借势做内容的好素材。航天话题在中文社交媒体上热度很高，了解它能帮你更好地理解华人受众关注什么。用英文讲清楚这类新闻，也是和澳洲同事聊科技话题的好机会。",
         "phrase": {
-          "en": "bang for your buck",
-          "zh": "物有所值，性价比高"
+          "en": "a historic first",
+          "zh": "历史性的“第一次”"
+        }
+      }
+    },
+    {
+      "category": "markets",
+      "title_en": "US Black Friday online sales hit a record $13.1 billion as Cyber Monday is tipped to top $15 billion",
+      "title_zh": "美国“黑五”网购创纪录达131亿美元，“网络星期一”预计突破150亿美元",
+      "search_zh": "黑色星期五 网购 131亿美元 Adobe Analytics 网络星期一 Cyber Monday 150亿美元 GTA6 侠盗猎车手6 实体店客流",
+      "summary_en": "US shoppers spent a record US$13.1 billion online on Black Friday, according to data from Adobe Analytics. That was 11.1% more than last year and higher than Adobe's own forecast. At the same time, reports said foot traffic in physical stores fell. Adobe expects US online spending on Cyber Monday to top $15 billion, with demand for the video game Grand Theft Auto VI and discounted gadgets expected to help.",
+      "summary_zh": "根据Adobe Analytics的数据，美国消费者在“黑色星期五”当天的网购消费创下131亿美元的纪录。这比去年增长了11.1%，也高于Adobe自己此前的预测。与此同时，有报道称实体店的客流量有所下降。Adobe预计，美国“网络星期一”的网购消费将超过150亿美元，而游戏《侠盗猎车手6》（GTA VI）和打折电子产品的需求有望成为推动力。",
+      "why_zh": "“黑五”和“网络星期一”的数据是全球零售和电商的风向标，澳洲的商家和品牌也深受影响。“forecast（预测）”“foot traffic（客流量）”是零售营销报告里的高频词。",
+      "image": "",
+      "image_credit": "",
+      "source": "Reuters (via MLQ.ai, SRN News, MarketScreener, TradingView); The Washington Post; IndexBox; The Agile Brand Guide",
+      "url": "https://www.washingtonpost.com/business/2026/11/29/black-friday-online-spending-climbs-131-billion-data-shows/",
+      "vocab": [
+        {
+          "word": "forecast",
+          "phonetic": "/ˈfɔːkɑːst/",
+          "pos": "n.",
+          "zh": "预测，预报",
+          "example": "That was 11.1% more than last year and higher than Adobe's own forecast."
+        },
+        {
+          "word": "foot traffic",
+          "phonetic": "/ˈfʊt ˌtræfɪk/",
+          "pos": "n.",
+          "zh": "（实体店的）客流量，人流量",
+          "example": "At the same time, reports said foot traffic in physical stores fell."
+        }
+      ],
+      "explain": {
+        "one_liner": "美国人“黑五”在网上花了创纪录的131亿美元，实体店客流却下降了。",
+        "facts": [
+          {
+            "icon": "🛍️",
+            "name": "黑色星期五",
+            "text": "美国感恩节后的购物日，今年网购消费创下131亿美元的纪录。"
+          },
+          {
+            "icon": "📈",
+            "name": "Adobe Analytics",
+            "text": "跟踪美国网购数据的机构，称今年比去年增长11.1%，高于它自己的预测。"
+          },
+          {
+            "icon": "🏬",
+            "name": "实体店",
+            "text": "有报道称，今年“黑五”实体店客流量下降。"
+          },
+          {
+            "icon": "💻",
+            "name": "网络星期一",
+            "text": "黑五之后的网购日，Adobe预计美国网购消费将超过150亿美元。"
+          },
+          {
+            "icon": "🎮",
+            "name": "GTA VI",
+            "text": "热门游戏《侠盗猎车手6》，和打折电子产品一起被看作推动消费的因素。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "美国消费者",
+            "b": "网购",
+            "type": "good",
+            "label": "黑五花了131亿美元"
+          },
+          {
+            "a": "美国消费者",
+            "b": "实体店",
+            "type": "bad",
+            "label": "客流量下降"
+          },
+          {
+            "a": "GTA VI和打折电子产品",
+            "b": "网络星期一销售",
+            "type": "cause",
+            "label": "预计带动消费"
+          }
+        ],
+        "points": [
+          "美国“黑五”网购消费创纪录，达到131亿美元。",
+          "比去年增长11.1%，也超过了Adobe的预测。",
+          "有报道称实体店客流量下降。",
+          "Adobe预计“网络星期一”网购消费将超过150亿美元。"
+        ],
+        "relevance": "澳洲的“黑五”和“网络星期一”促销越来越火，很多零售品牌都参考美国的数据来安排预算和活动。网购增长、实体店客流下降，说明线上渠道和数字营销越来越重要。看懂这些数字，能帮你在工作汇报里更好地讲清楚市场趋势。",
+        "phrase": {
+          "en": "shop till you drop",
+          "zh": "买到停不下来，疯狂购物"
         }
       }
     }
