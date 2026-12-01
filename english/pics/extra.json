@@ -9051,5 +9051,212 @@
         ]
       }
     ]
+  },
+  {
+    "id": "jobs-people",
+    "added": "2026-12-02",
+    "name": "职业",
+    "icon": "🧰",
+    "prompt": "这个职业怎么说？",
+    "items": [
+      {
+        "emoji": "👷",
+        "w": "tradie",
+        "ph": "/ˈtreɪdi/",
+        "pos": "n.",
+        "zh": "技术工人（澳洲口语）",
+        "ex": "We need a tradie to fix the leaking roof.",
+        "tip": "电工 sparky、水管工 plumber/plumbie、木工 chippy",
+        "accept": [
+          "tradie",
+          "tradesperson",
+          "tradesman"
+        ],
+        "near": [
+          "mechanic"
+        ]
+      },
+      {
+        "emoji": "🧑‍🍳",
+        "w": "chef",
+        "ph": "/ʃef/",
+        "pos": "n.",
+        "zh": "厨师",
+        "ex": "The head chef changes the menu every season.",
+        "tip": "cook 也可指厨师；chef 读 /ʃef/",
+        "accept": [
+          "chef",
+          "cook",
+          "head chef"
+        ],
+        "near": [
+          "farmer"
+        ]
+      },
+      {
+        "emoji": "🧑‍🌾",
+        "w": "farmer",
+        "ph": "/ˈfɑːmə/",
+        "pos": "n.",
+        "zh": "农民，农场主",
+        "ex": "Farmers are hoping for rain before harvest.",
+        "tip": "grazier 澳洲牧场主；cockie 澳洲俚语小农场主",
+        "accept": [
+          "farmer",
+          "grazier"
+        ],
+        "near": [
+          "chef"
+        ]
+      },
+      {
+        "emoji": "🧑‍🔧",
+        "w": "mechanic",
+        "ph": "/məˈkænɪk/",
+        "pos": "n.",
+        "zh": "汽修工",
+        "ex": "My mechanic says the brakes need replacing.",
+        "tip": "重音在 -CHAN-",
+        "accept": [
+          "mechanic",
+          "car mechanic"
+        ],
+        "near": [
+          "tradie"
+        ]
+      },
+      {
+        "emoji": "🧑‍🔬",
+        "w": "scientist",
+        "ph": "/ˈsaɪəntɪst/",
+        "pos": "n.",
+        "zh": "科学家",
+        "ex": "CSIRO scientists are studying the reef.",
+        "tip": "researcher 研究员",
+        "accept": [
+          "scientist",
+          "researcher"
+        ],
+        "near": [
+          "astronaut"
+        ]
+      },
+      {
+        "emoji": "🧑‍🎨",
+        "w": "artist",
+        "ph": "/ˈɑːtɪst/",
+        "pos": "n.",
+        "zh": "艺术家，画家",
+        "ex": "She's a freelance artist who designs album covers.",
+        "tip": "creative 在营销圈也当名词：创意人员",
+        "accept": [
+          "artist",
+          "painter",
+          "creative"
+        ],
+        "near": [
+          "detective"
+        ]
+      },
+      {
+        "emoji": "🧑‍✈️",
+        "w": "pilot",
+        "ph": "/ˈpaɪlət/",
+        "pos": "n.",
+        "zh": "飞行员",
+        "ex": "The pilot said we'd land twenty minutes early.",
+        "tip": "pilot 也指“试点”：a pilot program",
+        "accept": [
+          "pilot",
+          "captain"
+        ],
+        "near": [
+          "astronaut"
+        ]
+      },
+      {
+        "emoji": "🧑‍⚖️",
+        "w": "judge",
+        "ph": "/dʒʌdʒ/",
+        "pos": "n./v.",
+        "zh": "法官；评判",
+        "ex": "Don't judge a book by its cover.",
+        "tip": "judge 也是评委：MasterChef judges",
+        "accept": [
+          "judge",
+          "magistrate"
+        ],
+        "near": [
+          "security guard"
+        ]
+      },
+      {
+        "emoji": "💂",
+        "w": "security guard",
+        "ph": "/sɪˈkjʊərəti ɡɑːd/",
+        "pos": "n.",
+        "zh": "保安",
+        "ex": "The security guard checked our bags at the gate.",
+        "tip": "bouncer 酒吧门口保安",
+        "accept": [
+          "security guard",
+          "guard",
+          "bouncer"
+        ],
+        "near": [
+          "judge"
+        ]
+      },
+      {
+        "emoji": "🕵️",
+        "w": "detective",
+        "ph": "/dɪˈtektɪv/",
+        "pos": "n.",
+        "zh": "侦探",
+        "ex": "I love watching detective shows on ABC iview.",
+        "tip": "口语 detective 简称 D、cop show",
+        "accept": [
+          "detective",
+          "investigator"
+        ],
+        "near": [
+          "artist"
+        ]
+      },
+      {
+        "emoji": "🧑‍💼",
+        "w": "white-collar",
+        "ph": "/ˌwaɪt ˈkɒlə/",
+        "pos": "adj.",
+        "zh": "白领的",
+        "ex": "AI might change a lot of white-collar jobs.",
+        "tip": "blue-collar 蓝领",
+        "accept": [
+          "white-collar",
+          "office worker",
+          "white collar"
+        ],
+        "near": [
+          "tradie"
+        ]
+      },
+      {
+        "emoji": "🧑‍🚀",
+        "w": "astronaut",
+        "ph": "/ˈæstrənɔːt/",
+        "pos": "n.",
+        "zh": "宇航员",
+        "ex": "The astronauts landed safely in Inner Mongolia.",
+        "tip": "中国宇航员英文也叫 taikonaut",
+        "accept": [
+          "astronaut",
+          "taikonaut",
+          "spaceman"
+        ],
+        "near": [
+          "pilot"
+        ]
+      }
+    ]
   }
 ]
