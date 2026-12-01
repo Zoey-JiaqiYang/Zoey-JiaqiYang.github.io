@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T01:53:54+11:00",
+  "items": [
+    {
+      "category": "markets",
+      "title_en": "Australian home values post their steepest monthly fall in at least 40 years",
+      "title_zh": "澳洲房价11月下跌1.7%，创至少40年来最大单月跌幅",
+      "search_zh": "澳洲房价 11月 下跌1.7% Cotality 40年最大跌幅 布里斯班 珀斯 悉尼 房价下跌",
+      "summary_en": "Australian home values fell 1.7% in November, according to property data firm Cotality, the steepest monthly drop in at least 40 years. National home values are now 8.5% below their recent peak. Brisbane and Perth led the declines among the capital cities, falling 3.0% and 2.5%, while Sydney dropped 2.0%. The number of homes sold has also fallen sharply compared with a year ago.",
+      "summary_zh": "房地产数据公司Cotality的数据显示，澳洲房价在11月下跌了1.7%，是至少40年来最大的单月跌幅。目前全国房价已比最近的高点低了8.5%。在各首府城市中，布里斯班和珀斯跌得最多，分别下跌3.0%和2.5%，悉尼则下跌了2.0%。与一年前相比，房屋成交量也大幅下降。",
+      "why_zh": "房价是澳洲人最关心的话题之一，无论你是租房、买房还是在观望，这个数据都和生活息息相关。“steepest（最陡的、最大幅度的）”“sharply（急剧地）”是财经新闻描述涨跌时的高频词。",
+      "image": "",
+      "image_credit": "",
+      "source": "Cotality; Broker Daily; Kalkine; N環球 (NGlobe News); Time News; MLQ.ai",
+      "url": "https://www.cotality.com/au/insights/articles/australian-home-values-post-largest-decline-in-at-least-40-years",
+      "vocab": [
+        {
+          "word": "steepest",
+          "phonetic": "/ˈstiːpɪst/",
+          "pos": "adj.",
+          "zh": "（下降或上升）幅度最大的，最陡的",
+          "example": "Australian home values fell 1.7% in November, according to property data firm Cotality, the steepest monthly drop in at least 40 years."
+        },
+        {
+          "word": "sharply",
+          "phonetic": "/ˈʃɑːpli/",
+          "pos": "adv.",
+          "zh": "急剧地，大幅地",
+          "example": "The number of homes sold has also fallen sharply compared with a year ago."
+        }
+      ],
+      "explain": {
+        "one_liner": "澳洲房价11月跌了1.7%，是至少40年来跌得最狠的一个月。",
+        "facts": [
+          {
+            "icon": "🏠",
+            "name": "Cotality",
+            "text": "房地产数据公司，每月发布澳洲房价指数。"
+          },
+          {
+            "icon": "📉",
+            "name": "11月房价",
+            "text": "全国下跌1.7%，是至少40年来最大的单月跌幅。"
+          },
+          {
+            "icon": "📊",
+            "name": "距离高点",
+            "text": "全国房价已比最近的高点低8.5%。"
+          },
+          {
+            "icon": "🌆",
+            "name": "布里斯班和珀斯",
+            "text": "首府城市中跌得最多，分别下跌3.0%和2.5%。"
+          },
+          {
+            "icon": "🌉",
+            "name": "悉尼",
+            "text": "11月下跌2.0%。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "Cotality",
+            "b": "澳洲房价",
+            "type": "neutral",
+            "label": "发布最新数据"
+          },
+          {
+            "a": "布里斯班和珀斯",
+            "b": "全国房价下跌",
+            "type": "bad",
+            "label": "跌幅领先"
+          },
+          {
+            "a": "房价下跌",
+            "b": "房屋成交量",
+            "type": "bad",
+            "label": "成交也大幅减少"
+          }
+        ],
+        "points": [
+          "11月澳洲房价下跌1.7%，创至少40年来最大单月跌幅。",
+          "全国房价比最近的高点低了8.5%。",
+          "布里斯班跌3.0%、珀斯跌2.5%、悉尼跌2.0%。",
+          "和一年前相比，房屋成交量也大幅下降。"
+        ],
+        "relevance": "房价直接影响澳洲人的消费信心：房子“缩水”时，很多家庭会更谨慎地花钱，这会影响零售、家居、装修和地产相关品牌的营销预算和策略。如果你在悉尼生活，也能更好地判断租房或买房的时机。用英文读懂这些数据，在和同事聊市场时更有底气。",
+        "phrase": {
+          "en": "the property market cools",
+          "zh": "房地产市场降温"
+        }
+      }
+    },
+    {
+      "category": "australia",
+      "title_en": "Faber-Castell children's sand gardening kit recalled in Australia over asbestos risk",
+      "title_zh": "辉柏嘉儿童沙子种植套装在澳召回，原因是可能含石棉",
+      "search_zh": "辉柏嘉 Faber-Castell 召回 石棉 Plant and Grow Woodland Forest 儿童 沙子 种植套装 ACCC 新西兰",
+      "summary_en": "A children's sand gardening kit made by Faber-Castell has been recalled in Australia because of a possible asbestos risk. The recall of the Plant and Grow Woodland Forest kit follows a recall in New Zealand, where tests found asbestos in craft-sand products. Faber-Castell says the Australian kit came from a different batch and contamination has not been confirmed, but it is being recalled as a precaution. People who own the kit are told to stop using it, follow official advice on safe disposal and contact the company for a refund.",
+      "summary_zh": "辉柏嘉（Faber-Castell）生产的一款儿童沙子种植套装，因为可能存在石棉风险，已在澳洲被召回。这款“Plant and Grow Woodland Forest”套装的召回，是在新西兰召回相关产品之后进行的——新西兰的检测在手工彩沙产品中发现了石棉。辉柏嘉表示，澳洲销售的套装来自不同批次，目前并未确认受到污染，但出于预防考虑仍然召回。购买了这款套装的人被告知停止使用，按照官方建议安全处理，并联系公司申请退款。",
+      "why_zh": "家里有小朋友的家庭都会关心这类产品安全消息，也是身边朋友会转发的话题。“precaution（预防措施）”“disposal（处理、丢弃）”是召回公告和安全提示里的常见词。",
+      "image": "",
+      "image_credit": "",
+      "source": "ABC News; Mix 104.9; News Minimalist; Matrix News; Beloud; Archynewsy",
+      "url": "https://www.abc.net.au/news/2026-12-01/act-faber-castell-gardening-kit-recall-asbestos-coloured-sand/107442654",
+      "vocab": [
+        {
+          "word": "precaution",
+          "phonetic": "/prɪˈkɔːʃn/",
+          "pos": "n.",
+          "zh": "预防措施，防范",
+          "example": "Faber-Castell says the Australian kit came from a different batch and contamination has not been confirmed, but it is being recalled as a precaution."
+        },
+        {
+          "word": "disposal",
+          "phonetic": "/dɪˈspəʊzl/",
+          "pos": "n.",
+          "zh": "处理，丢弃",
+          "example": "People who own the kit are told to stop using it, follow official advice on safe disposal and contact the company for a refund."
+        }
+      ],
+      "explain": {
+        "one_liner": "一款辉柏嘉儿童沙子种植套装因可能含石棉，在澳洲被召回。",
+        "facts": [
+          {
+            "icon": "🖍️",
+            "name": "辉柏嘉（Faber-Castell）",
+            "text": "知名文具和儿童手工用品品牌，这款套装由它生产。"
+          },
+          {
+            "icon": "🌱",
+            "name": "Plant and Grow Woodland Forest",
+            "text": "被召回的儿童沙子种植套装。"
+          },
+          {
+            "icon": "⚠️",
+            "name": "石棉",
+            "text": "一种有害物质，这次召回就是因为可能存在石棉风险。"
+          },
+          {
+            "icon": "🇳🇿",
+            "name": "新西兰",
+            "text": "之前已召回相关产品，检测在手工彩沙产品中发现了石棉。"
+          },
+          {
+            "icon": "💰",
+            "name": "退款",
+            "text": "购买者应停止使用、安全处理，并联系公司退款。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "新西兰召回",
+            "b": "澳洲召回",
+            "type": "cause",
+            "label": "随后在澳洲召回"
+          },
+          {
+            "a": "辉柏嘉",
+            "b": "澳洲套装",
+            "type": "neutral",
+            "label": "称批次不同、未确认污染"
+          },
+          {
+            "a": "辉柏嘉",
+            "b": "购买者",
+            "type": "good",
+            "label": "提供退款"
+          }
+        ],
+        "points": [
+          "辉柏嘉一款儿童沙子种植套装在澳洲被召回。",
+          "此前新西兰召回相关产品，检测发现手工彩沙中含石棉。",
+          "公司称澳洲的套装批次不同、污染未确认，召回是为了预防。",
+          "购买者要停止使用、安全处理，并联系公司退款。"
+        ],
+        "relevance": "产品召回是对品牌信任的考验：公司如何快速、透明地沟通，会直接影响消费者怎么看这个品牌。做营销的人可以从中学习危机沟通的做法。如果家里或朋友家有小朋友，也可以检查一下有没有这款套装。",
+        "phrase": {
+          "en": "recall as a precaution",
+          "zh": "出于预防而召回"
+        }
+      }
+    },
+    {
+      "category": "world",
+      "title_en": "\"Slopaganda\" is named Oxford's Word of the Year for 2026",
+      "title_zh": "“Slopaganda（AI垃圾宣传）”当选2026年牛津年度词汇",
+      "search_zh": "牛津年度词汇 2026 slopaganda AI垃圾宣传 doomerism microdrama 微短剧 post-literate rage bait brain rot",
+      "summary_en": "Oxford University Press has named \"slopaganda\" its Word of the Year for 2026. The word is a blend of \"slop\", meaning low-quality AI material, and \"propaganda\", and describes low-quality propaganda made with generative AI and spread widely online, especially on social media. It beat three other shortlisted words, doomerism, microdrama and post-literate, and follows \"rage bait\" in 2025 and \"brain rot\" in 2024. Oxford said use of the word rose by about 1,300% compared with 2025, and that the choice was based on its language data, a public vote and public commentary.",
+      "summary_zh": "牛津大学出版社将“slopaganda”评选为2026年度词汇。这个词由“slop”（低质量的AI内容）和“propaganda”（宣传）组合而成，指用生成式AI制作、在网上尤其是社交媒体上广泛传播的低质量宣传内容。它击败了另外三个入围词——doomerism（末日悲观论）、microdrama（微短剧）和post-literate（后读写时代），接替了2025年的“rage bait”（愤怒诱饵）和2024年的“brain rot”（脑腐）。牛津表示，这个词的使用频率比2025年增长了约1300%，评选依据包括语言数据、公众投票和公众评论。",
+      "why_zh": "年度词汇反映了一年里大家最关心的话题，今年的词和AI、社交媒体密切相关。“blend（混合词）”“shortlisted（入围的）”在聊语言、评奖时都很常用。",
+      "image": "",
+      "image_credit": "",
+      "source": "ABC News; The Washington Post (AP); NBC News; ThePrint; The Statesman; Yahoo News",
+      "url": "https://www.abc.net.au/news/2026-12-01/slopaganda-named-oxford-2026-word-of-the-year/107446432",
+      "vocab": [
+        {
+          "word": "blend",
+          "phonetic": "/blend/",
+          "pos": "n.",
+          "zh": "混合；（语言学）混合词",
+          "example": "The word is a blend of \"slop\", meaning low-quality AI material, and \"propaganda\", and describes low-quality propaganda made with generative AI and spread widely online, especially on social media."
+        },
+        {
+          "word": "shortlisted",
+          "phonetic": "/ˈʃɔːtlɪstɪd/",
+          "pos": "adj.",
+          "zh": "入围的，进入候选名单的",
+          "example": "It beat three other shortlisted words, doomerism, microdrama and post-literate, and follows \"rage bait\" in 2025 and \"brain rot\" in 2024."
+        }
+      ],
+      "explain": {
+        "one_liner": "牛津2026年度词汇是“slopaganda”，指用AI批量制造、在网上到处传播的低质量宣传内容。",
+        "facts": [
+          {
+            "icon": "📚",
+            "name": "牛津大学出版社",
+            "text": "每年评选一个“年度词汇”，今年选了slopaganda。"
+          },
+          {
+            "icon": "🤖",
+            "name": "slopaganda",
+            "text": "slop（低质量AI内容）+ propaganda（宣传）组合成的新词。"
+          },
+          {
+            "icon": "📋",
+            "name": "其他入围词",
+            "text": "doomerism（末日悲观论）、microdrama（微短剧）、post-literate（后读写时代）。"
+          },
+          {
+            "icon": "📈",
+            "name": "使用频率",
+            "text": "比2025年增长了约1300%。"
+          },
+          {
+            "icon": "🏆",
+            "name": "往年词汇",
+            "text": "2025年是“rage bait”，2024年是“brain rot”。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "生成式AI",
+            "b": "slopaganda",
+            "type": "cause",
+            "label": "被用来制作低质量宣传"
+          },
+          {
+            "a": "社交媒体",
+            "b": "slopaganda",
+            "type": "neutral",
+            "label": "主要传播渠道"
+          },
+          {
+            "a": "slopaganda",
+            "b": "其他三个入围词",
+            "type": "good",
+            "label": "胜出"
+          }
+        ],
+        "points": [
+          "牛津大学出版社将slopaganda评为2026年度词汇。",
+          "它指用生成式AI制作、在社交媒体等网上广泛传播的低质量宣传内容。",
+          "它击败了doomerism、microdrama和post-literate。",
+          "这个词的使用频率比2025年增长约1300%。"
+        ],
+        "relevance": "做营销离不开社交媒体和AI工具，“slopaganda”提醒我们：受众越来越反感低质量的AI内容。品牌如果用AI做内容，更要注重质量和真实感，才能赢得信任。这个词也很适合拿来和同事聊天，显得你很懂最新的网络话题。",
+        "phrase": {
+          "en": "AI slop",
+          "zh": "AI垃圾内容（指粗制滥造的AI生成内容）"
+        }
+      }
+    }
+  ]
+}

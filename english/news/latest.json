@@ -1,274 +1,274 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T01:56:41+11:00",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T01:53:54+11:00",
   "items": [
     {
-      "category": "australia",
-      "title_en": "Australia adds a new $1,500 charge for many visa applications lodged onshore",
-      "title_zh": "在澳洲境内申请签证要多交钱：政府新增1500澳元“境内申请费”",
-      "search_zh": "澳洲 境内申请费 1500澳元 onshore application charge 学生签证 毕业生签证 伴侣签证 父母签证 签证跳签 visa hopping",
-      "summary_en": "The federal government has introduced a new $1,500 charge for many visa applications lodged from inside Australia. The onshore application charge took effect on 28 November and applies to visas including student, temporary graduate, partner, child and parent visas. It is charged for each person in an application, including children, although some groups are exempt. The government says the aim is to encourage people to apply from overseas, reduce net migration and discourage so-called \"visa-hopping\".",
-      "summary_zh": "联邦政府针对许多在澳洲境内递交的签证申请，新增了一项1500澳元的收费。这项“境内申请费”已于11月28日生效，适用的签证包括学生签证、临时毕业生签证、伴侣签证、子女签证和父母签证。申请中的每个人都要单独缴纳，包括孩子，不过部分群体可以豁免。政府表示，这样做的目的是鼓励人们从海外递交申请、降低净移民人数，并遏制所谓的“跳签”（不断在境内换签证）行为。",
-      "why_zh": "这条新闻直接关系到在澳洲的留学生、毕业生和移民家庭，也会影响身边朋友和同事的签证计划。“lodge（递交）”“discourage（阻止、劝阻）”是看政府公告和签证信息时经常遇到的词。",
-      "image": "",
-      "image_credit": "",
-      "source": "ABC News; Agape Henry Crux Lawyers; Migration Buro; No Worries Migration; OnlineKhabar",
-      "url": "https://www.abc.net.au/news/2026-11-30/federal-government-new-visa-fee-1500-for-onshore-applicants/107441992",
-      "vocab": [
-        {
-          "word": "lodged",
-          "phonetic": "/lɒdʒd/",
-          "pos": "v.",
-          "zh": "（正式）递交，提交（申请）",
-          "example": "The federal government has introduced a new $1,500 charge for many visa applications lodged from inside Australia."
-        },
-        {
-          "word": "discourage",
-          "phonetic": "/dɪsˈkʌrɪdʒ/",
-          "pos": "v.",
-          "zh": "劝阻，阻止，使打消念头",
-          "example": "The government says the aim is to encourage people to apply from overseas, reduce net migration and discourage so-called \"visa-hopping\"."
-        }
-      ],
-      "explain": {
-        "one_liner": "从11月28日起，在澳洲境内申请不少签证，每个人都要多交1500澳元。",
-        "facts": [
-          {
-            "icon": "💵",
-            "name": "境内申请费",
-            "text": "新增的1500澳元收费，针对在澳洲境内递交的签证申请。"
-          },
-          {
-            "icon": "📅",
-            "name": "生效时间",
-            "text": "11月28日已经开始实施。"
-          },
-          {
-            "icon": "🎓",
-            "name": "涉及签证",
-            "text": "包括学生签证、临时毕业生签证、伴侣签证、子女签证和父母签证。"
-          },
-          {
-            "icon": "👨‍👩‍👧",
-            "name": "按人收费",
-            "text": "申请里的每个人都要交，孩子也一样，但部分群体可以豁免。"
-          },
-          {
-            "icon": "🏛️",
-            "name": "联邦政府",
-            "text": "希望人们从海外申请，降低净移民人数，减少“跳签”。"
-          }
-        ],
-        "relations": [
-          {
-            "a": "联邦政府",
-            "b": "境内签证申请人",
-            "type": "neutral",
-            "label": "新增1500澳元收费"
-          },
-          {
-            "a": "新收费",
-            "b": "从海外递交申请",
-            "type": "cause",
-            "label": "政府希望鼓励"
-          },
-          {
-            "a": "新收费",
-            "b": "“跳签”",
-            "type": "bad",
-            "label": "政府希望遏制"
-          }
-        ],
-        "points": [
-          "在澳洲境内递交的许多签证申请，要额外交1500澳元。",
-          "新规11月28日生效，学生、毕业生、伴侣、子女和父母签证都在范围内。",
-          "按人头收费，孩子也要交，但部分群体可以豁免。",
-          "政府的目标是鼓励海外申请、降低净移民、减少“跳签”。"
-        ],
-        "relevance": "很多华人朋友、留学生和同事都在走境内签证的路，这笔新增费用会直接影响他们的预算和计划。对营销人来说，留学、移民、教育和租房等行业的客户群体可能因此变化，相关品牌的沟通内容也需要及时更新。和身边人聊签证话题时，也能准确说出最新规定。",
-        "phrase": {
-          "en": "lodge an application",
-          "zh": "递交申请（澳洲政府网站上的常用说法）"
-        }
-      }
-    },
-    {
-      "category": "china",
-      "title_en": "Shenzhou-23 returns to Earth with the first foreign astronaut to fly on a Chinese mission",
-      "title_zh": "神舟二十三号返回舱平安着陆，带回首位参加中国航天任务的外国航天员",
-      "search_zh": "神舟二十三号 返回舱 东风着陆场 张志远 黎家盈 香港首位航天员 巴基斯坦航天员 天宫 空间站",
-      "summary_en": "China's Shenzhou-23 spacecraft returned to Earth on Monday, landing safely at the Dongfeng landing site in Inner Mongolia. On board were Chinese astronaut Zhang Zhiyuan, Lai Ka-ying, Hong Kong's first astronaut, and Pakistani astronaut Muhammad Zeeshan Ali. Ali became the first foreign astronaut to fly on a Chinese space mission, after a short stay on China's Tiangong space station. Officials said the mission was a complete success and that all three astronauts were in good physical condition.",
-      "summary_zh": "中国神舟二十三号飞船周一返回地球，在内蒙古东风着陆场平安着陆。船上搭载着中国航天员张志远、香港首位航天员黎家盈，以及巴基斯坦航天员穆罕默德·齐山·阿里（Muhammad Zeeshan Ali）。阿里在中国天宫空间站短暂停留后返回，成为首位参加中国航天任务的外国航天员。官方表示，此次任务取得圆满成功，三名航天员身体状态良好。",
-      "why_zh": "中国航天的每一次“首次”都会成为热门话题，这次还有香港首位航天员。“spacecraft（航天器）”“physical condition（身体状况）”在科技新闻和健康话题里都很常用。",
-      "image": "",
-      "image_credit": "",
-      "source": "People's Daily Online; RTHK; Reuters (via Yahoo News); Bernama; Xinhua",
-      "url": "https://en.people.cn/n3/2026/1130/c90000-20524382.html",
-      "vocab": [
-        {
-          "word": "spacecraft",
-          "phonetic": "/ˈspeɪskrɑːft/",
-          "pos": "n.",
-          "zh": "航天器，宇宙飞船",
-          "example": "China's Shenzhou-23 spacecraft returned to Earth on Monday, landing safely at the Dongfeng landing site in Inner Mongolia."
-        },
-        {
-          "word": "physical condition",
-          "phonetic": "/ˈfɪzɪkl kənˈdɪʃn/",
-          "pos": "n. phr.",
-          "zh": "身体状况",
-          "example": "Officials said the mission was a complete success and that all three astronauts were in good physical condition."
-        }
-      ],
-      "explain": {
-        "one_liner": "神舟二十三号平安回家，带回了香港首位航天员和首位参加中国航天任务的外国航天员。",
-        "facts": [
-          {
-            "icon": "🚀",
-            "name": "神舟二十三号",
-            "text": "中国载人飞船，周一在内蒙古东风着陆场平安着陆。"
-          },
-          {
-            "icon": "👨‍🚀",
-            "name": "张志远",
-            "text": "随飞船一起返回的中国航天员。"
-          },
-          {
-            "icon": "🌟",
-            "name": "黎家盈",
-            "text": "香港首位航天员，这次一同返回。"
-          },
-          {
-            "icon": "🌍",
-            "name": "穆罕默德·齐山·阿里",
-            "text": "巴基斯坦航天员，首位参加中国航天任务的外国航天员。"
-          },
-          {
-            "icon": "🛰️",
-            "name": "天宫空间站",
-            "text": "中国自己的空间站，阿里在这里短暂停留。"
-          }
-        ],
-        "relations": [
-          {
-            "a": "神舟二十三号",
-            "b": "东风着陆场",
-            "type": "good",
-            "label": "平安着陆"
-          },
-          {
-            "a": "穆罕默德·齐山·阿里",
-            "b": "天宫空间站",
-            "type": "neutral",
-            "label": "短暂停留"
-          },
-          {
-            "a": "三名航天员",
-            "b": "任务圆满成功",
-            "type": "good",
-            "label": "身体状态良好"
-          }
-        ],
-        "points": [
-          "神舟二十三号周一在内蒙古东风着陆场平安着陆。",
-          "船上有张志远、香港首位航天员黎家盈和巴基斯坦航天员阿里。",
-          "阿里是首位参加中国航天任务的外国航天员。",
-          "官方称任务圆满成功，三人身体状态良好。"
-        ],
-        "relevance": "“首次”“第一位”这样的里程碑，是全球媒体和社交平台最爱传播的故事，也是品牌借势做内容的好素材。航天话题在中文社交媒体上热度很高，了解它能帮你更好地理解华人受众关注什么。用英文讲清楚这类新闻，也是和澳洲同事聊科技话题的好机会。",
-        "phrase": {
-          "en": "a historic first",
-          "zh": "历史性的“第一次”"
-        }
-      }
-    },
-    {
       "category": "markets",
-      "title_en": "US Black Friday online sales hit a record $13.1 billion as Cyber Monday is tipped to top $15 billion",
-      "title_zh": "美国“黑五”网购创纪录达131亿美元，“网络星期一”预计突破150亿美元",
-      "search_zh": "黑色星期五 网购 131亿美元 Adobe Analytics 网络星期一 Cyber Monday 150亿美元 GTA6 侠盗猎车手6 实体店客流",
-      "summary_en": "US shoppers spent a record US$13.1 billion online on Black Friday, according to data from Adobe Analytics. That was 11.1% more than last year and higher than Adobe's own forecast. At the same time, reports said foot traffic in physical stores fell. Adobe expects US online spending on Cyber Monday to top $15 billion, with demand for the video game Grand Theft Auto VI and discounted gadgets expected to help.",
-      "summary_zh": "根据Adobe Analytics的数据，美国消费者在“黑色星期五”当天的网购消费创下131亿美元的纪录。这比去年增长了11.1%，也高于Adobe自己此前的预测。与此同时，有报道称实体店的客流量有所下降。Adobe预计，美国“网络星期一”的网购消费将超过150亿美元，而游戏《侠盗猎车手6》（GTA VI）和打折电子产品的需求有望成为推动力。",
-      "why_zh": "“黑五”和“网络星期一”的数据是全球零售和电商的风向标，澳洲的商家和品牌也深受影响。“forecast（预测）”“foot traffic（客流量）”是零售营销报告里的高频词。",
+      "title_en": "Australian home values post their steepest monthly fall in at least 40 years",
+      "title_zh": "澳洲房价11月下跌1.7%，创至少40年来最大单月跌幅",
+      "search_zh": "澳洲房价 11月 下跌1.7% Cotality 40年最大跌幅 布里斯班 珀斯 悉尼 房价下跌",
+      "summary_en": "Australian home values fell 1.7% in November, according to property data firm Cotality, the steepest monthly drop in at least 40 years. National home values are now 8.5% below their recent peak. Brisbane and Perth led the declines among the capital cities, falling 3.0% and 2.5%, while Sydney dropped 2.0%. The number of homes sold has also fallen sharply compared with a year ago.",
+      "summary_zh": "房地产数据公司Cotality的数据显示，澳洲房价在11月下跌了1.7%，是至少40年来最大的单月跌幅。目前全国房价已比最近的高点低了8.5%。在各首府城市中，布里斯班和珀斯跌得最多，分别下跌3.0%和2.5%，悉尼则下跌了2.0%。与一年前相比，房屋成交量也大幅下降。",
+      "why_zh": "房价是澳洲人最关心的话题之一，无论你是租房、买房还是在观望，这个数据都和生活息息相关。“steepest（最陡的、最大幅度的）”“sharply（急剧地）”是财经新闻描述涨跌时的高频词。",
       "image": "",
       "image_credit": "",
-      "source": "Reuters (via MLQ.ai, SRN News, MarketScreener, TradingView); The Washington Post; IndexBox; The Agile Brand Guide",
-      "url": "https://www.washingtonpost.com/business/2026/11/29/black-friday-online-spending-climbs-131-billion-data-shows/",
+      "source": "Cotality; Broker Daily; Kalkine; N環球 (NGlobe News); Time News; MLQ.ai",
+      "url": "https://www.cotality.com/au/insights/articles/australian-home-values-post-largest-decline-in-at-least-40-years",
       "vocab": [
         {
-          "word": "forecast",
-          "phonetic": "/ˈfɔːkɑːst/",
-          "pos": "n.",
-          "zh": "预测，预报",
-          "example": "That was 11.1% more than last year and higher than Adobe's own forecast."
+          "word": "steepest",
+          "phonetic": "/ˈstiːpɪst/",
+          "pos": "adj.",
+          "zh": "（下降或上升）幅度最大的，最陡的",
+          "example": "Australian home values fell 1.7% in November, according to property data firm Cotality, the steepest monthly drop in at least 40 years."
         },
         {
-          "word": "foot traffic",
-          "phonetic": "/ˈfʊt ˌtræfɪk/",
-          "pos": "n.",
-          "zh": "（实体店的）客流量，人流量",
-          "example": "At the same time, reports said foot traffic in physical stores fell."
+          "word": "sharply",
+          "phonetic": "/ˈʃɑːpli/",
+          "pos": "adv.",
+          "zh": "急剧地，大幅地",
+          "example": "The number of homes sold has also fallen sharply compared with a year ago."
         }
       ],
       "explain": {
-        "one_liner": "美国人“黑五”在网上花了创纪录的131亿美元，实体店客流却下降了。",
+        "one_liner": "澳洲房价11月跌了1.7%，是至少40年来跌得最狠的一个月。",
         "facts": [
           {
-            "icon": "🛍️",
-            "name": "黑色星期五",
-            "text": "美国感恩节后的购物日，今年网购消费创下131亿美元的纪录。"
+            "icon": "🏠",
+            "name": "Cotality",
+            "text": "房地产数据公司，每月发布澳洲房价指数。"
+          },
+          {
+            "icon": "📉",
+            "name": "11月房价",
+            "text": "全国下跌1.7%，是至少40年来最大的单月跌幅。"
+          },
+          {
+            "icon": "📊",
+            "name": "距离高点",
+            "text": "全国房价已比最近的高点低8.5%。"
+          },
+          {
+            "icon": "🌆",
+            "name": "布里斯班和珀斯",
+            "text": "首府城市中跌得最多，分别下跌3.0%和2.5%。"
+          },
+          {
+            "icon": "🌉",
+            "name": "悉尼",
+            "text": "11月下跌2.0%。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "Cotality",
+            "b": "澳洲房价",
+            "type": "neutral",
+            "label": "发布最新数据"
+          },
+          {
+            "a": "布里斯班和珀斯",
+            "b": "全国房价下跌",
+            "type": "bad",
+            "label": "跌幅领先"
+          },
+          {
+            "a": "房价下跌",
+            "b": "房屋成交量",
+            "type": "bad",
+            "label": "成交也大幅减少"
+          }
+        ],
+        "points": [
+          "11月澳洲房价下跌1.7%，创至少40年来最大单月跌幅。",
+          "全国房价比最近的高点低了8.5%。",
+          "布里斯班跌3.0%、珀斯跌2.5%、悉尼跌2.0%。",
+          "和一年前相比，房屋成交量也大幅下降。"
+        ],
+        "relevance": "房价直接影响澳洲人的消费信心：房子“缩水”时，很多家庭会更谨慎地花钱，这会影响零售、家居、装修和地产相关品牌的营销预算和策略。如果你在悉尼生活，也能更好地判断租房或买房的时机。用英文读懂这些数据，在和同事聊市场时更有底气。",
+        "phrase": {
+          "en": "the property market cools",
+          "zh": "房地产市场降温"
+        }
+      }
+    },
+    {
+      "category": "australia",
+      "title_en": "Faber-Castell children's sand gardening kit recalled in Australia over asbestos risk",
+      "title_zh": "辉柏嘉儿童沙子种植套装在澳召回，原因是可能含石棉",
+      "search_zh": "辉柏嘉 Faber-Castell 召回 石棉 Plant and Grow Woodland Forest 儿童 沙子 种植套装 ACCC 新西兰",
+      "summary_en": "A children's sand gardening kit made by Faber-Castell has been recalled in Australia because of a possible asbestos risk. The recall of the Plant and Grow Woodland Forest kit follows a recall in New Zealand, where tests found asbestos in craft-sand products. Faber-Castell says the Australian kit came from a different batch and contamination has not been confirmed, but it is being recalled as a precaution. People who own the kit are told to stop using it, follow official advice on safe disposal and contact the company for a refund.",
+      "summary_zh": "辉柏嘉（Faber-Castell）生产的一款儿童沙子种植套装，因为可能存在石棉风险，已在澳洲被召回。这款“Plant and Grow Woodland Forest”套装的召回，是在新西兰召回相关产品之后进行的——新西兰的检测在手工彩沙产品中发现了石棉。辉柏嘉表示，澳洲销售的套装来自不同批次，目前并未确认受到污染，但出于预防考虑仍然召回。购买了这款套装的人被告知停止使用，按照官方建议安全处理，并联系公司申请退款。",
+      "why_zh": "家里有小朋友的家庭都会关心这类产品安全消息，也是身边朋友会转发的话题。“precaution（预防措施）”“disposal（处理、丢弃）”是召回公告和安全提示里的常见词。",
+      "image": "",
+      "image_credit": "",
+      "source": "ABC News; Mix 104.9; News Minimalist; Matrix News; Beloud; Archynewsy",
+      "url": "https://www.abc.net.au/news/2026-12-01/act-faber-castell-gardening-kit-recall-asbestos-coloured-sand/107442654",
+      "vocab": [
+        {
+          "word": "precaution",
+          "phonetic": "/prɪˈkɔːʃn/",
+          "pos": "n.",
+          "zh": "预防措施，防范",
+          "example": "Faber-Castell says the Australian kit came from a different batch and contamination has not been confirmed, but it is being recalled as a precaution."
+        },
+        {
+          "word": "disposal",
+          "phonetic": "/dɪˈspəʊzl/",
+          "pos": "n.",
+          "zh": "处理，丢弃",
+          "example": "People who own the kit are told to stop using it, follow official advice on safe disposal and contact the company for a refund."
+        }
+      ],
+      "explain": {
+        "one_liner": "一款辉柏嘉儿童沙子种植套装因可能含石棉，在澳洲被召回。",
+        "facts": [
+          {
+            "icon": "🖍️",
+            "name": "辉柏嘉（Faber-Castell）",
+            "text": "知名文具和儿童手工用品品牌，这款套装由它生产。"
+          },
+          {
+            "icon": "🌱",
+            "name": "Plant and Grow Woodland Forest",
+            "text": "被召回的儿童沙子种植套装。"
+          },
+          {
+            "icon": "⚠️",
+            "name": "石棉",
+            "text": "一种有害物质，这次召回就是因为可能存在石棉风险。"
+          },
+          {
+            "icon": "🇳🇿",
+            "name": "新西兰",
+            "text": "之前已召回相关产品，检测在手工彩沙产品中发现了石棉。"
+          },
+          {
+            "icon": "💰",
+            "name": "退款",
+            "text": "购买者应停止使用、安全处理，并联系公司退款。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "新西兰召回",
+            "b": "澳洲召回",
+            "type": "cause",
+            "label": "随后在澳洲召回"
+          },
+          {
+            "a": "辉柏嘉",
+            "b": "澳洲套装",
+            "type": "neutral",
+            "label": "称批次不同、未确认污染"
+          },
+          {
+            "a": "辉柏嘉",
+            "b": "购买者",
+            "type": "good",
+            "label": "提供退款"
+          }
+        ],
+        "points": [
+          "辉柏嘉一款儿童沙子种植套装在澳洲被召回。",
+          "此前新西兰召回相关产品，检测发现手工彩沙中含石棉。",
+          "公司称澳洲的套装批次不同、污染未确认，召回是为了预防。",
+          "购买者要停止使用、安全处理，并联系公司退款。"
+        ],
+        "relevance": "产品召回是对品牌信任的考验：公司如何快速、透明地沟通，会直接影响消费者怎么看这个品牌。做营销的人可以从中学习危机沟通的做法。如果家里或朋友家有小朋友，也可以检查一下有没有这款套装。",
+        "phrase": {
+          "en": "recall as a precaution",
+          "zh": "出于预防而召回"
+        }
+      }
+    },
+    {
+      "category": "world",
+      "title_en": "\"Slopaganda\" is named Oxford's Word of the Year for 2026",
+      "title_zh": "“Slopaganda（AI垃圾宣传）”当选2026年牛津年度词汇",
+      "search_zh": "牛津年度词汇 2026 slopaganda AI垃圾宣传 doomerism microdrama 微短剧 post-literate rage bait brain rot",
+      "summary_en": "Oxford University Press has named \"slopaganda\" its Word of the Year for 2026. The word is a blend of \"slop\", meaning low-quality AI material, and \"propaganda\", and describes low-quality propaganda made with generative AI and spread widely online, especially on social media. It beat three other shortlisted words, doomerism, microdrama and post-literate, and follows \"rage bait\" in 2025 and \"brain rot\" in 2024. Oxford said use of the word rose by about 1,300% compared with 2025, and that the choice was based on its language data, a public vote and public commentary.",
+      "summary_zh": "牛津大学出版社将“slopaganda”评选为2026年度词汇。这个词由“slop”（低质量的AI内容）和“propaganda”（宣传）组合而成，指用生成式AI制作、在网上尤其是社交媒体上广泛传播的低质量宣传内容。它击败了另外三个入围词——doomerism（末日悲观论）、microdrama（微短剧）和post-literate（后读写时代），接替了2025年的“rage bait”（愤怒诱饵）和2024年的“brain rot”（脑腐）。牛津表示，这个词的使用频率比2025年增长了约1300%，评选依据包括语言数据、公众投票和公众评论。",
+      "why_zh": "年度词汇反映了一年里大家最关心的话题，今年的词和AI、社交媒体密切相关。“blend（混合词）”“shortlisted（入围的）”在聊语言、评奖时都很常用。",
+      "image": "",
+      "image_credit": "",
+      "source": "ABC News; The Washington Post (AP); NBC News; ThePrint; The Statesman; Yahoo News",
+      "url": "https://www.abc.net.au/news/2026-12-01/slopaganda-named-oxford-2026-word-of-the-year/107446432",
+      "vocab": [
+        {
+          "word": "blend",
+          "phonetic": "/blend/",
+          "pos": "n.",
+          "zh": "混合；（语言学）混合词",
+          "example": "The word is a blend of \"slop\", meaning low-quality AI material, and \"propaganda\", and describes low-quality propaganda made with generative AI and spread widely online, especially on social media."
+        },
+        {
+          "word": "shortlisted",
+          "phonetic": "/ˈʃɔːtlɪstɪd/",
+          "pos": "adj.",
+          "zh": "入围的，进入候选名单的",
+          "example": "It beat three other shortlisted words, doomerism, microdrama and post-literate, and follows \"rage bait\" in 2025 and \"brain rot\" in 2024."
+        }
+      ],
+      "explain": {
+        "one_liner": "牛津2026年度词汇是“slopaganda”，指用AI批量制造、在网上到处传播的低质量宣传内容。",
+        "facts": [
+          {
+            "icon": "📚",
+            "name": "牛津大学出版社",
+            "text": "每年评选一个“年度词汇”，今年选了slopaganda。"
+          },
+          {
+            "icon": "🤖",
+            "name": "slopaganda",
+            "text": "slop（低质量AI内容）+ propaganda（宣传）组合成的新词。"
+          },
+          {
+            "icon": "📋",
+            "name": "其他入围词",
+            "text": "doomerism（末日悲观论）、microdrama（微短剧）、post-literate（后读写时代）。"
           },
           {
             "icon": "📈",
-            "name": "Adobe Analytics",
-            "text": "跟踪美国网购数据的机构，称今年比去年增长11.1%，高于它自己的预测。"
+            "name": "使用频率",
+            "text": "比2025年增长了约1300%。"
           },
           {
-            "icon": "🏬",
-            "name": "实体店",
-            "text": "有报道称，今年“黑五”实体店客流量下降。"
-          },
-          {
-            "icon": "💻",
-            "name": "网络星期一",
-            "text": "黑五之后的网购日，Adobe预计美国网购消费将超过150亿美元。"
-          },
-          {
-            "icon": "🎮",
-            "name": "GTA VI",
-            "text": "热门游戏《侠盗猎车手6》，和打折电子产品一起被看作推动消费的因素。"
+            "icon": "🏆",
+            "name": "往年词汇",
+            "text": "2025年是“rage bait”，2024年是“brain rot”。"
           }
         ],
         "relations": [
           {
-            "a": "美国消费者",
-            "b": "网购",
-            "type": "good",
-            "label": "黑五花了131亿美元"
-          },
-          {
-            "a": "美国消费者",
-            "b": "实体店",
-            "type": "bad",
-            "label": "客流量下降"
-          },
-          {
-            "a": "GTA VI和打折电子产品",
-            "b": "网络星期一销售",
+            "a": "生成式AI",
+            "b": "slopaganda",
             "type": "cause",
-            "label": "预计带动消费"
+            "label": "被用来制作低质量宣传"
+          },
+          {
+            "a": "社交媒体",
+            "b": "slopaganda",
+            "type": "neutral",
+            "label": "主要传播渠道"
+          },
+          {
+            "a": "slopaganda",
+            "b": "其他三个入围词",
+            "type": "good",
+            "label": "胜出"
           }
         ],
         "points": [
-          "美国“黑五”网购消费创纪录，达到131亿美元。",
-          "比去年增长11.1%，也超过了Adobe的预测。",
-          "有报道称实体店客流量下降。",
-          "Adobe预计“网络星期一”网购消费将超过150亿美元。"
+          "牛津大学出版社将slopaganda评为2026年度词汇。",
+          "它指用生成式AI制作、在社交媒体等网上广泛传播的低质量宣传内容。",
+          "它击败了doomerism、microdrama和post-literate。",
+          "这个词的使用频率比2025年增长约1300%。"
         ],
-        "relevance": "澳洲的“黑五”和“网络星期一”促销越来越火，很多零售品牌都参考美国的数据来安排预算和活动。网购增长、实体店客流下降，说明线上渠道和数字营销越来越重要。看懂这些数字，能帮你在工作汇报里更好地讲清楚市场趋势。",
+        "relevance": "做营销离不开社交媒体和AI工具，“slopaganda”提醒我们：受众越来越反感低质量的AI内容。品牌如果用AI做内容，更要注重质量和真实感，才能赢得信任。这个词也很适合拿来和同事聊天，显得你很懂最新的网络话题。",
         "phrase": {
-          "en": "shop till you drop",
-          "zh": "买到停不下来，疯狂购物"
+          "en": "AI slop",
+          "zh": "AI垃圾内容（指粗制滥造的AI生成内容）"
         }
       }
     }
