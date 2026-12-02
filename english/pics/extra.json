@@ -9258,5 +9258,209 @@
         ]
       }
     ]
+  },
+  {
+    "id": "sports-2",
+    "added": "2026-12-03",
+    "name": "运动 2",
+    "icon": "🏅",
+    "prompt": "这个怎么说？",
+    "items": [
+      {
+        "emoji": "🎾",
+        "w": "ace",
+        "ph": "/eɪs/",
+        "pos": "n./v.",
+        "zh": "（网球）发球直接得分；搞定",
+        "ex": "She aced the job interview.",
+        "tip": "ace an exam = 考得很好",
+        "accept": [
+          "ace",
+          "serve an ace"
+        ],
+        "near": [
+          "smash"
+        ]
+      },
+      {
+        "emoji": "⚾",
+        "w": "curveball",
+        "ph": "/ˈkɜːvbɔːl/",
+        "pos": "n.",
+        "zh": "曲线球；意外难题",
+        "ex": "The client threw us a curveball with a new deadline.",
+        "tip": "throw sb a curveball = 给某人出难题",
+        "accept": [
+          "curveball",
+          "curve ball"
+        ],
+        "near": [
+          "spike"
+        ]
+      },
+      {
+        "emoji": "🏐",
+        "w": "spike",
+        "ph": "/spaɪk/",
+        "pos": "v./n.",
+        "zh": "（排球）扣球；激增",
+        "ex": "There's been a spike in online orders this week.",
+        "tip": "spike 也表示“数字飙升”",
+        "accept": [
+          "spike",
+          "spiking"
+        ],
+        "near": [
+          "smash"
+        ]
+      },
+      {
+        "emoji": "🏸",
+        "w": "smash",
+        "ph": "/smæʃ/",
+        "pos": "n./v.",
+        "zh": "扣杀；大获成功",
+        "ex": "Her new campaign was a smash hit.",
+        "tip": "smash hit = 大热作品",
+        "accept": [
+          "smash",
+          "smash hit"
+        ],
+        "near": [
+          "spike"
+        ]
+      },
+      {
+        "emoji": "🥏",
+        "w": "frisbee",
+        "ph": "/ˈfrɪzbi/",
+        "pos": "n.",
+        "zh": "飞盘",
+        "ex": "Let's play frisbee in the park after lunch.",
+        "tip": "ultimate frisbee 极限飞盘",
+        "accept": [
+          "frisbee",
+          "flying disc"
+        ],
+        "near": [
+          "skateboard"
+        ]
+      },
+      {
+        "emoji": "🛹",
+        "w": "skateboard",
+        "ph": "/ˈskeɪtbɔːd/",
+        "pos": "n.",
+        "zh": "滑板",
+        "ex": "He skateboards to work along the bike path.",
+        "tip": "skate park 滑板公园",
+        "accept": [
+          "skateboard",
+          "skating",
+          "skate"
+        ],
+        "near": [
+          "snowboard"
+        ]
+      },
+      {
+        "emoji": "🎿",
+        "w": "ski",
+        "ph": "/skiː/",
+        "pos": "v./n.",
+        "zh": "滑雪",
+        "ex": "We're going skiing at Thredbo in July.",
+        "tip": "澳洲滑雪去 Thredbo / Perisher；ski trip",
+        "accept": [
+          "ski",
+          "skiing"
+        ],
+        "near": [
+          "snowboard"
+        ]
+      },
+      {
+        "emoji": "🏂",
+        "w": "snowboard",
+        "ph": "/ˈsnəʊbɔːd/",
+        "pos": "n./v.",
+        "zh": "单板滑雪",
+        "ex": "I tried snowboarding and fell over a hundred times.",
+        "tip": "双板 skiing，单板 snowboarding",
+        "accept": [
+          "snowboard",
+          "snowboarding"
+        ],
+        "near": [
+          "ski"
+        ]
+      },
+      {
+        "emoji": "⛸️",
+        "w": "ice skating",
+        "ph": "/ˈaɪs ˌskeɪtɪŋ/",
+        "pos": "n.",
+        "zh": "滑冰",
+        "ex": "The kids want to go ice skating these holidays.",
+        "tip": "ice rink 溜冰场",
+        "accept": [
+          "ice skating",
+          "skating",
+          "ice skate"
+        ],
+        "near": [
+          "ski"
+        ]
+      },
+      {
+        "emoji": "🚣",
+        "w": "rowing",
+        "ph": "/ˈrəʊɪŋ/",
+        "pos": "n.",
+        "zh": "划船（赛艇）",
+        "ex": "He does rowing on the river every Saturday.",
+        "tip": "row 读 /rəʊ/（划船）；row /raʊ/ 是吵架",
+        "accept": [
+          "rowing",
+          "row"
+        ],
+        "near": [
+          "wrestling"
+        ]
+      },
+      {
+        "emoji": "🤼",
+        "w": "wrestling",
+        "ph": "/ˈreslɪŋ/",
+        "pos": "n.",
+        "zh": "摔跤",
+        "ex": "My nephew is obsessed with wrestling on TV.",
+        "tip": "w 和 t 都不发音：/ˈreslɪŋ/；wrestle with a problem 苦苦应对",
+        "accept": [
+          "wrestling",
+          "wrestle"
+        ],
+        "near": [
+          "rowing"
+        ]
+      },
+      {
+        "emoji": "🥅",
+        "w": "score a goal",
+        "ph": "/ˌskɔːr ə ˈɡəʊl/",
+        "pos": "phr.",
+        "zh": "进球",
+        "ex": "She scored a goal in the last minute.",
+        "tip": "goal 也是“目标”",
+        "accept": [
+          "score a goal",
+          "score",
+          "goal"
+        ],
+        "near": [
+          "ace"
+        ]
+      }
+    ]
   }
 ]
