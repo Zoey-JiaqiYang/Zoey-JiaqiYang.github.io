@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T01:56:17+11:00",
+  "items": [
+    {
+      "category": "markets",
+      "title_en": "Australia's economy grows just 0.3% in the September quarter",
+      "title_zh": "澳洲经济9月季度仅增长0.3%，低于预期",
+      "search_zh": "澳洲 GDP 9月季度 增长0.3% 年增长1.9% 数据中心 商业投资 家庭消费 Chalmers",
+      "summary_en": "Australia's economy grew 0.3% in the September quarter, according to the Australian Bureau of Statistics, a weaker result than economists had expected. Annual growth slowed to 1.9%. Business investment jumped 6.6% in the quarter, driven largely by spending on data centres and energy infrastructure, but many of the parts were imported, which limited the boost to growth. Household spending remained subdued as consumers shifted towards essentials and away from discretionary purchases, and Treasurer Jim Chalmers pointed to higher interest rates and oil prices as major headwinds.",
+      "summary_zh": "澳洲统计局的数据显示，澳洲经济在9月季度增长了0.3%，低于经济学家的预期。全年增长率放缓至1.9%。商业投资在这个季度大增6.6%，主要来自数据中心和能源基础设施方面的支出，但很多零部件是进口的，这削弱了对经济增长的拉动作用。家庭消费依然疲软，消费者把钱更多花在必需品上、减少非必需品的购买；财长Jim Chalmers指出，更高的利率和油价是经济面临的主要逆风。",
+      "why_zh": "GDP是衡量一个国家经济“体温”的核心数据，这次的结果说明澳洲人正在“省着花钱”。“subdued（疲软的、低迷的）”“headwinds（逆风、不利因素）”是财经新闻里描述经济状况的高频词。",
+      "image": "",
+      "image_credit": "",
+      "source": "Australian Bureau of Statistics; ABC News; The Brief; MLQ.ai; Factrail; IndexBox",
+      "url": "https://www.abc.net.au/news/2026-12-02/gdp-q3-economic-growth/107450724",
+      "vocab": [
+        {
+          "word": "subdued",
+          "phonetic": "/səbˈdjuːd/",
+          "pos": "adj.",
+          "zh": "疲软的，低迷的",
+          "example": "Household spending remained subdued as consumers shifted towards essentials and away from discretionary purchases, and Treasurer Jim Chalmers pointed to higher interest rates and oil prices as major headwinds."
+        },
+        {
+          "word": "infrastructure",
+          "phonetic": "/ˈɪnfrəstrʌktʃə(r)/",
+          "pos": "n.",
+          "zh": "基础设施",
+          "example": "Business investment jumped 6.6% in the quarter, driven largely by spending on data centres and energy infrastructure, but many of the parts were imported, which limited the boost to growth."
+        }
+      ],
+      "explain": {
+        "one_liner": "澳洲经济9月季度只增长0.3%，企业在大力投资，但普通家庭在节省开支。",
+        "facts": [
+          {
+            "icon": "📊",
+            "name": "澳洲统计局（ABS）",
+            "text": "发布季度经济数据，这次显示9月季度GDP增长0.3%。"
+          },
+          {
+            "icon": "📉",
+            "name": "全年增长",
+            "text": "放缓至1.9%，而且比经济学家预期的要弱。"
+          },
+          {
+            "icon": "🖥️",
+            "name": "数据中心",
+            "text": "带动商业投资在这个季度大增6.6%，能源基础设施也是重要推动力。"
+          },
+          {
+            "icon": "📦",
+            "name": "进口零部件",
+            "text": "很多零部件来自海外，削弱了投资对经济增长的拉动。"
+          },
+          {
+            "icon": "🛒",
+            "name": "家庭消费",
+            "text": "依然疲软，大家更多花在必需品上，少买非必需品。"
+          },
+          {
+            "icon": "👔",
+            "name": "财长Jim Chalmers",
+            "text": "指出更高的利率和油价是主要的不利因素。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "数据中心和能源投资",
+            "b": "商业投资",
+            "type": "good",
+            "label": "推动大增6.6%"
+          },
+          {
+            "a": "进口零部件",
+            "b": "经济增长",
+            "type": "bad",
+            "label": "削弱拉动作用"
+          },
+          {
+            "a": "更高的利率和油价",
+            "b": "家庭消费",
+            "type": "cause",
+            "label": "让消费者更谨慎"
+          },
+          {
+            "a": "消费者",
+            "b": "非必需品",
+            "type": "bad",
+            "label": "减少购买"
+          }
+        ],
+        "points": [
+          "澳洲经济9月季度增长0.3%，低于预期。",
+          "全年增长放缓至1.9%。",
+          "数据中心和能源基础设施带动商业投资增长6.6%，但很多零部件靠进口。",
+          "家庭消费疲软，消费者把钱集中花在必需品上。"
+        ],
+        "relevance": "消费者从“想买的”转向“必须买的”，对营销人来说是很重要的信号：非必需品品牌可能要更强调性价比和实用价值，促销和预算安排也要更谨慎。同时，数据中心等科技投资在升温，B2B和科技相关的营销机会可能更多。在会议上能用英文讲清楚这些宏观背景，会很加分。",
+        "phrase": {
+          "en": "tighten their belts",
+          "zh": "勒紧裤腰带，节省开支"
+        }
+      }
+    },
+    {
+      "category": "world",
+      "title_en": "Gaia space telescope releases a huge new map of about two billion stars",
+      "title_zh": "盖亚太空望远镜发布约20亿颗恒星的超大银河系地图",
+      "search_zh": "盖亚 Gaia DR4 欧洲航天局 ESA 20亿颗恒星 银河系地图 23个休眠黑洞 400TB",
+      "summary_en": "The European Space Agency has released the biggest set of data yet from its Gaia space telescope, mapping about two billion stars in our galaxy, the Milky Way. The release covers roughly the first five and a half years of the mission and contains more than 400 terabytes of data. It adds 23 dormant black holes, bringing the total found by Gaia to 26, and includes thousands of possible planets orbiting other stars. The catalogue records the positions, motions and brightness of stars, and the rest of the mission's data is expected in a future release.",
+      "summary_zh": "欧洲航天局发布了盖亚（Gaia）太空望远镜迄今最大的一批数据，绘制了我们所在的银河系中约20亿颗恒星的地图。这次发布的数据大约涵盖任务的前五年半，数据量超过400TB。其中新增了23个休眠黑洞，使盖亚发现的黑洞总数达到26个，另外还包括数千颗可能存在的、绕着其他恒星运行的行星。这份星表记录了恒星的位置、运动和亮度，剩余的任务数据预计会在今后的发布中公开。",
+      "why_zh": "这是天文学的大新闻，“给银河系拍全家福”这种话题很适合拿来闲聊。“dormant（休眠的）”“catalogue（目录、星表）”既能用在科学话题，也能用在日常生活和工作里。",
+      "image": "",
+      "image_credit": "",
+      "source": "ESA; Nanowerk/Scimex; Particle; MLQ.ai; Space and Sky; CASRAI; ABC News",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "vocab": [
+        {
+          "word": "dormant",
+          "phonetic": "/ˈdɔːmənt/",
+          "pos": "adj.",
+          "zh": "休眠的，暂时不活跃的",
+          "example": "It adds 23 dormant black holes, bringing the total found by Gaia to 26, and includes thousands of possible planets orbiting other stars."
+        },
+        {
+          "word": "catalogue",
+          "phonetic": "/ˈkætəlɒɡ/",
+          "pos": "n.",
+          "zh": "目录；（天文）星表",
+          "example": "The catalogue records the positions, motions and brightness of stars, and the rest of the mission's data is expected in a future release."
+        }
+      ],
+      "explain": {
+        "one_liner": "欧洲航天局用盖亚望远镜的数据，给银河系里约20亿颗恒星画了一张超大地图。",
+        "facts": [
+          {
+            "icon": "🛰️",
+            "name": "盖亚（Gaia）",
+            "text": "欧洲航天局的太空望远镜，专门测量恒星。"
+          },
+          {
+            "icon": "🌌",
+            "name": "约20亿颗恒星",
+            "text": "这次地图覆盖了银河系里大约20亿颗恒星。"
+          },
+          {
+            "icon": "💾",
+            "name": "超过400TB",
+            "text": "数据量巨大，大约涵盖任务的前五年半。"
+          },
+          {
+            "icon": "⚫",
+            "name": "休眠黑洞",
+            "text": "新增23个，盖亚发现的总数达到26个。"
+          },
+          {
+            "icon": "🪐",
+            "name": "可能的行星",
+            "text": "包括数千颗可能绕其他恒星运行的行星。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "欧洲航天局",
+            "b": "盖亚望远镜",
+            "type": "neutral",
+            "label": "发布数据"
+          },
+          {
+            "a": "盖亚数据",
+            "b": "休眠黑洞",
+            "type": "good",
+            "label": "新增23个"
+          },
+          {
+            "a": "这次发布",
+            "b": "未来发布",
+            "type": "neutral",
+            "label": "剩余数据之后公开"
+          }
+        ],
+        "points": [
+          "这是盖亚望远镜迄今最大的一批数据，覆盖约20亿颗恒星。",
+          "数据量超过400TB，大约涵盖任务的前五年半。",
+          "新增23个休眠黑洞，总数达到26个，还有数千颗可能的行星。",
+          "剩余的任务数据预计会在今后发布。"
+        ],
+        "relevance": "太空和科学话题在社交媒体上很容易引发好奇和分享，很多品牌会借这类“宇宙级”新闻做创意内容。“2 billion stars”这种大数字也是写吸睛标题的好素材。在澳洲，和同事聊天时提到这类新闻，也是轻松又不敏感的话题。",
+        "phrase": {
+          "en": "a treasure trove of data",
+          "zh": "数据宝库"
+        }
+      }
+    },
+    {
+      "category": "entertainment",
+      "title_en": "Film star Gong Li to lead a TV drama for the first time",
+      "title_zh": "巩俐首部电视剧官宣，优酷出品聚焦母子情",
+      "search_zh": "巩俐 首部电视剧 官宣 优酷 母子 红高粱",
+      "summary_en": "Chinese video platform Youku has announced that film star Gong Li will take the lead role in a TV drama for the first time. The series will tell the story of a mother and her son, and Gong Li will also have a key creative role behind the scenes. Gong Li, who became famous with the 1987 film \"Red Sorghum\", has worked almost entirely in cinema during a career of nearly 40 years. Youku released a poster with the announcement, but the show's title, other cast members and release date have not yet been revealed.",
+      "summary_zh": "中国视频平台优酷宣布，电影明星巩俐将首次担任电视剧主演。这部剧讲述一对母子的故事，巩俐还将在幕后承担重要的创作工作。巩俐凭借1987年的电影《红高粱》成名，在近40年的演艺生涯中几乎只拍电影。优酷在官宣时发布了一张海报，但剧名、其他演员和上线时间都还没有公布。",
+      "why_zh": "“影后首次拍剧”在微博上引发热议，也反映出电影明星转战长剧集的潮流。“lead role（主角）”“revealed（公布、揭晓）”是聊影视娱乐新闻时的常用表达。",
+      "image": "",
+      "image_credit": "",
+      "source": "Variety; Deadline; PR Newswire; Sina News",
+      "url": "https://variety.com/2026/tv/news/gong-li-tv-drama-debut-youku-mother-son-series-1236963000/",
+      "vocab": [
+        {
+          "word": "lead role",
+          "phonetic": "/liːd rəʊl/",
+          "pos": "n.",
+          "zh": "主角",
+          "example": "Chinese video platform Youku has announced that film star Gong Li will take the lead role in a TV drama for the first time."
+        },
+        {
+          "word": "revealed",
+          "phonetic": "/rɪˈviːld/",
+          "pos": "v.",
+          "zh": "公布，揭晓（reveal的过去分词）",
+          "example": "Youku released a poster with the announcement, but the show's title, other cast members and release date have not yet been revealed."
+        }
+      ]
+    }
+  ]
+}
