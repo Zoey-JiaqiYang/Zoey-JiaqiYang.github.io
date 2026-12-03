@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T01:56:59+11:00",
+  "items": [
+    {
+      "category": "markets",
+      "title_en": "Legendary investor Warren Buffett dies at 96",
+      "title_zh": "“股神”巴菲特去世，享年96岁",
+      "search_zh": "巴菲特 去世 96岁 伯克希尔·哈撒韦 股神 奥马哈先知 Greg Abel 霍华德·巴菲特",
+      "summary_en": "Warren Buffett, the legendary investor who turned Berkshire Hathaway into a business giant, has died at the age of 96. Berkshire Hathaway confirmed his death in a statement on Tuesday, US time, saying he had passed away peacefully. Known as the \"Oracle of Omaha\", Buffett had already handed the chief executive role to his long-time deputy Greg Abel at the start of 2026, and his son Howard Buffett is now chairman of the board. Warm tributes poured in from business leaders around the world, including Microsoft co-founder Bill Gates and Apple chief executive Tim Cook.",
+      "summary_zh": "传奇投资人沃伦·巴菲特去世，享年96岁，他把伯克希尔·哈撒韦打造成了一家商业巨头。伯克希尔·哈撒韦在美国时间周二发表声明，确认了他去世的消息，并表示他走得很安详。巴菲特被称为“奥马哈先知”，他在2026年初就已把首席执行官一职交给了长期副手Greg Abel，而他的儿子Howard Buffett现任董事长。世界各地的商界领袖纷纷发文悼念，其中包括微软联合创始人比尔·盖茨和苹果首席执行官蒂姆·库克。",
+      "why_zh": "巴菲特是全世界最有名的投资人，他的去世是财经界的大事件，很多人会在工作和生活中聊到。“legendary（传奇的）”“tributes（悼念、致敬）”在新闻和日常英语里都很常用。",
+      "image": "",
+      "image_credit": "",
+      "source": "ABC News (US); Fox Business; CNBC; Yahoo Finance; Daily Herald; Japan Times/Reuters; IBTimes UK",
+      "url": "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758",
+      "vocab": [
+        {
+          "word": "legendary",
+          "phonetic": "/ˈledʒəndri/",
+          "pos": "adj.",
+          "zh": "传奇的，大名鼎鼎的",
+          "example": "Warren Buffett, the legendary investor who turned Berkshire Hathaway into a business giant, has died at the age of 96."
+        },
+        {
+          "word": "tributes",
+          "phonetic": "/ˈtrɪbjuːts/",
+          "pos": "n.",
+          "zh": "悼念，致敬（tribute的复数）",
+          "example": "Warm tributes poured in from business leaders around the world, including Microsoft co-founder Bill Gates and Apple chief executive Tim Cook."
+        }
+      ],
+      "explain": {
+        "one_liner": "被称为“股神”的投资人巴菲特去世了，享年96岁，他亲手打造的伯克希尔·哈撒韦早已交到接班人手里。",
+        "facts": [
+          {
+            "icon": "👴",
+            "name": "沃伦·巴菲特",
+            "text": "传奇投资人，外号“奥马哈先知”，享年96岁。"
+          },
+          {
+            "icon": "🏢",
+            "name": "伯克希尔·哈撒韦",
+            "text": "巴菲特打造的商业巨头，在美国时间周二发声明确认他去世。"
+          },
+          {
+            "icon": "👔",
+            "name": "Greg Abel",
+            "text": "巴菲特的长期副手，2026年初接任首席执行官。"
+          },
+          {
+            "icon": "👨‍👦",
+            "name": "Howard Buffett",
+            "text": "巴菲特的儿子，现任董事长。"
+          },
+          {
+            "icon": "💐",
+            "name": "商界悼念",
+            "text": "比尔·盖茨、蒂姆·库克等商界领袖纷纷致敬。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "巴菲特",
+            "b": "伯克希尔·哈撒韦",
+            "type": "good",
+            "label": "打造成商业巨头"
+          },
+          {
+            "a": "巴菲特",
+            "b": "Greg Abel",
+            "type": "neutral",
+            "label": "2026年初交出CEO一职"
+          },
+          {
+            "a": "巴菲特",
+            "b": "Howard Buffett",
+            "type": "neutral",
+            "label": "由儿子担任董事长"
+          },
+          {
+            "a": "巴菲特去世",
+            "b": "商界领袖",
+            "type": "cause",
+            "label": "引发全球悼念"
+          }
+        ],
+        "points": [
+          "“股神”巴菲特去世，享年96岁。",
+          "伯克希尔·哈撒韦发表声明确认，说他走得很安详。",
+          "他生前已经安排好接班：Greg Abel任CEO，儿子Howard任董事长。",
+          "比尔·盖茨、蒂姆·库克等商界领袖纷纷悼念。"
+        ],
+        "relevance": "巴菲特是“个人品牌”的经典案例：一个外号“奥马哈先知”、一封股东信，就让全世界记住了他和他的公司。做营销的人可以从中学习如何用长期一致的形象建立信任。同时，这条新闻在澳洲的财经媒体和办公室里也会被广泛讨论，用英文聊上几句很加分。",
+        "phrase": {
+          "en": "the end of an era",
+          "zh": "一个时代的终结"
+        }
+      }
+    },
+    {
+      "category": "australia",
+      "title_en": "Sydney braces for a scorching Friday as an extreme heatwave hits NSW",
+      "title_zh": "悉尼周五迎来高温峰值，市区约37°C、西区约40°C",
+      "search_zh": "悉尼 热浪 周五 37度 西区 40度 极端热浪预警 全面禁火令 南风转变 新州",
+      "summary_en": "Sydney's temperatures are expected to peak today during a severe early-summer heatwave, with forecasts of about 37°C in the city and around 40°C in the western suburbs. The Bureau of Meteorology has issued an extreme heatwave warning for the Sydney Metropolitan, Illawarra and South Coast districts. The NSW Rural Fire Service has declared a total fire ban for Greater Sydney, where the fire danger rating is extreme. A gusty southerly change is forecast to arrive late on Friday, bringing cooler conditions after the heat.",
+      "summary_zh": "在一场严重的初夏热浪中，悉尼的气温预计今天达到峰值，预报显示市区约37°C，西部郊区约40°C。澳洲气象局已对悉尼都市区、伊拉瓦拉和南海岸地区发布极端热浪预警。新州乡村消防局已对大悉尼地区发布全面禁火令，那里的火灾危险等级为“极端”。一股阵风较强的南风转变预计在周五晚些时候到来，在高温过后带来较凉爽的天气。",
+      "why_zh": "这是今天悉尼人最关心的事，出门、上班、安排周末都要考虑高温。“peak（达到峰值）”“declared（宣布、发布）”在天气新闻和职场英语里都很常见。",
+      "image": "",
+      "image_credit": "",
+      "source": "ABC News; Weatherzone; Bureau of Meteorology; The New Daily; 1News; NGlobe News; ByteWire News",
+      "url": "https://www.abc.net.au/news/2026-12-02/severe-summer-heatwave-hot-weather-hits-australia/107447628",
+      "vocab": [
+        {
+          "word": "peak",
+          "phonetic": "/piːk/",
+          "pos": "v.",
+          "zh": "达到最高点，达到峰值",
+          "example": "Sydney's temperatures are expected to peak today during a severe early-summer heatwave, with forecasts of about 37°C in the city and around 40°C in the western suburbs."
+        },
+        {
+          "word": "declared",
+          "phonetic": "/dɪˈkleəd/",
+          "pos": "v.",
+          "zh": "宣布，正式发布（declare的过去分词）",
+          "example": "The NSW Rural Fire Service has declared a total fire ban for Greater Sydney, where the fire danger rating is extreme."
+        }
+      ],
+      "explain": {
+        "one_liner": "新州正经历严重热浪，悉尼今天最热，市区约37°C、西区约40°C，大悉尼还实行了全面禁火。",
+        "facts": [
+          {
+            "icon": "🌡️",
+            "name": "今日气温",
+            "text": "悉尼市区约37°C，西部郊区约40°C。"
+          },
+          {
+            "icon": "⚠️",
+            "name": "澳洲气象局（BoM）",
+            "text": "对悉尼都市区、伊拉瓦拉和南海岸发布极端热浪预警。"
+          },
+          {
+            "icon": "🔥",
+            "name": "新州乡村消防局（RFS）",
+            "text": "对大悉尼发布全面禁火令，火灾危险等级为“极端”。"
+          },
+          {
+            "icon": "🌬️",
+            "name": "南风转变",
+            "text": "预计周五晚些时候到来，带来较凉爽的天气。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "严重热浪",
+            "b": "悉尼气温",
+            "type": "cause",
+            "label": "推高到37–40°C"
+          },
+          {
+            "a": "高温天气",
+            "b": "火灾危险",
+            "type": "bad",
+            "label": "等级升到“极端”"
+          },
+          {
+            "a": "消防局",
+            "b": "大悉尼",
+            "type": "neutral",
+            "label": "发布全面禁火令"
+          },
+          {
+            "a": "南风转变",
+            "b": "高温",
+            "type": "good",
+            "label": "带来降温"
+          }
+        ],
+        "points": [
+          "悉尼今天是这轮热浪的高温峰值，西区可能达到40°C左右。",
+          "悉尼都市区、伊拉瓦拉和南海岸处于极端热浪预警中。",
+          "大悉尼实行全面禁火令，火灾危险等级为“极端”。",
+          "周五晚些时候南风转变到来，天气会凉快一些。"
+        ],
+        "relevance": "极端天气会直接影响消费者的行为：人们更少出门逛街，更多网购、外卖，也更需要空调、饮料、防晒等商品。营销人可以据此灵活调整广告投放和社媒内容，但要注意语气，避免在火灾风险高的时候做轻率的“高温促销”。另外，这也是澳洲同事之间最常见的寒暄话题。",
+        "phrase": {
+          "en": "a scorcher",
+          "zh": "大热天，酷热的一天"
+        }
+      }
+    },
+    {
+      "category": "china",
+      "title_en": "\"Token\" tops China's 2026 buzzwords list as AI words take half the spots",
+      "title_zh": "“词元”登顶2026年十大流行语，一半与AI相关",
+      "search_zh": "咬文嚼字 2026年十大流行语 词元 手搓 一人公司 人工智能",
+      "summary_en": "The Chinese language magazine Yaowen Jiaozi has released its annual list of the top 10 buzzwords, and \"ciyuan\", the Chinese word for \"token\", came first for 2026. Five of the ten words are directly linked to artificial intelligence, showing how AI has become part of everyday life and work in China. A token is the smallest unit of information that large language models process, and it is increasingly used to measure and price AI services. Other entries include \"shoucuo\", which describes making something entirely by hand without AI tools, and \"one-person company\", a business run by a single person with the help of AI.",
+      "summary_zh": "中国语言文字杂志《咬文嚼字》发布了年度十大流行语，“词元”（英文token）位居2026年榜首。十个词中有五个与人工智能直接相关，说明AI已经深入中国人的日常生活和工作。词元是大语言模型处理信息的最小单位，并越来越多地被用来衡量AI服务的用量和定价。其他上榜的词还有“手搓”，指完全不借助AI工具、全靠手工制作；以及“一人公司”，指一个人借助AI运营的企业。",
+      "why_zh": "年度流行语是了解社会热点的一扇窗，今年的榜单几乎就是一份“AI生活报告”。“buzzwords（流行语）”“entries（入选条目）”在营销和媒体工作里都很实用。",
+      "image": "",
+      "image_credit": "",
+      "source": "Sixth Tone; Tencent News; Sina Finance; Beijing Daily (bjd.com.cn); Guangming Online; NetEase; World Journal",
+      "url": "https://www.sixthtone.com/news/1019346",
+      "vocab": [
+        {
+          "word": "buzzwords",
+          "phonetic": "/ˈbʌzwɜːdz/",
+          "pos": "n.",
+          "zh": "流行语，时髦词（buzzword的复数）",
+          "example": "The Chinese language magazine Yaowen Jiaozi has released its annual list of the top 10 buzzwords, and \"ciyuan\", the Chinese word for \"token\", came first for 2026."
+        },
+        {
+          "word": "entries",
+          "phonetic": "/ˈentriz/",
+          "pos": "n.",
+          "zh": "（名单、比赛中的）条目，参赛项（entry的复数）",
+          "example": "Other entries include \"shoucuo\", which describes making something entirely by hand without AI tools, and \"one-person company\", a business run by a single person with the help of AI."
+        }
+      ],
+      "explain": {
+        "one_liner": "《咬文嚼字》公布2026年十大流行语，“词元”排第一，一半的词都和AI有关。",
+        "facts": [
+          {
+            "icon": "📖",
+            "name": "《咬文嚼字》",
+            "text": "中国的语言文字杂志，每年评选十大流行语。"
+          },
+          {
+            "icon": "🥇",
+            "name": "词元（token）",
+            "text": "2026年榜首，是大语言模型处理信息的最小单位，也用来给AI服务计量和定价。"
+          },
+          {
+            "icon": "🤖",
+            "name": "五个AI相关词",
+            "text": "十个流行语中有五个和人工智能直接相关。"
+          },
+          {
+            "icon": "✋",
+            "name": "手搓",
+            "text": "完全不借助AI工具、全靠手工制作。"
+          },
+          {
+            "icon": "👤",
+            "name": "一人公司",
+            "text": "一个人借助AI来运营的企业。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "人工智能",
+            "b": "十大流行语",
+            "type": "cause",
+            "label": "占了一半席位"
+          },
+          {
+            "a": "AI服务",
+            "b": "词元",
+            "type": "neutral",
+            "label": "用来计量和定价"
+          },
+          {
+            "a": "AI工具",
+            "b": "一人公司",
+            "type": "good",
+            "label": "让一个人也能开公司"
+          },
+          {
+            "a": "手搓",
+            "b": "AI工具",
+            "type": "neutral",
+            "label": "强调不用AI"
+          }
+        ],
+        "points": [
+          "“词元”成为2026年十大流行语第一名。",
+          "十个词中有五个与AI直接相关。",
+          "词元越来越多地被用来衡量和定价AI服务。",
+          "“手搓”和“一人公司”也上榜，反映了人们与AI的不同关系。"
+        ],
+        "relevance": "流行语就是消费者的“语言地图”，做营销的人了解它们，才能写出接地气的文案。面向澳洲华人社群做推广时，恰当用上“手搓”“一人公司”这类词能拉近距离。同时，“手搓”走红说明“人工制作”本身正在变成一种卖点，这对强调手工、真实感的品牌很有启发。",
+        "phrase": {
+          "en": "the word on everyone's lips",
+          "zh": "人人都在说的词"
+        }
+      }
+    }
+  ]
+}
