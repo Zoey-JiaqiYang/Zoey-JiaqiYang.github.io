@@ -9462,5 +9462,215 @@
         ]
       }
     ]
+  },
+  {
+    "id": "clothes-2",
+    "added": "2026-12-04",
+    "name": "穿搭 2",
+    "icon": "🛍",
+    "prompt": "这个怎么说？",
+    "items": [
+      {
+        "emoji": "🧢",
+        "w": "trucker cap",
+        "ph": "/ˈtrʌkə kæp/",
+        "pos": "n.",
+        "zh": "棒球帽（网眼帽）",
+        "ex": "He never leaves the house without his trucker cap.",
+        "tip": "baseball cap 棒球帽；beanie 毛线帽",
+        "accept": [
+          "trucker cap",
+          "cap",
+          "baseball cap"
+        ],
+        "near": [
+          "sun hat"
+        ]
+      },
+      {
+        "emoji": "👒",
+        "w": "sun hat",
+        "ph": "/ˈsʌn hæt/",
+        "pos": "n.",
+        "zh": "遮阳帽",
+        "ex": "Don't forget your sun hat — the UV is extreme today.",
+        "tip": "澳洲学校规定 No hat, no play",
+        "accept": [
+          "sun hat",
+          "wide-brimmed hat"
+        ],
+        "near": [
+          "top hat"
+        ]
+      },
+      {
+        "emoji": "🎩",
+        "w": "top hat",
+        "ph": "/ˌtɒp ˈhæt/",
+        "pos": "n.",
+        "zh": "高礼帽",
+        "ex": "He wore a top hat to the Melbourne Cup.",
+        "tip": "fascinator 是赛马会女士头饰",
+        "accept": [
+          "top hat",
+          "fascinator"
+        ],
+        "near": [
+          "sun hat"
+        ]
+      },
+      {
+        "emoji": "👢",
+        "w": "gumboots",
+        "ph": "/ˈɡʌmbuːts/",
+        "pos": "n.",
+        "zh": "雨靴，胶靴",
+        "ex": "Pop your gumboots on — the paddock is muddy.",
+        "tip": "澳洲说 gumboots，英国 wellies，美国 rain boots",
+        "accept": [
+          "gumboots",
+          "rain boots",
+          "wellies",
+          "boots"
+        ],
+        "near": [
+          "dress shoes"
+        ]
+      },
+      {
+        "emoji": "🩲",
+        "w": "budgie smugglers",
+        "ph": "/ˈbʌdʒi ˌsmʌɡləz/",
+        "pos": "n.",
+        "zh": "男士三角泳裤（澳洲俚语）",
+        "ex": "Half the blokes at Bondi were in budgie smugglers.",
+        "tip": "澳洲经典幽默俚语；也说 Speedos",
+        "accept": [
+          "budgie smugglers",
+          "speedos",
+          "budgies"
+        ],
+        "near": [
+          "bikini"
+        ]
+      },
+      {
+        "emoji": "👙",
+        "w": "bikini",
+        "ph": "/bɪˈkiːni/",
+        "pos": "n.",
+        "zh": "比基尼",
+        "ex": "She packed three bikinis for Bali.",
+        "tip": "one-piece 连体泳衣",
+        "accept": [
+          "bikini",
+          "two-piece"
+        ],
+        "near": [
+          "budgie smugglers"
+        ]
+      },
+      {
+        "emoji": "👚",
+        "w": "blouse",
+        "ph": "/blaʊz/",
+        "pos": "n.",
+        "zh": "女士衬衫",
+        "ex": "I'll wear a silk blouse to the client lunch.",
+        "tip": "读 /blaʊz/，不是 /bluːs/",
+        "accept": [
+          "blouse",
+          "top"
+        ],
+        "near": [
+          "jeans"
+        ]
+      },
+      {
+        "emoji": "👖",
+        "w": "jeans",
+        "ph": "/dʒiːnz/",
+        "pos": "n.",
+        "zh": "牛仔裤",
+        "ex": "Jeans are fine on Casual Friday.",
+        "tip": "skinny / straight / wide-leg jeans；denim 牛仔布",
+        "accept": [
+          "jeans",
+          "denim",
+          "denims"
+        ],
+        "near": [
+          "blouse"
+        ]
+      },
+      {
+        "emoji": "👞",
+        "w": "dress shoes",
+        "ph": "/ˈdres ʃuːz/",
+        "pos": "n.",
+        "zh": "正装皮鞋",
+        "ex": "He wore dress shoes with his suit to the wedding.",
+        "tip": "loafers 乐福鞋；brogues 布洛克鞋",
+        "accept": [
+          "dress shoes",
+          "leather shoes",
+          "loafers"
+        ],
+        "near": [
+          "gumboots"
+        ]
+      },
+      {
+        "emoji": "👝",
+        "w": "clutch",
+        "ph": "/klʌtʃ/",
+        "pos": "n.",
+        "zh": "手拿包",
+        "ex": "She carried a tiny clutch to the gala.",
+        "tip": "clutch 也是离合器",
+        "accept": [
+          "clutch",
+          "clutch bag",
+          "pouch"
+        ],
+        "near": [
+          "bling"
+        ]
+      },
+      {
+        "emoji": "💎",
+        "w": "bling",
+        "ph": "/blɪŋ/",
+        "pos": "n.",
+        "zh": "闪亮首饰（口语）",
+        "ex": "She turned up covered in bling.",
+        "tip": "口语，形容闪闪的珠宝首饰",
+        "accept": [
+          "bling",
+          "bling-bling",
+          "jewellery"
+        ],
+        "near": [
+          "clutch"
+        ]
+      },
+      {
+        "emoji": "🥽",
+        "w": "goggles",
+        "ph": "/ˈɡɒɡlz/",
+        "pos": "n.",
+        "zh": "护目镜；泳镜",
+        "ex": "Don't forget your goggles for swimming lessons.",
+        "tip": "beer goggles = 喝多了看谁都好看（玩笑）",
+        "accept": [
+          "goggles",
+          "swimming goggles",
+          "safety goggles"
+        ],
+        "near": [
+          "bikini"
+        ]
+      }
+    ]
   }
 ]
