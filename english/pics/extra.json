@@ -9672,5 +9672,210 @@
         ]
       }
     ]
+  },
+  {
+    "id": "food-3",
+    "added": "2026-12-05",
+    "name": "美食 3",
+    "icon": "🍜",
+    "prompt": "这个叫什么？",
+    "items": [
+      {
+        "emoji": "🍙",
+        "w": "rice ball",
+        "ph": "/ˈraɪs bɔːl/",
+        "pos": "n.",
+        "zh": "饭团",
+        "ex": "I grabbed a rice ball from the convenience store.",
+        "tip": "日式饭团也叫 onigiri",
+        "accept": [
+          "rice ball",
+          "onigiri"
+        ],
+        "near": [
+          "rice cracker"
+        ]
+      },
+      {
+        "emoji": "🍘",
+        "w": "rice cracker",
+        "ph": "/ˈraɪs ˌkrækə/",
+        "pos": "n.",
+        "zh": "米饼，仙贝",
+        "ex": "Rice crackers are my go-to afternoon snack.",
+        "tip": "cracker 澳洲常指咸饼干",
+        "accept": [
+          "rice cracker",
+          "rice crackers",
+          "senbei"
+        ],
+        "near": [
+          "rice ball"
+        ]
+      },
+      {
+        "emoji": "🥮",
+        "w": "mooncake",
+        "ph": "/ˈmuːnkeɪk/",
+        "pos": "n.",
+        "zh": "月饼",
+        "ex": "Our team gave clients mooncakes for Mid-Autumn Festival.",
+        "tip": "Mid-Autumn Festival 中秋节",
+        "accept": [
+          "mooncake",
+          "moon cake"
+        ],
+        "near": [
+          "fortune cookie"
+        ]
+      },
+      {
+        "emoji": "🍢",
+        "w": "skewer",
+        "ph": "/ˈskjuːə/",
+        "pos": "n.",
+        "zh": "串（烤串）",
+        "ex": "We ordered lamb skewers at the night market.",
+        "tip": "BBQ skewers；kebab 也可指串",
+        "accept": [
+          "skewer",
+          "skewers",
+          "kebab"
+        ],
+        "near": [
+          "burrito"
+        ]
+      },
+      {
+        "emoji": "🥠",
+        "w": "fortune cookie",
+        "ph": "/ˈfɔːtʃuːn ˌkʊki/",
+        "pos": "n.",
+        "zh": "幸运饼干",
+        "ex": "My fortune cookie said a big change is coming.",
+        "tip": "其实是美式中餐馆发明的",
+        "accept": [
+          "fortune cookie",
+          "fortune cookies"
+        ],
+        "near": [
+          "mooncake"
+        ]
+      },
+      {
+        "emoji": "🌯",
+        "w": "burrito",
+        "ph": "/bəˈriːtəʊ/",
+        "pos": "n.",
+        "zh": "墨西哥卷饼",
+        "ex": "Guzman y Gomez does a decent burrito.",
+        "tip": "GYG 是澳洲很火的墨西哥快餐",
+        "accept": [
+          "burrito",
+          "burritos"
+        ],
+        "near": [
+          "skewer"
+        ]
+      },
+      {
+        "emoji": "🍛",
+        "w": "curry",
+        "ph": "/ˈkʌri/",
+        "pos": "n.",
+        "zh": "咖喱",
+        "ex": "Let's get a Thai green curry for dinner.",
+        "tip": "重音在前：CUR-ry",
+        "accept": [
+          "curry",
+          "curries"
+        ],
+        "near": [
+          "fondue"
+        ]
+      },
+      {
+        "emoji": "🥖",
+        "w": "baguette",
+        "ph": "/bæˈɡet/",
+        "pos": "n.",
+        "zh": "法棍",
+        "ex": "The bakery sells fresh baguettes every morning.",
+        "tip": "重音在后：ba-GUETTE",
+        "accept": [
+          "baguette",
+          "french stick",
+          "french bread"
+        ],
+        "near": [
+          "rice cracker"
+        ]
+      },
+      {
+        "emoji": "🫕",
+        "w": "fondue",
+        "ph": "/ˈfɒnduː/",
+        "pos": "n.",
+        "zh": "奶酪火锅",
+        "ex": "We had chocolate fondue for dessert.",
+        "tip": "hot pot 是中式火锅",
+        "accept": [
+          "fondue",
+          "cheese fondue"
+        ],
+        "near": [
+          "curry"
+        ]
+      },
+      {
+        "emoji": "🍧",
+        "w": "shaved ice",
+        "ph": "/ˌʃeɪvd ˈaɪs/",
+        "pos": "n.",
+        "zh": "刨冰",
+        "ex": "Mango shaved ice is perfect on a hot day.",
+        "tip": "Taiwanese shaved ice 台式刨冰",
+        "accept": [
+          "shaved ice",
+          "snow ice",
+          "bingsu"
+        ],
+        "near": [
+          "gelato"
+        ]
+      },
+      {
+        "emoji": "🍨",
+        "w": "gelato",
+        "ph": "/dʒəˈlɑːtəʊ/",
+        "pos": "n.",
+        "zh": "意式冰淇淋",
+        "ex": "Let's grab a gelato on the way home.",
+        "tip": "Messina 是悉尼很火的 gelato 店",
+        "accept": [
+          "gelato",
+          "ice cream"
+        ],
+        "near": [
+          "shaved ice"
+        ]
+      },
+      {
+        "emoji": "🍭",
+        "w": "sugar rush",
+        "ph": "/ˈʃʊɡə rʌʃ/",
+        "pos": "n.",
+        "zh": "吃糖后的兴奋劲",
+        "ex": "The kids are on a sugar rush after the party.",
+        "tip": "sugar crash 吃糖后的疲倦",
+        "accept": [
+          "sugar rush",
+          "sugar high"
+        ],
+        "near": [
+          "gelato"
+        ]
+      }
+    ]
   }
 ]
