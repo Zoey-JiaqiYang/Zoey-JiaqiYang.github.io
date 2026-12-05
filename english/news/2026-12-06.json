@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T01:55:16+11:00",
+  "items": [
+    {
+      "category": "australia",
+      "title_en": "Woolworths warns of scams after a huge customer data breach",
+      "title_zh": "Woolworths约1400万条客户记录遭黑客入侵，CEO道歉并提醒防诈骗",
+      "search_zh": "Woolworths 数据泄露 1400万 Everyday Rewards 黑客 Amanda Bardwell 道歉 诈骗 提醒",
+      "summary_en": "Woolworths says cybercriminals have accessed a customer database holding about 14 million records, in a breach that could become one of the largest in Australian history. The exposed details include names, dates of birth, home addresses, email addresses, phone numbers and Everyday Rewards card numbers. The supermarket giant says payment card details, bank account details and passwords were not affected, and it has not yet confirmed how many customers were directly impacted. Chief executive Amanda Bardwell apologised to customers, said no ransom demand had been received, and warned people to be wary of scam messages pretending to be from Woolworths.",
+      "summary_zh": "Woolworths表示，网络犯罪分子入侵了一个存有约1400万条记录的客户数据库，这次泄露可能成为澳洲历史上规模最大的数据泄露事件之一。被泄露的信息包括姓名、出生日期、住址、电子邮箱、电话号码以及Everyday Rewards会员卡号。这家超市巨头表示，银行卡信息、银行账户信息和密码没有受到影响，但目前还没有确认具体有多少顾客直接受到影响。首席执行官Amanda Bardwell向顾客道歉，表示公司没有收到勒索要求，并提醒大家警惕冒充Woolworths的诈骗信息。",
+      "why_zh": "Woolworths是澳洲人几乎每周都会去的超市，很多人都有Everyday Rewards会员卡，这件事和你的生活直接相关。“breach（泄露、违规入侵）”“wary（小心提防的）”是新闻和职场里都常用的词。",
+      "image": "",
+      "image_credit": "",
+      "source": "ABC News; RNZ; Quartz; Hackread; Bush Letter",
+      "url": "https://www.abc.net.au/news/2026-12-05/woolworths-warns-of-scam-attacks-after-customers-data-leaked/107465300",
+      "vocab": [
+        {
+          "word": "breach",
+          "phonetic": "/briːtʃ/",
+          "pos": "n.",
+          "zh": "（数据）泄露；违反，破坏",
+          "example": "Woolworths says cybercriminals have accessed a customer database holding about 14 million records, in a breach that could become one of the largest in Australian history."
+        },
+        {
+          "word": "wary",
+          "phonetic": "/ˈweəri/",
+          "pos": "adj.",
+          "zh": "小心提防的，谨慎的",
+          "example": "Chief executive Amanda Bardwell apologised to customers, said no ransom demand had been received, and warned people to be wary of scam messages pretending to be from Woolworths."
+        }
+      ],
+      "explain": {
+        "one_liner": "黑客入侵了Woolworths一个存有约1400万条记录的客户数据库，公司道歉并提醒大家小心诈骗。",
+        "facts": [
+          {
+            "icon": "🛒",
+            "name": "Woolworths",
+            "text": "澳洲大型超市集团，客户数据库被网络犯罪分子入侵。"
+          },
+          {
+            "icon": "🗂️",
+            "name": "客户数据库",
+            "text": "存有约1400万条记录，具体受影响人数还没确认。"
+          },
+          {
+            "icon": "📇",
+            "name": "泄露的信息",
+            "text": "姓名、出生日期、住址、邮箱、电话和Everyday Rewards会员卡号。"
+          },
+          {
+            "icon": "💳",
+            "name": "没受影响的信息",
+            "text": "银行卡、银行账户信息和密码。"
+          },
+          {
+            "icon": "👩‍💼",
+            "name": "Amanda Bardwell",
+            "text": "Woolworths首席执行官，向顾客道歉，并表示没收到勒索要求。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "网络犯罪分子",
+            "b": "Woolworths客户数据库",
+            "type": "bad",
+            "label": "非法入侵"
+          },
+          {
+            "a": "数据泄露",
+            "b": "冒充Woolworths的诈骗信息",
+            "type": "cause",
+            "label": "可能引来更多诈骗"
+          },
+          {
+            "a": "Amanda Bardwell",
+            "b": "顾客",
+            "type": "neutral",
+            "label": "公开道歉并提醒防骗"
+          }
+        ],
+        "points": [
+          "约1400万条记录的客户数据库被入侵，可能是澳洲最大的数据泄露之一。",
+          "泄露的有姓名、生日、住址、邮箱、电话和会员卡号。",
+          "银行卡、银行账户和密码没有受影响。",
+          "CEO道歉，提醒大家警惕冒充Woolworths的诈骗信息。"
+        ],
+        "relevance": "会员计划是零售营销的核心，但这件事说明：收集越多客户数据，保护数据的责任就越大，一旦出事会严重伤害品牌信任。做营销的人在设计会员活动、收集客户信息时，要想清楚“真的需要这些数据吗”。另外，接下来几周可能出现大量冒充Woolworths的诈骗短信和邮件，自己和家人都要多留个心眼。",
+        "phrase": {
+          "en": "data breach",
+          "zh": "数据泄露"
+        }
+      }
+    },
+    {
+      "category": "china",
+      "title_en": "China's Tianwen-2 probe collects its first asteroid samples",
+      "title_zh": "天问二号首次成功开展小行星采样",
+      "search_zh": "天问二号 小行星采样 2016HO3 国家航天局 12月5日 最小天体",
+      "summary_en": "China's Tianwen-2 probe has successfully collected its first samples from a small near-Earth asteroid known as 2016 HO3, or Kamo'oalewa. According to the China National Space Administration, the spacecraft matched the asteroid's spin from about 30 metres away and touched the surface at 11:59 am Beijing time on December 5. Video from a camera on board confirmed that the sampling had worked, and the probe then lifted away safely. The asteroid is the smallest object ever sampled by a space mission, and the team plans further sampling before the probe sets off back towards Earth in 2027.",
+      "summary_zh": "中国天问二号探测器成功从一颗名为2016HO3（又称Kamo'oalewa）的近地小行星上首次采集到样品。据国家航天局介绍，探测器在距离小行星约30米处匹配了它的自转，并于北京时间12月5日11时59分接触表面。探测器上相机拍下的视频证实采样成功，随后探测器顺利飞离。这颗小行星是国际上进行采样的最小天体，团队计划在探测器2027年启程返回地球之前继续开展采样。",
+      "why_zh": "这是中国航天又一个“高光时刻”，国内外媒体都在报道。“probe（探测器）”“confirmed（证实）”是科技新闻里的高频词。",
+      "image": "",
+      "image_credit": "",
+      "source": "Xinhua (新华网); The Paper (澎湃新闻); Sina News; SpaceNews; China in Space",
+      "url": "https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/",
+      "vocab": [
+        {
+          "word": "probe",
+          "phonetic": "/prəʊb/",
+          "pos": "n.",
+          "zh": "（太空）探测器",
+          "example": "China's Tianwen-2 probe has successfully collected its first samples from a small near-Earth asteroid known as 2016 HO3, or Kamo'oalewa."
+        },
+        {
+          "word": "confirmed",
+          "phonetic": "/kənˈfɜːmd/",
+          "pos": "v.",
+          "zh": "证实，确认（confirm的过去式）",
+          "example": "Video from a camera on board confirmed that the sampling had worked, and the probe then lifted away safely."
+        }
+      ],
+      "explain": {
+        "one_liner": "中国的天问二号探测器第一次从一颗很小的近地小行星上采到了样品。",
+        "facts": [
+          {
+            "icon": "🛰️",
+            "name": "天问二号",
+            "text": "中国的小行星探测器，这次完成了首次采样。"
+          },
+          {
+            "icon": "☄️",
+            "name": "2016HO3（Kamo'oalewa）",
+            "text": "一颗近地小行星，是国际上进行采样的最小天体。"
+          },
+          {
+            "icon": "🏛️",
+            "name": "国家航天局",
+            "text": "公布了这次采样的过程和结果。"
+          },
+          {
+            "icon": "⏰",
+            "name": "采样时间",
+            "text": "北京时间12月5日11时59分接触小行星表面。"
+          },
+          {
+            "icon": "🎥",
+            "name": "监视相机",
+            "text": "拍下的视频证实采样成功。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "天问二号",
+            "b": "小行星2016HO3",
+            "type": "good",
+            "label": "成功采集样品"
+          },
+          {
+            "a": "匹配小行星自转",
+            "b": "安全采样",
+            "type": "cause",
+            "label": "在约30米外先“对准节奏”"
+          },
+          {
+            "a": "国家航天局",
+            "b": "天问二号",
+            "type": "neutral",
+            "label": "公布任务进展"
+          }
+        ],
+        "points": [
+          "天问二号首次成功从小行星2016HO3上采样。",
+          "探测器在约30米外匹配了小行星的自转，12月5日11时59分接触表面。",
+          "相机视频证实采样成功，探测器随后顺利飞离。",
+          "之后还会继续采样，计划2027年启程返回地球。"
+        ],
+        "relevance": "航天成就常常成为品牌借势营销的热点，比如“太空”主题的产品和广告。在澳洲做面向华人的营销时，这类让人自豪的新闻很容易在社群里引起讨论。了解这些科技热点，也能让你和同事、客户聊天时多一个有意思的话题。",
+        "phrase": {
+          "en": "touch down",
+          "zh": "着陆，触地"
+        }
+      }
+    },
+    {
+      "category": "entertainment",
+      "title_en": "Tony Leung returns to Japan to promote \"Silent Friend\"",
+      "title_zh": "梁朝伟时隔13年赴日宣传新片《寂静的朋友》，是枝裕和、小岛秀夫齐捧场",
+      "search_zh": "梁朝伟 寂静的朋友 东京首映 是枝裕和 小岛秀夫 滑雪",
+      "summary_en": "Hong Kong film star Tony Leung was in Tokyo on December 3 for the Japan premiere of his European art film \"Silent Friend\", his first film promotion trip to Japan in 13 years. Japanese director Hirokazu Kore-eda turned up to show his support, and the film opened in Japanese cinemas the following day. Video game designer Hideo Kojima also cheered on the movie, sharing a photo with Leung and the film's director online. In the film, which premiered at the 2025 Venice Film Festival, Leung plays a scientist, and he joked to reporters that all he really wants to do now is go skiing.",
+      "summary_zh": "香港影星梁朝伟12月3日现身东京，出席欧洲艺术电影《寂静的朋友》的日本首映，这是他时隔13年再次赴日宣传电影。日本导演是枝裕和到场捧场，该片于第二天在日本院线上映。游戏制作人小岛秀夫也为电影打气，在网上晒出了与梁朝伟和该片导演的合影。这部电影于2025年威尼斯电影节首映，梁朝伟在片中饰演一名科学家，他还对记者开玩笑说，现在最想做的事就是去滑雪。",
+      "why_zh": "梁朝伟是很多华人心中的“影帝”，这次赴日宣传加上两位日本大咖捧场，在微博上很受关注。“premiere（首映）”“cheered on（为……加油）”是娱乐新闻里的常用表达。",
+      "image": "",
+      "image_credit": "",
+      "source": "Sing Tao Daily (星岛日报); World Journal (世界日报); on.cc; Natalie (映画ナタリー); Jiji Press; GamerSky; Sina Entertainment",
+      "url": "https://www.stheadline.com/film-drama/3644245/%E6%A2%81%E6%9C%9D%E5%81%89%E5%B0%87%E6%8B%8D%E6%9D%9C%E7%90%AA%E5%B3%AF%E6%96%B0%E6%88%B2-%E6%8A%B5%E6%9D%B1%E4%BA%AC%E5%AE%A3%E5%82%B3%E6%98%AF%E6%9E%9D%E8%A3%95%E5%92%8C%E6%92%90%E5%A0%B4",
+      "vocab": [
+        {
+          "word": "premiere",
+          "phonetic": "/ˈpremieə(r)/",
+          "pos": "n.",
+          "zh": "（电影的）首映",
+          "example": "Hong Kong film star Tony Leung was in Tokyo on December 3 for the Japan premiere of his European art film \"Silent Friend\", his first film promotion trip to Japan in 13 years."
+        },
+        {
+          "word": "cheered on",
+          "phonetic": "/tʃɪəd ɒn/",
+          "pos": "phr. v.",
+          "zh": "为……加油，支持",
+          "example": "Video game designer Hideo Kojima also cheered on the movie, sharing a photo with Leung and the film's director online."
+        }
+      ]
+    }
+  ]
+}

@@ -1,288 +1,215 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T01:54:53+11:00",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T01:55:16+11:00",
   "items": [
     {
-      "category": "china",
-      "title_en": "China recovers three stolen ancient bronzes from a Paris auction",
-      "title_zh": "3件被盗青铜文物现身巴黎拍卖会，国家文物局成功追回",
-      "search_zh": "国家文物局 追索 被盗文物 巴黎 邦瀚斯 撤拍 青铜器 无偿返还 驻法国使馆",
-      "summary_en": "China's National Cultural Heritage Administration says it has successfully recovered three ancient bronze relics that were stolen in China and later turned up at an auction in Paris. The pieces were due to go under the hammer at a Bonhams sale on December 10, but they were withdrawn after Chinese authorities raised the alarm. Investigators confirmed that the relics, a pair of bronze food vessels and a bronze bell, had been illegally dug up in Shandong province in 2009 and in Gansu province in 1993. The owner who had put them up for sale agreed to return them free of charge, and the Chinese Embassy in France received them in Paris on December 3, local time.",
-      "summary_zh": "中国国家文物局表示，已成功追回3件古代青铜文物，它们在中国被盗，后来出现在巴黎的一场拍卖会上。这些文物原定在12月10日的邦瀚斯拍卖会上拍卖，但在中国有关部门发出警示后被撤拍。调查确认，这批文物——一对青铜食器和一件青铜镈钟——分别于2009年在山东省、1993年在甘肃省被盗掘。送拍人同意无偿返还这些文物，中国驻法国使馆已于当地时间12月3日在巴黎接收。",
-      "why_zh": "流失文物回家是很多中国人关心的话题，这条新闻温和又正能量。“recovered（追回）”“withdrawn（撤回、撤下）”在新闻和商务英语里都很常用。",
-      "image": "",
-      "image_credit": "",
-      "source": "The Paper (澎湃新闻); Sina News; HK01; Huxiu; 881903; Caixin Global; ArtCentron",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34624982",
-      "vocab": [
-        {
-          "word": "recovered",
-          "phonetic": "/rɪˈkʌvəd/",
-          "pos": "v.",
-          "zh": "找回，追回（recover的过去分词）",
-          "example": "China's National Cultural Heritage Administration says it has successfully recovered three ancient bronze relics that were stolen in China and later turned up at an auction in Paris."
-        },
-        {
-          "word": "withdrawn",
-          "phonetic": "/wɪðˈdrɔːn/",
-          "pos": "v.",
-          "zh": "撤回，撤下（withdraw的过去分词）",
-          "example": "The pieces were due to go under the hammer at a Bonhams sale on December 10, but they were withdrawn after Chinese authorities raised the alarm."
-        }
-      ],
-      "explain": {
-        "one_liner": "3件在中国被盗的古代青铜器出现在巴黎拍卖会上，被撤拍后无偿还给了中国。",
-        "facts": [
-          {
-            "icon": "🏛️",
-            "name": "国家文物局",
-            "text": "宣布成功追回3件被盗的古代青铜文物。"
-          },
-          {
-            "icon": "🔨",
-            "name": "邦瀚斯拍卖会",
-            "text": "原定12月10日在巴黎拍卖这些文物，后来撤拍。"
-          },
-          {
-            "icon": "🏺",
-            "name": "被盗文物",
-            "text": "一对青铜食器和一件青铜镈钟，分别于2009年在山东、1993年在甘肃被盗掘。"
-          },
-          {
-            "icon": "🤝",
-            "name": "送拍人",
-            "text": "同意把文物无偿返还。"
-          },
-          {
-            "icon": "🇨🇳",
-            "name": "中国驻法国使馆",
-            "text": "当地时间12月3日在巴黎接收了文物。"
-          }
-        ],
-        "relations": [
-          {
-            "a": "中国有关部门",
-            "b": "邦瀚斯拍卖会",
-            "type": "cause",
-            "label": "发出警示，文物被撤拍"
-          },
-          {
-            "a": "送拍人",
-            "b": "国家文物局",
-            "type": "good",
-            "label": "无偿返还文物"
-          },
-          {
-            "a": "盗掘者",
-            "b": "古代青铜器",
-            "type": "bad",
-            "label": "非法挖走，流失海外"
-          },
-          {
-            "a": "中国驻法国使馆",
-            "b": "文物",
-            "type": "neutral",
-            "label": "在巴黎接收"
-          }
-        ],
-        "points": [
-          "3件古代青铜器在中国被盗后，出现在巴黎的拍卖会上。",
-          "中国有关部门发出警示后，这些文物被撤拍。",
-          "调查确认它们分别于2009年和1993年在山东、甘肃被盗掘。",
-          "送拍人同意无偿返还，文物已由中国驻法国使馆接收。"
-        ],
-        "relevance": "这件事提醒做营销和品牌的人：“来源”和“真实性”越来越重要，消费者和收藏者都会追问东西从哪里来。在澳洲做跨文化营销时，尊重文化遗产、避免随意使用他国的文物和符号，也是保护品牌形象的基本功。另外，“文物回家”这类正能量故事在华人社群里传播力很强。",
-        "phrase": {
-          "en": "go under the hammer",
-          "zh": "被拍卖"
-        }
-      }
-    },
-    {
       "category": "australia",
-      "title_en": "Drake tops Australia's Spotify Wrapped for 2026",
-      "title_zh": "Spotify年度回顾出炉：Drake成澳洲2026年最受欢迎歌手",
-      "search_zh": "Spotify Wrapped 2026 澳洲 Drake Taylor Swift Olivia Dean Man I Need Tame Impala Riptide",
-      "summary_en": "Spotify has released its annual Wrapped results, and Drake was the most-streamed artist in Australia in 2026. He ended Taylor Swift's reign at the top from the previous year, with Swift finishing second and Olivia Dean coming third. Olivia Dean also had the most-played song of the year in Australia with \"Man I Need\". Among local acts, Tame Impala was the most-streamed Australian artist, while Vance Joy's \"Riptide\" was the top local song, ahead of Tame Impala's \"Dracula\".",
-      "summary_zh": "Spotify发布了一年一度的Wrapped年度回顾，Drake成为2026年澳洲播放量最高的歌手。他终结了Taylor Swift上一年的“霸榜”，Swift排名第二，Olivia Dean排名第三。Olivia Dean的《Man I Need》还成为今年澳洲播放次数最多的歌曲。在本土音乐人中，Tame Impala是播放量最高的澳洲艺人，而Vance Joy的《Riptide》是最受欢迎的本土歌曲，领先Tame Impala的《Dracula》。",
-      "why_zh": "Spotify年度回顾是每年12月社交媒体上最火的话题之一，身边的澳洲同事朋友都在晒。“reign（统治期、称霸）”“acts（演出者、乐队）”是音乐和娱乐新闻里的常见词。",
+      "title_en": "Woolworths warns of scams after a huge customer data breach",
+      "title_zh": "Woolworths约1400万条客户记录遭黑客入侵，CEO道歉并提醒防诈骗",
+      "search_zh": "Woolworths 数据泄露 1400万 Everyday Rewards 黑客 Amanda Bardwell 道歉 诈骗 提醒",
+      "summary_en": "Woolworths says cybercriminals have accessed a customer database holding about 14 million records, in a breach that could become one of the largest in Australian history. The exposed details include names, dates of birth, home addresses, email addresses, phone numbers and Everyday Rewards card numbers. The supermarket giant says payment card details, bank account details and passwords were not affected, and it has not yet confirmed how many customers were directly impacted. Chief executive Amanda Bardwell apologised to customers, said no ransom demand had been received, and warned people to be wary of scam messages pretending to be from Woolworths.",
+      "summary_zh": "Woolworths表示，网络犯罪分子入侵了一个存有约1400万条记录的客户数据库，这次泄露可能成为澳洲历史上规模最大的数据泄露事件之一。被泄露的信息包括姓名、出生日期、住址、电子邮箱、电话号码以及Everyday Rewards会员卡号。这家超市巨头表示，银行卡信息、银行账户信息和密码没有受到影响，但目前还没有确认具体有多少顾客直接受到影响。首席执行官Amanda Bardwell向顾客道歉，表示公司没有收到勒索要求，并提醒大家警惕冒充Woolworths的诈骗信息。",
+      "why_zh": "Woolworths是澳洲人几乎每周都会去的超市，很多人都有Everyday Rewards会员卡，这件事和你的生活直接相关。“breach（泄露、违规入侵）”“wary（小心提防的）”是新闻和职场里都常用的词。",
       "image": "",
       "image_credit": "",
-      "source": "Time Out Australia; Rolling Stone Australia; Wave FM; 5CS; LAFM; news.com.au network",
-      "url": "https://www.timeout.com/australia/news/spotify-wrapped-2026-just-dropped-here-are-australias-top-artists-songs-and-albums-120226",
+      "source": "ABC News; RNZ; Quartz; Hackread; Bush Letter",
+      "url": "https://www.abc.net.au/news/2026-12-05/woolworths-warns-of-scam-attacks-after-customers-data-leaked/107465300",
       "vocab": [
         {
-          "word": "reign",
-          "phonetic": "/reɪn/",
+          "word": "breach",
+          "phonetic": "/briːtʃ/",
           "pos": "n.",
-          "zh": "统治时期；（比喻）称霸、霸榜的时期",
-          "example": "He ended Taylor Swift's reign at the top from the previous year, with Swift finishing second and Olivia Dean coming third."
+          "zh": "（数据）泄露；违反，破坏",
+          "example": "Woolworths says cybercriminals have accessed a customer database holding about 14 million records, in a breach that could become one of the largest in Australian history."
         },
         {
-          "word": "acts",
-          "phonetic": "/ækts/",
-          "pos": "n.",
-          "zh": "（演出的）艺人，乐队（act的复数）",
-          "example": "Among local acts, Tame Impala was the most-streamed Australian artist, while Vance Joy's \"Riptide\" was the top local song, ahead of Tame Impala's \"Dracula\"."
+          "word": "wary",
+          "phonetic": "/ˈweəri/",
+          "pos": "adj.",
+          "zh": "小心提防的，谨慎的",
+          "example": "Chief executive Amanda Bardwell apologised to customers, said no ransom demand had been received, and warned people to be wary of scam messages pretending to be from Woolworths."
         }
       ],
       "explain": {
-        "one_liner": "Spotify公布年度榜单：Drake是2026年澳洲播放量最高的歌手，Olivia Dean拿下年度歌曲。",
+        "one_liner": "黑客入侵了Woolworths一个存有约1400万条记录的客户数据库，公司道歉并提醒大家小心诈骗。",
         "facts": [
           {
-            "icon": "🎤",
-            "name": "Drake",
-            "text": "2026年澳洲播放量最高的歌手。"
+            "icon": "🛒",
+            "name": "Woolworths",
+            "text": "澳洲大型超市集团，客户数据库被网络犯罪分子入侵。"
           },
           {
-            "icon": "👑",
-            "name": "Taylor Swift",
-            "text": "上一年的冠军，今年排名第二。"
+            "icon": "🗂️",
+            "name": "客户数据库",
+            "text": "存有约1400万条记录，具体受影响人数还没确认。"
           },
           {
-            "icon": "🎶",
-            "name": "Olivia Dean",
-            "text": "歌手榜第三，《Man I Need》是澳洲年度播放最多的歌曲。"
+            "icon": "📇",
+            "name": "泄露的信息",
+            "text": "姓名、出生日期、住址、邮箱、电话和Everyday Rewards会员卡号。"
           },
           {
-            "icon": "🇦🇺",
-            "name": "Tame Impala",
-            "text": "播放量最高的澳洲本土艺人，《Dracula》位列本土歌曲第二。"
-          },
-          {
-            "icon": "🌊",
-            "name": "Vance Joy",
-            "text": "《Riptide》是最受欢迎的本土歌曲。"
-          }
-        ],
-        "relations": [
-          {
-            "a": "Drake",
-            "b": "Taylor Swift",
-            "type": "neutral",
-            "label": "取代她成为第一"
-          },
-          {
-            "a": "Olivia Dean",
-            "b": "《Man I Need》",
-            "type": "good",
-            "label": "拿下年度最热歌曲"
-          },
-          {
-            "a": "Vance Joy《Riptide》",
-            "b": "Tame Impala《Dracula》",
-            "type": "neutral",
-            "label": "本土歌曲榜第一 vs 第二"
-          },
-          {
-            "a": "Spotify Wrapped",
-            "b": "澳洲听众",
-            "type": "cause",
-            "label": "揭晓一年的听歌喜好"
-          }
-        ],
-        "points": [
-          "Drake成为2026年澳洲播放量最高的歌手。",
-          "上一年的冠军Taylor Swift今年排名第二，Olivia Dean第三。",
-          "Olivia Dean的《Man I Need》是年度播放最多的歌。",
-          "本土方面，Tame Impala是最热艺人，Vance Joy的《Riptide》是最热歌曲。"
-        ],
-        "relevance": "Spotify Wrapped是数据营销的经典案例：把用户自己的数据做成好看、好分享的年度卡片，让大家主动在社交媒体上帮品牌宣传。做营销的人可以借鉴这种“个性化+可分享”的玩法，做自己品牌的年度回顾。了解澳洲人爱听什么，也有助于为广告和活动挑选合适的背景音乐。",
-        "phrase": {
-          "en": "on repeat",
-          "zh": "单曲循环，反复播放"
-        }
-      }
-    },
-    {
-      "category": "world",
-      "title_en": "Pantone names Aqua Splash its Colour of the Year for 2027",
-      "title_zh": "Pantone公布2027年度代表色：清新蓝绿“Aqua Splash”",
-      "search_zh": "Pantone 2027年度代表色 Aqua Splash 蓝绿色 Laurie Pressman Cloud Dancer",
-      "summary_en": "Pantone has named Aqua Splash, a fresh blue-green shade, as its Colour of the Year for 2027. The colour company announced the choice on December 1, US time, describing it as a hue that refreshes and revitalises. Laurie Pressman, vice president of the Pantone Color Institute, said the shade links technology, nature and emotional well-being. It is a clear change from last year's pick, a soft white called Cloud Dancer.",
-      "summary_zh": "Pantone将清新的蓝绿色“Aqua Splash（水漾蓝绿）”评为2027年度代表色。这家色彩公司于美国时间12月1日公布了这一选择，并形容它是一种让人焕然一新、重获活力的颜色。Pantone色彩研究所副总裁Laurie Pressman表示，这种颜色把科技、自然和情绪健康联系在了一起。这和去年选出的柔和白色“云上舞白（Cloud Dancer）”相比，是一次明显的转变。",
-      "why_zh": "Pantone年度代表色会影响明年的时尚、家居和广告设计，做营销的人一定会在工作中遇到。“shade（色调）”“revitalises（使恢复活力）”是描述颜色和品牌调性时很好用的词。",
-      "image": "",
-      "image_credit": "",
-      "source": "Pantone; ABC News (US); Smithsonian Magazine; The Hill; Fox 4; NBC Los Angeles; Wallpaper*; Quartz",
-      "url": "https://www.pantone.com/na/en-us/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash",
-      "vocab": [
-        {
-          "word": "shade",
-          "phonetic": "/ʃeɪd/",
-          "pos": "n.",
-          "zh": "（颜色的）色调，深浅",
-          "example": "Pantone has named Aqua Splash, a fresh blue-green shade, as its Colour of the Year for 2027."
-        },
-        {
-          "word": "revitalises",
-          "phonetic": "/riːˈvaɪtəlaɪzɪz/",
-          "pos": "v.",
-          "zh": "使恢复活力，使焕发生机（英式拼写；美式为revitalizes）",
-          "example": "The colour company announced the choice on December 1, US time, describing it as a hue that refreshes and revitalises."
-        }
-      ],
-      "explain": {
-        "one_liner": "色彩权威Pantone选出清新的蓝绿色“Aqua Splash”作为2027年度代表色。",
-        "facts": [
-          {
-            "icon": "🎨",
-            "name": "Pantone",
-            "text": "全球知名的色彩公司，每年评选年度代表色。"
-          },
-          {
-            "icon": "💧",
-            "name": "Aqua Splash",
-            "text": "一种清新的蓝绿色，是2027年度代表色。"
-          },
-          {
-            "icon": "📅",
-            "name": "公布时间",
-            "text": "美国时间12月1日。"
+            "icon": "💳",
+            "name": "没受影响的信息",
+            "text": "银行卡、银行账户信息和密码。"
           },
           {
             "icon": "👩‍💼",
-            "name": "Laurie Pressman",
-            "text": "Pantone色彩研究所副总裁，说这种颜色连接了科技、自然和情绪健康。"
-          },
-          {
-            "icon": "🤍",
-            "name": "Cloud Dancer",
-            "text": "去年选出的柔和白色。"
+            "name": "Amanda Bardwell",
+            "text": "Woolworths首席执行官，向顾客道歉，并表示没收到勒索要求。"
           }
         ],
         "relations": [
           {
-            "a": "Pantone",
-            "b": "Aqua Splash",
-            "type": "good",
-            "label": "评为2027年度代表色"
+            "a": "网络犯罪分子",
+            "b": "Woolworths客户数据库",
+            "type": "bad",
+            "label": "非法入侵"
           },
           {
-            "a": "Aqua Splash",
-            "b": "Cloud Dancer",
-            "type": "neutral",
-            "label": "从柔和白色转向清新蓝绿"
+            "a": "数据泄露",
+            "b": "冒充Woolworths的诈骗信息",
+            "type": "cause",
+            "label": "可能引来更多诈骗"
           },
           {
-            "a": "Aqua Splash",
-            "b": "科技、自然、情绪健康",
+            "a": "Amanda Bardwell",
+            "b": "顾客",
             "type": "neutral",
-            "label": "被认为把三者联系在一起"
+            "label": "公开道歉并提醒防骗"
           }
         ],
         "points": [
-          "2027年度代表色是清新的蓝绿色Aqua Splash。",
-          "Pantone形容它让人焕然一新、重获活力。",
-          "Pantone色彩研究所副总裁说它连接了科技、自然和情绪健康。",
-          "这和去年的柔和白色Cloud Dancer相比变化明显。"
+          "约1400万条记录的客户数据库被入侵，可能是澳洲最大的数据泄露之一。",
+          "泄露的有姓名、生日、住址、邮箱、电话和会员卡号。",
+          "银行卡、银行账户和密码没有受影响。",
+          "CEO道歉，提醒大家警惕冒充Woolworths的诈骗信息。"
         ],
-        "relevance": "年度代表色常常成为来年设计和营销的“流行密码”，很多品牌会推出相关配色的产品和广告。做营销的人可以考虑在社媒视觉、包装或节日活动中适度加入这种蓝绿色，显得紧跟潮流。在澳洲，这种让人联想到海洋和夏天的颜色也特别贴近本地生活方式。",
+        "relevance": "会员计划是零售营销的核心，但这件事说明：收集越多客户数据，保护数据的责任就越大，一旦出事会严重伤害品牌信任。做营销的人在设计会员活动、收集客户信息时，要想清楚“真的需要这些数据吗”。另外，接下来几周可能出现大量冒充Woolworths的诈骗短信和邮件，自己和家人都要多留个心眼。",
         "phrase": {
-          "en": "a splash of colour",
-          "zh": "一抹亮色"
+          "en": "data breach",
+          "zh": "数据泄露"
         }
       }
+    },
+    {
+      "category": "china",
+      "title_en": "China's Tianwen-2 probe collects its first asteroid samples",
+      "title_zh": "天问二号首次成功开展小行星采样",
+      "search_zh": "天问二号 小行星采样 2016HO3 国家航天局 12月5日 最小天体",
+      "summary_en": "China's Tianwen-2 probe has successfully collected its first samples from a small near-Earth asteroid known as 2016 HO3, or Kamo'oalewa. According to the China National Space Administration, the spacecraft matched the asteroid's spin from about 30 metres away and touched the surface at 11:59 am Beijing time on December 5. Video from a camera on board confirmed that the sampling had worked, and the probe then lifted away safely. The asteroid is the smallest object ever sampled by a space mission, and the team plans further sampling before the probe sets off back towards Earth in 2027.",
+      "summary_zh": "中国天问二号探测器成功从一颗名为2016HO3（又称Kamo'oalewa）的近地小行星上首次采集到样品。据国家航天局介绍，探测器在距离小行星约30米处匹配了它的自转，并于北京时间12月5日11时59分接触表面。探测器上相机拍下的视频证实采样成功，随后探测器顺利飞离。这颗小行星是国际上进行采样的最小天体，团队计划在探测器2027年启程返回地球之前继续开展采样。",
+      "why_zh": "这是中国航天又一个“高光时刻”，国内外媒体都在报道。“probe（探测器）”“confirmed（证实）”是科技新闻里的高频词。",
+      "image": "",
+      "image_credit": "",
+      "source": "Xinhua (新华网); The Paper (澎湃新闻); Sina News; SpaceNews; China in Space",
+      "url": "https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/",
+      "vocab": [
+        {
+          "word": "probe",
+          "phonetic": "/prəʊb/",
+          "pos": "n.",
+          "zh": "（太空）探测器",
+          "example": "China's Tianwen-2 probe has successfully collected its first samples from a small near-Earth asteroid known as 2016 HO3, or Kamo'oalewa."
+        },
+        {
+          "word": "confirmed",
+          "phonetic": "/kənˈfɜːmd/",
+          "pos": "v.",
+          "zh": "证实，确认（confirm的过去式）",
+          "example": "Video from a camera on board confirmed that the sampling had worked, and the probe then lifted away safely."
+        }
+      ],
+      "explain": {
+        "one_liner": "中国的天问二号探测器第一次从一颗很小的近地小行星上采到了样品。",
+        "facts": [
+          {
+            "icon": "🛰️",
+            "name": "天问二号",
+            "text": "中国的小行星探测器，这次完成了首次采样。"
+          },
+          {
+            "icon": "☄️",
+            "name": "2016HO3（Kamo'oalewa）",
+            "text": "一颗近地小行星，是国际上进行采样的最小天体。"
+          },
+          {
+            "icon": "🏛️",
+            "name": "国家航天局",
+            "text": "公布了这次采样的过程和结果。"
+          },
+          {
+            "icon": "⏰",
+            "name": "采样时间",
+            "text": "北京时间12月5日11时59分接触小行星表面。"
+          },
+          {
+            "icon": "🎥",
+            "name": "监视相机",
+            "text": "拍下的视频证实采样成功。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "天问二号",
+            "b": "小行星2016HO3",
+            "type": "good",
+            "label": "成功采集样品"
+          },
+          {
+            "a": "匹配小行星自转",
+            "b": "安全采样",
+            "type": "cause",
+            "label": "在约30米外先“对准节奏”"
+          },
+          {
+            "a": "国家航天局",
+            "b": "天问二号",
+            "type": "neutral",
+            "label": "公布任务进展"
+          }
+        ],
+        "points": [
+          "天问二号首次成功从小行星2016HO3上采样。",
+          "探测器在约30米外匹配了小行星的自转，12月5日11时59分接触表面。",
+          "相机视频证实采样成功，探测器随后顺利飞离。",
+          "之后还会继续采样，计划2027年启程返回地球。"
+        ],
+        "relevance": "航天成就常常成为品牌借势营销的热点，比如“太空”主题的产品和广告。在澳洲做面向华人的营销时，这类让人自豪的新闻很容易在社群里引起讨论。了解这些科技热点，也能让你和同事、客户聊天时多一个有意思的话题。",
+        "phrase": {
+          "en": "touch down",
+          "zh": "着陆，触地"
+        }
+      }
+    },
+    {
+      "category": "entertainment",
+      "title_en": "Tony Leung returns to Japan to promote \"Silent Friend\"",
+      "title_zh": "梁朝伟时隔13年赴日宣传新片《寂静的朋友》，是枝裕和、小岛秀夫齐捧场",
+      "search_zh": "梁朝伟 寂静的朋友 东京首映 是枝裕和 小岛秀夫 滑雪",
+      "summary_en": "Hong Kong film star Tony Leung was in Tokyo on December 3 for the Japan premiere of his European art film \"Silent Friend\", his first film promotion trip to Japan in 13 years. Japanese director Hirokazu Kore-eda turned up to show his support, and the film opened in Japanese cinemas the following day. Video game designer Hideo Kojima also cheered on the movie, sharing a photo with Leung and the film's director online. In the film, which premiered at the 2025 Venice Film Festival, Leung plays a scientist, and he joked to reporters that all he really wants to do now is go skiing.",
+      "summary_zh": "香港影星梁朝伟12月3日现身东京，出席欧洲艺术电影《寂静的朋友》的日本首映，这是他时隔13年再次赴日宣传电影。日本导演是枝裕和到场捧场，该片于第二天在日本院线上映。游戏制作人小岛秀夫也为电影打气，在网上晒出了与梁朝伟和该片导演的合影。这部电影于2025年威尼斯电影节首映，梁朝伟在片中饰演一名科学家，他还对记者开玩笑说，现在最想做的事就是去滑雪。",
+      "why_zh": "梁朝伟是很多华人心中的“影帝”，这次赴日宣传加上两位日本大咖捧场，在微博上很受关注。“premiere（首映）”“cheered on（为……加油）”是娱乐新闻里的常用表达。",
+      "image": "",
+      "image_credit": "",
+      "source": "Sing Tao Daily (星岛日报); World Journal (世界日报); on.cc; Natalie (映画ナタリー); Jiji Press; GamerSky; Sina Entertainment",
+      "url": "https://www.stheadline.com/film-drama/3644245/%E6%A2%81%E6%9C%9D%E5%81%89%E5%B0%87%E6%8B%8D%E6%9D%9C%E7%90%AA%E5%B3%AF%E6%96%B0%E6%88%B2-%E6%8A%B5%E6%9D%B1%E4%BA%AC%E5%AE%A3%E5%82%B3%E6%98%AF%E6%9E%9D%E8%A3%95%E5%92%8C%E6%92%90%E5%A0%B4",
+      "vocab": [
+        {
+          "word": "premiere",
+          "phonetic": "/ˈpremieə(r)/",
+          "pos": "n.",
+          "zh": "（电影的）首映",
+          "example": "Hong Kong film star Tony Leung was in Tokyo on December 3 for the Japan premiere of his European art film \"Silent Friend\", his first film promotion trip to Japan in 13 years."
+        },
+        {
+          "word": "cheered on",
+          "phonetic": "/tʃɪəd ɒn/",
+          "pos": "phr. v.",
+          "zh": "为……加油，支持",
+          "example": "Video game designer Hideo Kojima also cheered on the movie, sharing a photo with Leung and the film's director online."
+        }
+      ]
     }
   ]
 }
