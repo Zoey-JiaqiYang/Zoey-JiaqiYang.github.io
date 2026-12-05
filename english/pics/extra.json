@@ -9877,5 +9877,220 @@
         ]
       }
     ]
+  },
+  {
+    "id": "signs",
+    "added": "2026-12-06",
+    "name": "标识与告示",
+    "icon": "🪧",
+    "prompt": "这个标识什么意思？",
+    "items": [
+      {
+        "emoji": "♿",
+        "w": "accessible",
+        "ph": "/əkˈsesəbl/",
+        "pos": "adj.",
+        "zh": "无障碍的",
+        "ex": "Is the venue wheelchair accessible?",
+        "tip": "accessibility 无障碍；也指“容易获得的”",
+        "accept": [
+          "accessible",
+          "wheelchair accessible",
+          "disabled access"
+        ],
+        "near": [
+          "baby change"
+        ]
+      },
+      {
+        "emoji": "🚻",
+        "w": "toilets",
+        "ph": "/ˈtɔɪləts/",
+        "pos": "n.",
+        "zh": "洗手间",
+        "ex": "Excuse me, where are the toilets?",
+        "tip": "澳洲直接说 toilets/loo，美国说 restroom/bathroom",
+        "accept": [
+          "toilets",
+          "restroom",
+          "bathroom",
+          "loo"
+        ],
+        "near": [
+          "WC"
+        ]
+      },
+      {
+        "emoji": "🚼",
+        "w": "baby change",
+        "ph": "/ˈbeɪbi tʃeɪndʒ/",
+        "pos": "n.",
+        "zh": "母婴室，换尿布台",
+        "ex": "The baby change room is next to the lifts.",
+        "tip": "parents' room 澳洲商场常见",
+        "accept": [
+          "baby change",
+          "parents room",
+          "baby change room"
+        ],
+        "near": [
+          "toilets"
+        ]
+      },
+      {
+        "emoji": "🚯",
+        "w": "no littering",
+        "ph": "/ˌnəʊ ˈlɪtərɪŋ/",
+        "pos": "phr.",
+        "zh": "禁止乱扔垃圾",
+        "ex": "There's a $500 fine for littering here.",
+        "tip": "litter 垃圾/乱扔；澳洲口号 Do the right thing",
+        "accept": [
+          "no littering",
+          "littering",
+          "litter"
+        ],
+        "near": [
+          "no bikes"
+        ]
+      },
+      {
+        "emoji": "🚳",
+        "w": "no bikes",
+        "ph": "/ˌnəʊ ˈbaɪks/",
+        "pos": "phr.",
+        "zh": "禁止自行车",
+        "ex": "It says no bikes on the footpath here.",
+        "tip": "footpath 人行道（澳洲），美国说 sidewalk",
+        "accept": [
+          "no bikes",
+          "no bicycles",
+          "no cycling"
+        ],
+        "near": [
+          "no littering"
+        ]
+      },
+      {
+        "emoji": "🔞",
+        "w": "18+",
+        "ph": "/ˌeɪtiːn ˈplʌs/",
+        "pos": "adj.",
+        "zh": "限18岁以上",
+        "ex": "The gig is 18+, so bring your ID.",
+        "tip": "R18+ 是澳洲分级；ID 读 /ˌaɪ ˈdiː/",
+        "accept": [
+          "18+",
+          "over 18",
+          "adults only",
+          "R18"
+        ],
+        "near": [
+          "no entry"
+        ]
+      },
+      {
+        "emoji": "⛔",
+        "w": "no entry",
+        "ph": "/ˌnəʊ ˈentri/",
+        "pos": "phr.",
+        "zh": "禁止入内",
+        "ex": "The sign on the door says no entry — staff only.",
+        "tip": "staff only 员工专用",
+        "accept": [
+          "no entry",
+          "do not enter",
+          "staff only"
+        ],
+        "near": [
+          "18+"
+        ]
+      },
+      {
+        "emoji": "🚾",
+        "w": "WC",
+        "ph": "/ˌdʌbljuː ˈsiː/",
+        "pos": "n.",
+        "zh": "厕所（标识）",
+        "ex": "Follow the WC signs at the station.",
+        "tip": "= water closet，多见于标识，口语很少说",
+        "accept": [
+          "WC",
+          "water closet",
+          "toilet"
+        ],
+        "near": [
+          "toilets"
+        ]
+      },
+      {
+        "emoji": "🛅",
+        "w": "left luggage",
+        "ph": "/ˌleft ˈlʌɡɪdʒ/",
+        "pos": "n.",
+        "zh": "行李寄存处",
+        "ex": "We dropped our bags at left luggage before exploring.",
+        "tip": "美国说 baggage storage",
+        "accept": [
+          "left luggage",
+          "luggage storage",
+          "baggage storage"
+        ],
+        "near": [
+          "baggage claim"
+        ]
+      },
+      {
+        "emoji": "🛄",
+        "w": "baggage claim",
+        "ph": "/ˈbæɡɪdʒ kleɪm/",
+        "pos": "n.",
+        "zh": "行李提取处",
+        "ex": "I'll meet you at baggage claim.",
+        "tip": "carousel 是行李转盘",
+        "accept": [
+          "baggage claim",
+          "baggage carousel",
+          "luggage carousel"
+        ],
+        "near": [
+          "left luggage"
+        ]
+      },
+      {
+        "emoji": "ℹ️",
+        "w": "information desk",
+        "ph": "/ˌɪnfəˈmeɪʃn desk/",
+        "pos": "n.",
+        "zh": "服务台，问询处",
+        "ex": "Ask at the information desk for a map.",
+        "tip": "help desk / concierge 也类似",
+        "accept": [
+          "information desk",
+          "info desk",
+          "help desk"
+        ],
+        "near": [
+          "accessible"
+        ]
+      },
+      {
+        "emoji": "🚱",
+        "w": "non-drinking water",
+        "ph": "/ˌnɒn ˈdrɪŋkɪŋ ˌwɔːtə/",
+        "pos": "n.",
+        "zh": "非饮用水",
+        "ex": "That tap is non-drinking water, so don't fill your bottle.",
+        "tip": "正式说 non-potable water",
+        "accept": [
+          "non-drinking water",
+          "non-potable water",
+          "not for drinking"
+        ],
+        "near": [
+          "information desk"
+        ]
+      }
+    ]
   }
 ]
