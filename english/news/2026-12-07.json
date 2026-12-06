@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T01:54:16+11:00",
+  "items": [
+    {
+      "category": "markets",
+      "title_en": "Economists expect the RBA to hold rates at 4.85% this week",
+      "title_zh": "澳储行周二公布利率决定，经济学家普遍预计维持4.85%不变",
+      "search_zh": "澳洲联储 RBA 12月8日 利率决定 4.85% 维持不变 今年加息五次",
+      "summary_en": "The Reserve Bank of Australia will announce its next interest rate decision on Tuesday, December 8, and economists widely expect it to keep the cash rate on hold at 4.85%. The cash rate has already been raised five times this year, which has pushed up repayments for many people with mortgages. Surveys by Finder and Reuters found that almost all of the economists they asked are tipping a hold, although a few warn that another rise cannot be ruled out. If the forecasts are right, borrowers would get a reprieve from rate rises over Christmas, but analysts will be watching the bank's statement closely for clues about what comes next.",
+      "summary_zh": "澳洲储备银行将于12月8日周二公布下一次利率决定，经济学家普遍预计现金利率将维持在4.85%不变。今年现金利率已经上调了五次，让很多有房贷的人还款压力变大。Finder和路透社的调查发现，几乎所有受访经济学家都预测这次会按兵不动，不过也有少数人提醒，不能排除再次加息的可能。如果预测准确，贷款人在圣诞期间就能暂时躲过加息，但分析人士会仔细研读央行的声明，寻找下一步走向的线索。",
+      "why_zh": "利率直接影响房贷、消费和广告预算，是在澳洲生活和工作都绕不开的话题。“tipping（预测、看好）”“reprieve（暂时的缓解）”是财经新闻里很地道的说法。",
+      "image": "",
+      "image_credit": "",
+      "source": "Finder; Reuters poll (via SquawkNews); Property Update; TMGM / Standard Chartered; FinChiefs",
+      "url": "https://www.finder.com.au/news/finders-rba-survey-4-dec-2026",
+      "vocab": [
+        {
+          "word": "tipping",
+          "phonetic": "/ˈtɪpɪŋ/",
+          "pos": "v.",
+          "zh": "预测，看好（tip的现在分词，澳式常用）",
+          "example": "Surveys by Finder and Reuters found that almost all of the economists they asked are tipping a hold, although a few warn that another rise cannot be ruled out."
+        },
+        {
+          "word": "reprieve",
+          "phonetic": "/rɪˈpriːv/",
+          "pos": "n.",
+          "zh": "暂时的缓解，喘息机会",
+          "example": "If the forecasts are right, borrowers would get a reprieve from rate rises over Christmas, but analysts will be watching the bank's statement closely for clues about what comes next."
+        }
+      ],
+      "explain": {
+        "one_liner": "澳储行周二要公布利率决定，大多数经济学家认为这次会维持4.85%不变。",
+        "facts": [
+          {
+            "icon": "🏦",
+            "name": "澳洲储备银行（RBA）",
+            "text": "澳洲的央行，负责决定现金利率。"
+          },
+          {
+            "icon": "📅",
+            "name": "12月8日（周二）",
+            "text": "公布下一次利率决定的日子。"
+          },
+          {
+            "icon": "📈",
+            "name": "现金利率4.85%",
+            "text": "目前的水平，今年已经上调了五次。"
+          },
+          {
+            "icon": "📊",
+            "name": "Finder和路透社调查",
+            "text": "几乎所有受访经济学家都预测这次维持不变。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "今年五次加息",
+            "b": "房贷还款",
+            "type": "cause",
+            "label": "让还款变多"
+          },
+          {
+            "a": "经济学家",
+            "b": "RBA",
+            "type": "neutral",
+            "label": "普遍预测维持不变"
+          },
+          {
+            "a": "维持利率",
+            "b": "贷款人",
+            "type": "good",
+            "label": "圣诞期间暂时喘口气"
+          }
+        ],
+        "points": [
+          "RBA周二公布利率决定，结果还没出来。",
+          "目前现金利率是4.85%，今年已加息五次。",
+          "大多数经济学家预计维持不变，但少数人认为不能排除再加息。",
+          "大家会关注央行声明，找下一步的线索。"
+        ],
+        "relevance": "利率高低直接影响大家的钱包：房贷压力大，消费者就会更谨慎，圣诞和新年的促销、品牌的广告预算都会受影响。做营销的人可以留意周二的结果，以及消费者对“省钱”“性价比”信息的反应。如果你自己有房贷或打算买房，这也是要关注的大事。",
+        "phrase": {
+          "en": "on hold",
+          "zh": "维持不变，暂停"
+        }
+      }
+    },
+    {
+      "category": "china",
+      "title_en": "Heavy snow blankets Beijing, with warnings for Monday's commute",
+      "title_zh": "北京迎来强降雪，暴雪和道路结冰预警齐发，周一早高峰受影响",
+      "search_zh": "北京 降雪 12月6日 暴雪预警 道路结冰预警 周一早高峰",
+      "summary_en": "Heavy snow fell across Beijing on Sunday, December 6, after the city's weather authorities issued a snowstorm warning and an icy-road warning that morning. By the afternoon, the snowfall across the city had already reached moderate levels, with heavier snow in the west than in the east. Forecasters said the snow would continue into the early hours of Monday and gradually ease off around the morning rush hour. Authorities warned that the weather could affect Monday's commute and urged people to take extra care on slippery roads.",
+      "summary_zh": "12月6日周日，北京全市迎来强降雪，当天上午，北京气象部门发布了暴雪预警和道路结冰预警。到下午，全市降雪已经达到中雪量级，而且西部的雪比东部更大。气象部门表示，降雪将持续到周一凌晨，并在早高峰前后逐渐减弱。有关部门提醒，这场雪可能影响周一的通勤，请大家在湿滑路面上格外小心。",
+      "why_zh": "北京下雪总能刷屏，国内亲友的朋友圈估计都是雪景。“ease off（减弱、缓和）”“slippery（湿滑的）”是天气和日常生活里很实用的词。",
+      "image": "",
+      "image_credit": "",
+      "source": "The Paper (澎湃新闻); Sina News (新浪新闻); Beijing Daily (京报网); Guangming Online (光明网); Tencent News (腾讯新闻)",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34639772",
+      "vocab": [
+        {
+          "word": "ease off",
+          "phonetic": "/iːz ɒf/",
+          "pos": "phr. v.",
+          "zh": "减弱，缓和",
+          "example": "Forecasters said the snow would continue into the early hours of Monday and gradually ease off around the morning rush hour."
+        },
+        {
+          "word": "slippery",
+          "phonetic": "/ˈslɪpəri/",
+          "pos": "adj.",
+          "zh": "湿滑的",
+          "example": "Authorities warned that the weather could affect Monday's commute and urged people to take extra care on slippery roads."
+        }
+      ],
+      "explain": {
+        "one_liner": "北京周日下了一场大雪，可能一直下到周一早上，影响上班通勤。",
+        "facts": [
+          {
+            "icon": "❄️",
+            "name": "北京降雪",
+            "text": "12月6日周日全市下雪，下午已达到中雪量级。"
+          },
+          {
+            "icon": "⚠️",
+            "name": "两个预警",
+            "text": "当天上午发布了暴雪预警和道路结冰预警。"
+          },
+          {
+            "icon": "🏔️",
+            "name": "西强东弱",
+            "text": "西部的雪比东部更大。"
+          },
+          {
+            "icon": "🚗",
+            "name": "周一通勤",
+            "text": "雪下到周一凌晨，早高峰前后才逐渐减弱。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "强降雪",
+            "b": "道路",
+            "type": "cause",
+            "label": "路面湿滑结冰"
+          },
+          {
+            "a": "气象部门",
+            "b": "市民",
+            "type": "neutral",
+            "label": "发布预警"
+          },
+          {
+            "a": "降雪",
+            "b": "周一早高峰",
+            "type": "bad",
+            "label": "可能影响通勤"
+          }
+        ],
+        "points": [
+          "北京周日迎来强降雪，上午发布了暴雪和道路结冰预警。",
+          "下午全市已达到中雪量级，西部雪更大。",
+          "雪会下到周一凌晨，早高峰前后减弱。",
+          "有关部门提醒注意路滑，小心出行。"
+        ],
+        "relevance": "天气是很好的“借势营销”话题：一场雪就能带火热饮、火锅、羽绒服和外卖。面向华人客户做内容时，可以关注国内的天气热点，和澳洲正在过的炎热夏天形成有趣的对比。也可以顺便问候一下在北京的亲友。",
+        "phrase": {
+          "en": "rush hour",
+          "zh": "（上下班）高峰期"
+        }
+      }
+    },
+    {
+      "category": "australia",
+      "title_en": "Niemann wins the Australian Open golf in a play-off",
+      "title_zh": "尼曼加洞赛击败久常凉，第二次夺得澳大利亚高尔夫公开赛冠军",
+      "search_zh": "尼曼 澳大利亚公开赛 高尔夫 久常凉 加洞赛 Kingston Heath 墨尔本",
+      "summary_en": "Chilean golfer Joaquin Niemann has won the Australian Open at Kingston Heath in Melbourne, beating Japan's Ryo Hisatsune in a dramatic play-off on Sunday. Niemann started the final round with a four-shot lead, but Hisatsune charged up the leaderboard with a course-record 63, and the pair finished level at 14 under par. On the first extra hole, Niemann held his nerve and made a birdie to claim his second Australian Open title, while Rory McIlroy faded on the final day. The victory also earns Niemann a place at the Masters and the Open Championship, two of golf's biggest tournaments.",
+      "summary_zh": "智利高尔夫球手华金·尼曼在墨尔本Kingston Heath球场夺得澳大利亚公开赛冠军，他在周日的一场精彩加洞赛中击败了日本选手久常凉。尼曼带着四杆的领先优势进入最后一轮，但久常凉打出了刷新球场纪录的63杆，一路追上来，两人最终都以低于标准杆14杆的成绩并列。在第一个加洞上，尼曼稳住心态抓到小鸟球，第二次拿下澳大利亚公开赛冠军，而麦克罗伊在最后一天表现下滑。这场胜利还让尼曼获得了美国大师赛和英国公开赛的参赛资格，这是高尔夫最重要的两项赛事。",
+      "why_zh": "澳大利亚公开赛是澳洲夏天的体育大事，周末在墨尔本上演了反转大戏。“level（打平的）”“held his nerve（沉住气）”在体育和职场英语里都常用。",
+      "image": "",
+      "image_credit": "",
+      "source": "ABC News; ESPN Australia; Golf Today; BusinessDay; AP (via KRMG); FOGOLF; New Straits Times",
+      "url": "https://www.espn.com.au/golf/story/_/id/50700672/joaquin-niemann-wins-second-australian-open-title-playoff",
+      "vocab": [
+        {
+          "word": "level",
+          "phonetic": "/ˈlevl/",
+          "pos": "adj.",
+          "zh": "（比分）持平的，打平的",
+          "example": "Niemann started the final round with a four-shot lead, but Hisatsune charged up the leaderboard with a course-record 63, and the pair finished level at 14 under par."
+        },
+        {
+          "word": "held his nerve",
+          "phonetic": "/held hɪz nɜːv/",
+          "pos": "idiom",
+          "zh": "沉住气，稳住心态（hold one's nerve的过去式）",
+          "example": "On the first extra hole, Niemann held his nerve and made a birdie to claim his second Australian Open title, while Rory McIlroy faded on the final day."
+        }
+      ],
+      "explain": {
+        "one_liner": "智利球手尼曼在墨尔本的加洞赛里赢了日本球手久常凉，第二次拿下澳大利亚高尔夫公开赛冠军。",
+        "facts": [
+          {
+            "icon": "🏌️",
+            "name": "华金·尼曼（Joaquin Niemann）",
+            "text": "智利高尔夫球手，第二次夺得澳大利亚公开赛冠军。"
+          },
+          {
+            "icon": "🇯🇵",
+            "name": "久常凉（Ryo Hisatsune）",
+            "text": "日本球手，最后一轮打出刷新球场纪录的63杆，逼出加洞赛。"
+          },
+          {
+            "icon": "⛳",
+            "name": "Kingston Heath",
+            "text": "墨尔本的高尔夫球场，本届比赛的举办地。"
+          },
+          {
+            "icon": "🐦",
+            "name": "加洞赛",
+            "text": "两人都是低于标准杆14杆，尼曼在第一个加洞抓鸟获胜。"
+          },
+          {
+            "icon": "🎟️",
+            "name": "大赛资格",
+            "text": "冠军获得美国大师赛和英国公开赛的参赛资格。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "尼曼",
+            "b": "久常凉",
+            "type": "neutral",
+            "label": "加洞赛对决"
+          },
+          {
+            "a": "久常凉的63杆",
+            "b": "加洞赛",
+            "type": "cause",
+            "label": "追平比分"
+          },
+          {
+            "a": "夺冠",
+            "b": "大师赛和英国公开赛",
+            "type": "good",
+            "label": "拿到参赛资格"
+          }
+        ],
+        "points": [
+          "尼曼带着四杆领先进入最后一轮，却被追平。",
+          "久常凉打出球场纪录63杆，两人都是低于标准杆14杆。",
+          "尼曼在第一个加洞抓鸟夺冠，这是他第二个澳公开冠军。",
+          "冠军还能参加大师赛和英国公开赛。"
+        ],
+        "relevance": "澳洲的夏天是体育赛事季，高尔夫、板球、网球都是品牌赞助和营销的好时机。高尔夫的观众消费能力强，很多高端品牌、银行和汽车品牌都喜欢赞助。了解这些赛事，也方便你和澳洲同事、客户聊周末的话题。",
+        "phrase": {
+          "en": "play-off",
+          "zh": "加赛，加洞赛"
+        }
+      }
+    }
+  ]
+}

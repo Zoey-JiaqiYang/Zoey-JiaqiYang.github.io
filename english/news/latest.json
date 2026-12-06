@@ -1,215 +1,266 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T01:55:16+11:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T01:54:16+11:00",
   "items": [
     {
-      "category": "australia",
-      "title_en": "Woolworths warns of scams after a huge customer data breach",
-      "title_zh": "Woolworths约1400万条客户记录遭黑客入侵，CEO道歉并提醒防诈骗",
-      "search_zh": "Woolworths 数据泄露 1400万 Everyday Rewards 黑客 Amanda Bardwell 道歉 诈骗 提醒",
-      "summary_en": "Woolworths says cybercriminals have accessed a customer database holding about 14 million records, in a breach that could become one of the largest in Australian history. The exposed details include names, dates of birth, home addresses, email addresses, phone numbers and Everyday Rewards card numbers. The supermarket giant says payment card details, bank account details and passwords were not affected, and it has not yet confirmed how many customers were directly impacted. Chief executive Amanda Bardwell apologised to customers, said no ransom demand had been received, and warned people to be wary of scam messages pretending to be from Woolworths.",
-      "summary_zh": "Woolworths表示，网络犯罪分子入侵了一个存有约1400万条记录的客户数据库，这次泄露可能成为澳洲历史上规模最大的数据泄露事件之一。被泄露的信息包括姓名、出生日期、住址、电子邮箱、电话号码以及Everyday Rewards会员卡号。这家超市巨头表示，银行卡信息、银行账户信息和密码没有受到影响，但目前还没有确认具体有多少顾客直接受到影响。首席执行官Amanda Bardwell向顾客道歉，表示公司没有收到勒索要求，并提醒大家警惕冒充Woolworths的诈骗信息。",
-      "why_zh": "Woolworths是澳洲人几乎每周都会去的超市，很多人都有Everyday Rewards会员卡，这件事和你的生活直接相关。“breach（泄露、违规入侵）”“wary（小心提防的）”是新闻和职场里都常用的词。",
+      "category": "markets",
+      "title_en": "Economists expect the RBA to hold rates at 4.85% this week",
+      "title_zh": "澳储行周二公布利率决定，经济学家普遍预计维持4.85%不变",
+      "search_zh": "澳洲联储 RBA 12月8日 利率决定 4.85% 维持不变 今年加息五次",
+      "summary_en": "The Reserve Bank of Australia will announce its next interest rate decision on Tuesday, December 8, and economists widely expect it to keep the cash rate on hold at 4.85%. The cash rate has already been raised five times this year, which has pushed up repayments for many people with mortgages. Surveys by Finder and Reuters found that almost all of the economists they asked are tipping a hold, although a few warn that another rise cannot be ruled out. If the forecasts are right, borrowers would get a reprieve from rate rises over Christmas, but analysts will be watching the bank's statement closely for clues about what comes next.",
+      "summary_zh": "澳洲储备银行将于12月8日周二公布下一次利率决定，经济学家普遍预计现金利率将维持在4.85%不变。今年现金利率已经上调了五次，让很多有房贷的人还款压力变大。Finder和路透社的调查发现，几乎所有受访经济学家都预测这次会按兵不动，不过也有少数人提醒，不能排除再次加息的可能。如果预测准确，贷款人在圣诞期间就能暂时躲过加息，但分析人士会仔细研读央行的声明，寻找下一步走向的线索。",
+      "why_zh": "利率直接影响房贷、消费和广告预算，是在澳洲生活和工作都绕不开的话题。“tipping（预测、看好）”“reprieve（暂时的缓解）”是财经新闻里很地道的说法。",
       "image": "",
       "image_credit": "",
-      "source": "ABC News; RNZ; Quartz; Hackread; Bush Letter",
-      "url": "https://www.abc.net.au/news/2026-12-05/woolworths-warns-of-scam-attacks-after-customers-data-leaked/107465300",
+      "source": "Finder; Reuters poll (via SquawkNews); Property Update; TMGM / Standard Chartered; FinChiefs",
+      "url": "https://www.finder.com.au/news/finders-rba-survey-4-dec-2026",
       "vocab": [
         {
-          "word": "breach",
-          "phonetic": "/briːtʃ/",
-          "pos": "n.",
-          "zh": "（数据）泄露；违反，破坏",
-          "example": "Woolworths says cybercriminals have accessed a customer database holding about 14 million records, in a breach that could become one of the largest in Australian history."
+          "word": "tipping",
+          "phonetic": "/ˈtɪpɪŋ/",
+          "pos": "v.",
+          "zh": "预测，看好（tip的现在分词，澳式常用）",
+          "example": "Surveys by Finder and Reuters found that almost all of the economists they asked are tipping a hold, although a few warn that another rise cannot be ruled out."
         },
         {
-          "word": "wary",
-          "phonetic": "/ˈweəri/",
-          "pos": "adj.",
-          "zh": "小心提防的，谨慎的",
-          "example": "Chief executive Amanda Bardwell apologised to customers, said no ransom demand had been received, and warned people to be wary of scam messages pretending to be from Woolworths."
+          "word": "reprieve",
+          "phonetic": "/rɪˈpriːv/",
+          "pos": "n.",
+          "zh": "暂时的缓解，喘息机会",
+          "example": "If the forecasts are right, borrowers would get a reprieve from rate rises over Christmas, but analysts will be watching the bank's statement closely for clues about what comes next."
         }
       ],
       "explain": {
-        "one_liner": "黑客入侵了Woolworths一个存有约1400万条记录的客户数据库，公司道歉并提醒大家小心诈骗。",
+        "one_liner": "澳储行周二要公布利率决定，大多数经济学家认为这次会维持4.85%不变。",
         "facts": [
           {
-            "icon": "🛒",
-            "name": "Woolworths",
-            "text": "澳洲大型超市集团，客户数据库被网络犯罪分子入侵。"
+            "icon": "🏦",
+            "name": "澳洲储备银行（RBA）",
+            "text": "澳洲的央行，负责决定现金利率。"
           },
           {
-            "icon": "🗂️",
-            "name": "客户数据库",
-            "text": "存有约1400万条记录，具体受影响人数还没确认。"
+            "icon": "📅",
+            "name": "12月8日（周二）",
+            "text": "公布下一次利率决定的日子。"
           },
           {
-            "icon": "📇",
-            "name": "泄露的信息",
-            "text": "姓名、出生日期、住址、邮箱、电话和Everyday Rewards会员卡号。"
+            "icon": "📈",
+            "name": "现金利率4.85%",
+            "text": "目前的水平，今年已经上调了五次。"
           },
           {
-            "icon": "💳",
-            "name": "没受影响的信息",
-            "text": "银行卡、银行账户信息和密码。"
-          },
-          {
-            "icon": "👩‍💼",
-            "name": "Amanda Bardwell",
-            "text": "Woolworths首席执行官，向顾客道歉，并表示没收到勒索要求。"
+            "icon": "📊",
+            "name": "Finder和路透社调查",
+            "text": "几乎所有受访经济学家都预测这次维持不变。"
           }
         ],
         "relations": [
           {
-            "a": "网络犯罪分子",
-            "b": "Woolworths客户数据库",
-            "type": "bad",
-            "label": "非法入侵"
-          },
-          {
-            "a": "数据泄露",
-            "b": "冒充Woolworths的诈骗信息",
+            "a": "今年五次加息",
+            "b": "房贷还款",
             "type": "cause",
-            "label": "可能引来更多诈骗"
+            "label": "让还款变多"
           },
           {
-            "a": "Amanda Bardwell",
-            "b": "顾客",
+            "a": "经济学家",
+            "b": "RBA",
             "type": "neutral",
-            "label": "公开道歉并提醒防骗"
+            "label": "普遍预测维持不变"
+          },
+          {
+            "a": "维持利率",
+            "b": "贷款人",
+            "type": "good",
+            "label": "圣诞期间暂时喘口气"
           }
         ],
         "points": [
-          "约1400万条记录的客户数据库被入侵，可能是澳洲最大的数据泄露之一。",
-          "泄露的有姓名、生日、住址、邮箱、电话和会员卡号。",
-          "银行卡、银行账户和密码没有受影响。",
-          "CEO道歉，提醒大家警惕冒充Woolworths的诈骗信息。"
+          "RBA周二公布利率决定，结果还没出来。",
+          "目前现金利率是4.85%，今年已加息五次。",
+          "大多数经济学家预计维持不变，但少数人认为不能排除再加息。",
+          "大家会关注央行声明，找下一步的线索。"
         ],
-        "relevance": "会员计划是零售营销的核心，但这件事说明：收集越多客户数据，保护数据的责任就越大，一旦出事会严重伤害品牌信任。做营销的人在设计会员活动、收集客户信息时，要想清楚“真的需要这些数据吗”。另外，接下来几周可能出现大量冒充Woolworths的诈骗短信和邮件，自己和家人都要多留个心眼。",
+        "relevance": "利率高低直接影响大家的钱包：房贷压力大，消费者就会更谨慎，圣诞和新年的促销、品牌的广告预算都会受影响。做营销的人可以留意周二的结果，以及消费者对“省钱”“性价比”信息的反应。如果你自己有房贷或打算买房，这也是要关注的大事。",
         "phrase": {
-          "en": "data breach",
-          "zh": "数据泄露"
+          "en": "on hold",
+          "zh": "维持不变，暂停"
         }
       }
     },
     {
       "category": "china",
-      "title_en": "China's Tianwen-2 probe collects its first asteroid samples",
-      "title_zh": "天问二号首次成功开展小行星采样",
-      "search_zh": "天问二号 小行星采样 2016HO3 国家航天局 12月5日 最小天体",
-      "summary_en": "China's Tianwen-2 probe has successfully collected its first samples from a small near-Earth asteroid known as 2016 HO3, or Kamo'oalewa. According to the China National Space Administration, the spacecraft matched the asteroid's spin from about 30 metres away and touched the surface at 11:59 am Beijing time on December 5. Video from a camera on board confirmed that the sampling had worked, and the probe then lifted away safely. The asteroid is the smallest object ever sampled by a space mission, and the team plans further sampling before the probe sets off back towards Earth in 2027.",
-      "summary_zh": "中国天问二号探测器成功从一颗名为2016HO3（又称Kamo'oalewa）的近地小行星上首次采集到样品。据国家航天局介绍，探测器在距离小行星约30米处匹配了它的自转，并于北京时间12月5日11时59分接触表面。探测器上相机拍下的视频证实采样成功，随后探测器顺利飞离。这颗小行星是国际上进行采样的最小天体，团队计划在探测器2027年启程返回地球之前继续开展采样。",
-      "why_zh": "这是中国航天又一个“高光时刻”，国内外媒体都在报道。“probe（探测器）”“confirmed（证实）”是科技新闻里的高频词。",
+      "title_en": "Heavy snow blankets Beijing, with warnings for Monday's commute",
+      "title_zh": "北京迎来强降雪，暴雪和道路结冰预警齐发，周一早高峰受影响",
+      "search_zh": "北京 降雪 12月6日 暴雪预警 道路结冰预警 周一早高峰",
+      "summary_en": "Heavy snow fell across Beijing on Sunday, December 6, after the city's weather authorities issued a snowstorm warning and an icy-road warning that morning. By the afternoon, the snowfall across the city had already reached moderate levels, with heavier snow in the west than in the east. Forecasters said the snow would continue into the early hours of Monday and gradually ease off around the morning rush hour. Authorities warned that the weather could affect Monday's commute and urged people to take extra care on slippery roads.",
+      "summary_zh": "12月6日周日，北京全市迎来强降雪，当天上午，北京气象部门发布了暴雪预警和道路结冰预警。到下午，全市降雪已经达到中雪量级，而且西部的雪比东部更大。气象部门表示，降雪将持续到周一凌晨，并在早高峰前后逐渐减弱。有关部门提醒，这场雪可能影响周一的通勤，请大家在湿滑路面上格外小心。",
+      "why_zh": "北京下雪总能刷屏，国内亲友的朋友圈估计都是雪景。“ease off（减弱、缓和）”“slippery（湿滑的）”是天气和日常生活里很实用的词。",
       "image": "",
       "image_credit": "",
-      "source": "Xinhua (新华网); The Paper (澎湃新闻); Sina News; SpaceNews; China in Space",
-      "url": "https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/",
+      "source": "The Paper (澎湃新闻); Sina News (新浪新闻); Beijing Daily (京报网); Guangming Online (光明网); Tencent News (腾讯新闻)",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34639772",
       "vocab": [
         {
-          "word": "probe",
-          "phonetic": "/prəʊb/",
-          "pos": "n.",
-          "zh": "（太空）探测器",
-          "example": "China's Tianwen-2 probe has successfully collected its first samples from a small near-Earth asteroid known as 2016 HO3, or Kamo'oalewa."
+          "word": "ease off",
+          "phonetic": "/iːz ɒf/",
+          "pos": "phr. v.",
+          "zh": "减弱，缓和",
+          "example": "Forecasters said the snow would continue into the early hours of Monday and gradually ease off around the morning rush hour."
         },
         {
-          "word": "confirmed",
-          "phonetic": "/kənˈfɜːmd/",
-          "pos": "v.",
-          "zh": "证实，确认（confirm的过去式）",
-          "example": "Video from a camera on board confirmed that the sampling had worked, and the probe then lifted away safely."
+          "word": "slippery",
+          "phonetic": "/ˈslɪpəri/",
+          "pos": "adj.",
+          "zh": "湿滑的",
+          "example": "Authorities warned that the weather could affect Monday's commute and urged people to take extra care on slippery roads."
         }
       ],
       "explain": {
-        "one_liner": "中国的天问二号探测器第一次从一颗很小的近地小行星上采到了样品。",
+        "one_liner": "北京周日下了一场大雪，可能一直下到周一早上，影响上班通勤。",
         "facts": [
           {
-            "icon": "🛰️",
-            "name": "天问二号",
-            "text": "中国的小行星探测器，这次完成了首次采样。"
+            "icon": "❄️",
+            "name": "北京降雪",
+            "text": "12月6日周日全市下雪，下午已达到中雪量级。"
           },
           {
-            "icon": "☄️",
-            "name": "2016HO3（Kamo'oalewa）",
-            "text": "一颗近地小行星，是国际上进行采样的最小天体。"
+            "icon": "⚠️",
+            "name": "两个预警",
+            "text": "当天上午发布了暴雪预警和道路结冰预警。"
           },
           {
-            "icon": "🏛️",
-            "name": "国家航天局",
-            "text": "公布了这次采样的过程和结果。"
+            "icon": "🏔️",
+            "name": "西强东弱",
+            "text": "西部的雪比东部更大。"
           },
           {
-            "icon": "⏰",
-            "name": "采样时间",
-            "text": "北京时间12月5日11时59分接触小行星表面。"
-          },
-          {
-            "icon": "🎥",
-            "name": "监视相机",
-            "text": "拍下的视频证实采样成功。"
+            "icon": "🚗",
+            "name": "周一通勤",
+            "text": "雪下到周一凌晨，早高峰前后才逐渐减弱。"
           }
         ],
         "relations": [
           {
-            "a": "天问二号",
-            "b": "小行星2016HO3",
-            "type": "good",
-            "label": "成功采集样品"
-          },
-          {
-            "a": "匹配小行星自转",
-            "b": "安全采样",
+            "a": "强降雪",
+            "b": "道路",
             "type": "cause",
-            "label": "在约30米外先“对准节奏”"
+            "label": "路面湿滑结冰"
           },
           {
-            "a": "国家航天局",
-            "b": "天问二号",
+            "a": "气象部门",
+            "b": "市民",
             "type": "neutral",
-            "label": "公布任务进展"
+            "label": "发布预警"
+          },
+          {
+            "a": "降雪",
+            "b": "周一早高峰",
+            "type": "bad",
+            "label": "可能影响通勤"
           }
         ],
         "points": [
-          "天问二号首次成功从小行星2016HO3上采样。",
-          "探测器在约30米外匹配了小行星的自转，12月5日11时59分接触表面。",
-          "相机视频证实采样成功，探测器随后顺利飞离。",
-          "之后还会继续采样，计划2027年启程返回地球。"
+          "北京周日迎来强降雪，上午发布了暴雪和道路结冰预警。",
+          "下午全市已达到中雪量级，西部雪更大。",
+          "雪会下到周一凌晨，早高峰前后减弱。",
+          "有关部门提醒注意路滑，小心出行。"
         ],
-        "relevance": "航天成就常常成为品牌借势营销的热点，比如“太空”主题的产品和广告。在澳洲做面向华人的营销时，这类让人自豪的新闻很容易在社群里引起讨论。了解这些科技热点，也能让你和同事、客户聊天时多一个有意思的话题。",
+        "relevance": "天气是很好的“借势营销”话题：一场雪就能带火热饮、火锅、羽绒服和外卖。面向华人客户做内容时，可以关注国内的天气热点，和澳洲正在过的炎热夏天形成有趣的对比。也可以顺便问候一下在北京的亲友。",
         "phrase": {
-          "en": "touch down",
-          "zh": "着陆，触地"
+          "en": "rush hour",
+          "zh": "（上下班）高峰期"
         }
       }
     },
     {
-      "category": "entertainment",
-      "title_en": "Tony Leung returns to Japan to promote \"Silent Friend\"",
-      "title_zh": "梁朝伟时隔13年赴日宣传新片《寂静的朋友》，是枝裕和、小岛秀夫齐捧场",
-      "search_zh": "梁朝伟 寂静的朋友 东京首映 是枝裕和 小岛秀夫 滑雪",
-      "summary_en": "Hong Kong film star Tony Leung was in Tokyo on December 3 for the Japan premiere of his European art film \"Silent Friend\", his first film promotion trip to Japan in 13 years. Japanese director Hirokazu Kore-eda turned up to show his support, and the film opened in Japanese cinemas the following day. Video game designer Hideo Kojima also cheered on the movie, sharing a photo with Leung and the film's director online. In the film, which premiered at the 2025 Venice Film Festival, Leung plays a scientist, and he joked to reporters that all he really wants to do now is go skiing.",
-      "summary_zh": "香港影星梁朝伟12月3日现身东京，出席欧洲艺术电影《寂静的朋友》的日本首映，这是他时隔13年再次赴日宣传电影。日本导演是枝裕和到场捧场，该片于第二天在日本院线上映。游戏制作人小岛秀夫也为电影打气，在网上晒出了与梁朝伟和该片导演的合影。这部电影于2025年威尼斯电影节首映，梁朝伟在片中饰演一名科学家，他还对记者开玩笑说，现在最想做的事就是去滑雪。",
-      "why_zh": "梁朝伟是很多华人心中的“影帝”，这次赴日宣传加上两位日本大咖捧场，在微博上很受关注。“premiere（首映）”“cheered on（为……加油）”是娱乐新闻里的常用表达。",
+      "category": "australia",
+      "title_en": "Niemann wins the Australian Open golf in a play-off",
+      "title_zh": "尼曼加洞赛击败久常凉，第二次夺得澳大利亚高尔夫公开赛冠军",
+      "search_zh": "尼曼 澳大利亚公开赛 高尔夫 久常凉 加洞赛 Kingston Heath 墨尔本",
+      "summary_en": "Chilean golfer Joaquin Niemann has won the Australian Open at Kingston Heath in Melbourne, beating Japan's Ryo Hisatsune in a dramatic play-off on Sunday. Niemann started the final round with a four-shot lead, but Hisatsune charged up the leaderboard with a course-record 63, and the pair finished level at 14 under par. On the first extra hole, Niemann held his nerve and made a birdie to claim his second Australian Open title, while Rory McIlroy faded on the final day. The victory also earns Niemann a place at the Masters and the Open Championship, two of golf's biggest tournaments.",
+      "summary_zh": "智利高尔夫球手华金·尼曼在墨尔本Kingston Heath球场夺得澳大利亚公开赛冠军，他在周日的一场精彩加洞赛中击败了日本选手久常凉。尼曼带着四杆的领先优势进入最后一轮，但久常凉打出了刷新球场纪录的63杆，一路追上来，两人最终都以低于标准杆14杆的成绩并列。在第一个加洞上，尼曼稳住心态抓到小鸟球，第二次拿下澳大利亚公开赛冠军，而麦克罗伊在最后一天表现下滑。这场胜利还让尼曼获得了美国大师赛和英国公开赛的参赛资格，这是高尔夫最重要的两项赛事。",
+      "why_zh": "澳大利亚公开赛是澳洲夏天的体育大事，周末在墨尔本上演了反转大戏。“level（打平的）”“held his nerve（沉住气）”在体育和职场英语里都常用。",
       "image": "",
       "image_credit": "",
-      "source": "Sing Tao Daily (星岛日报); World Journal (世界日报); on.cc; Natalie (映画ナタリー); Jiji Press; GamerSky; Sina Entertainment",
-      "url": "https://www.stheadline.com/film-drama/3644245/%E6%A2%81%E6%9C%9D%E5%81%89%E5%B0%87%E6%8B%8D%E6%9D%9C%E7%90%AA%E5%B3%AF%E6%96%B0%E6%88%B2-%E6%8A%B5%E6%9D%B1%E4%BA%AC%E5%AE%A3%E5%82%B3%E6%98%AF%E6%9E%9D%E8%A3%95%E5%92%8C%E6%92%90%E5%A0%B4",
+      "source": "ABC News; ESPN Australia; Golf Today; BusinessDay; AP (via KRMG); FOGOLF; New Straits Times",
+      "url": "https://www.espn.com.au/golf/story/_/id/50700672/joaquin-niemann-wins-second-australian-open-title-playoff",
       "vocab": [
         {
-          "word": "premiere",
-          "phonetic": "/ˈpremieə(r)/",
-          "pos": "n.",
-          "zh": "（电影的）首映",
-          "example": "Hong Kong film star Tony Leung was in Tokyo on December 3 for the Japan premiere of his European art film \"Silent Friend\", his first film promotion trip to Japan in 13 years."
+          "word": "level",
+          "phonetic": "/ˈlevl/",
+          "pos": "adj.",
+          "zh": "（比分）持平的，打平的",
+          "example": "Niemann started the final round with a four-shot lead, but Hisatsune charged up the leaderboard with a course-record 63, and the pair finished level at 14 under par."
         },
         {
-          "word": "cheered on",
-          "phonetic": "/tʃɪəd ɒn/",
-          "pos": "phr. v.",
-          "zh": "为……加油，支持",
-          "example": "Video game designer Hideo Kojima also cheered on the movie, sharing a photo with Leung and the film's director online."
+          "word": "held his nerve",
+          "phonetic": "/held hɪz nɜːv/",
+          "pos": "idiom",
+          "zh": "沉住气，稳住心态（hold one's nerve的过去式）",
+          "example": "On the first extra hole, Niemann held his nerve and made a birdie to claim his second Australian Open title, while Rory McIlroy faded on the final day."
         }
-      ]
+      ],
+      "explain": {
+        "one_liner": "智利球手尼曼在墨尔本的加洞赛里赢了日本球手久常凉，第二次拿下澳大利亚高尔夫公开赛冠军。",
+        "facts": [
+          {
+            "icon": "🏌️",
+            "name": "华金·尼曼（Joaquin Niemann）",
+            "text": "智利高尔夫球手，第二次夺得澳大利亚公开赛冠军。"
+          },
+          {
+            "icon": "🇯🇵",
+            "name": "久常凉（Ryo Hisatsune）",
+            "text": "日本球手，最后一轮打出刷新球场纪录的63杆，逼出加洞赛。"
+          },
+          {
+            "icon": "⛳",
+            "name": "Kingston Heath",
+            "text": "墨尔本的高尔夫球场，本届比赛的举办地。"
+          },
+          {
+            "icon": "🐦",
+            "name": "加洞赛",
+            "text": "两人都是低于标准杆14杆，尼曼在第一个加洞抓鸟获胜。"
+          },
+          {
+            "icon": "🎟️",
+            "name": "大赛资格",
+            "text": "冠军获得美国大师赛和英国公开赛的参赛资格。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "尼曼",
+            "b": "久常凉",
+            "type": "neutral",
+            "label": "加洞赛对决"
+          },
+          {
+            "a": "久常凉的63杆",
+            "b": "加洞赛",
+            "type": "cause",
+            "label": "追平比分"
+          },
+          {
+            "a": "夺冠",
+            "b": "大师赛和英国公开赛",
+            "type": "good",
+            "label": "拿到参赛资格"
+          }
+        ],
+        "points": [
+          "尼曼带着四杆领先进入最后一轮，却被追平。",
+          "久常凉打出球场纪录63杆，两人都是低于标准杆14杆。",
+          "尼曼在第一个加洞抓鸟夺冠，这是他第二个澳公开冠军。",
+          "冠军还能参加大师赛和英国公开赛。"
+        ],
+        "relevance": "澳洲的夏天是体育赛事季，高尔夫、板球、网球都是品牌赞助和营销的好时机。高尔夫的观众消费能力强，很多高端品牌、银行和汽车品牌都喜欢赞助。了解这些赛事，也方便你和澳洲同事、客户聊周末的话题。",
+        "phrase": {
+          "en": "play-off",
+          "zh": "加赛，加洞赛"
+        }
+      }
     }
   ]
 }
