@@ -10092,5 +10092,216 @@
         ]
       }
     ]
+  },
+  {
+    "id": "family-love",
+    "added": "2026-12-07",
+    "name": "家人与感情",
+    "icon": "💞",
+    "prompt": "这个怎么说？",
+    "items": [
+      {
+        "emoji": "👪",
+        "w": "household",
+        "ph": "/ˈhaʊshəʊld/",
+        "pos": "n.",
+        "zh": "家庭，住户",
+        "ex": "Power bills are hurting Aussie households.",
+        "tip": "新闻常用：households 指家庭消费单位",
+        "accept": [
+          "household",
+          "family",
+          "households"
+        ],
+        "near": [
+          "couple"
+        ]
+      },
+      {
+        "emoji": "👫",
+        "w": "couple",
+        "ph": "/ˈkʌpl/",
+        "pos": "n.",
+        "zh": "情侣，一对",
+        "ex": "They've been a couple since uni.",
+        "tip": "a couple of = 几个",
+        "accept": [
+          "couple",
+          "pair"
+        ],
+        "near": [
+          "partner"
+        ]
+      },
+      {
+        "emoji": "💑",
+        "w": "partner",
+        "ph": "/ˈpɑːtnə/",
+        "pos": "n.",
+        "zh": "伴侣",
+        "ex": "Are you bringing your partner to the Christmas party?",
+        "tip": "澳洲常用 partner 指男女朋友或配偶",
+        "accept": [
+          "partner",
+          "other half",
+          "significant other"
+        ],
+        "near": [
+          "couple"
+        ]
+      },
+      {
+        "emoji": "💏",
+        "w": "PDA",
+        "ph": "/ˌpiː diː ˈeɪ/",
+        "pos": "n.",
+        "zh": "公开秀恩爱",
+        "ex": "Too much PDA on the train!",
+        "tip": "= public display of affection",
+        "accept": [
+          "PDA",
+          "public display of affection"
+        ],
+        "near": [
+          "partner"
+        ]
+      },
+      {
+        "emoji": "👰",
+        "w": "bride",
+        "ph": "/braɪd/",
+        "pos": "n.",
+        "zh": "新娘",
+        "ex": "The bride looked stunning.",
+        "tip": "bridesmaid 伴娘；bride-to-be 准新娘",
+        "accept": [
+          "bride",
+          "bride-to-be"
+        ],
+        "near": [
+          "bridegroom"
+        ]
+      },
+      {
+        "emoji": "🤵",
+        "w": "bridegroom",
+        "ph": "/ˈbraɪdɡruːm/",
+        "pos": "n.",
+        "zh": "新郎",
+        "ex": "The bridegroom gave a funny speech.",
+        "tip": "口语常简称 groom；groomsman 伴郎",
+        "accept": [
+          "bridegroom",
+          "groom"
+        ],
+        "near": [
+          "bride"
+        ]
+      },
+      {
+        "emoji": "👶",
+        "w": "newborn",
+        "ph": "/ˈnjuːbɔːn/",
+        "pos": "n.",
+        "zh": "新生儿",
+        "ex": "They're exhausted with a newborn at home.",
+        "tip": "bub 是澳洲口语“宝宝”",
+        "accept": [
+          "newborn",
+          "baby",
+          "bub"
+        ],
+        "near": [
+          "toddler"
+        ]
+      },
+      {
+        "emoji": "🧒",
+        "w": "toddler",
+        "ph": "/ˈtɒdlə/",
+        "pos": "n.",
+        "zh": "学步的小孩（1–3岁）",
+        "ex": "Toddlers have so much energy.",
+        "tip": "kid / kiddo 口语",
+        "accept": [
+          "toddler",
+          "kid",
+          "little one"
+        ],
+        "near": [
+          "newborn"
+        ]
+      },
+      {
+        "emoji": "👴",
+        "w": "grandad",
+        "ph": "/ˈɡrændæd/",
+        "pos": "n.",
+        "zh": "爷爷，外公（澳洲口语）",
+        "ex": "Grandad is teaching the kids to fish.",
+        "tip": "澳洲也常叫 Pop / Poppy",
+        "accept": [
+          "grandad",
+          "grandpa",
+          "granddad",
+          "poppy"
+        ],
+        "near": [
+          "nan"
+        ]
+      },
+      {
+        "emoji": "👵",
+        "w": "nan",
+        "ph": "/næn/",
+        "pos": "n.",
+        "zh": "奶奶，外婆（澳洲口语）",
+        "ex": "We're having Christmas lunch at Nan's.",
+        "tip": "也说 nana / grandma",
+        "accept": [
+          "nan",
+          "nana",
+          "grandma",
+          "gran"
+        ],
+        "near": [
+          "grandad"
+        ]
+      },
+      {
+        "emoji": "🫂",
+        "w": "hug it out",
+        "ph": "/ˌhʌɡ ɪt ˈaʊt/",
+        "pos": "phr.",
+        "zh": "抱一下和好",
+        "ex": "Come on, you two — hug it out.",
+        "tip": "hug 拥抱；cuddle 依偎",
+        "accept": [
+          "hug it out",
+          "hug",
+          "cuddle"
+        ],
+        "near": [
+          "break up"
+        ]
+      },
+      {
+        "emoji": "💔",
+        "w": "break up",
+        "ph": "/ˌbreɪk ˈʌp/",
+        "pos": "phr.",
+        "zh": "分手",
+        "ex": "They broke up after five years.",
+        "tip": "名词 break-up；dump sb 甩了某人",
+        "accept": [
+          "break up",
+          "split up",
+          "breakup"
+        ],
+        "near": [
+          "hug it out"
+        ]
+      }
+    ]
   }
 ]
