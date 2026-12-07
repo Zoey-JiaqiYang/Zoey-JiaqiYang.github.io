@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T01:56:16+11:00",
+  "items": [
+    {
+      "category": "markets",
+      "title_en": "Tesla and SpaceX call off merger talks",
+      "title_zh": "特斯拉与SpaceX终止合并谈判，双方在估值等条款上谈不拢",
+      "search_zh": "特斯拉 SpaceX 终止合并谈判 估值 马斯克 特别委员会 股价下跌",
+      "summary_en": "Tesla and SpaceX, two companies led by Elon Musk, have ended talks about merging, according to a filing Tesla made with US regulators on Monday. The filing said special committees at the two companies had been negotiating a possible combination but could not agree on the terms, including how much each business was worth. Tesla's shares fell sharply in early trading after the news, while SpaceX's shares edged higher. A deal would have been one of the largest corporate mergers ever, so investors had been watching the negotiations closely.",
+      "summary_zh": "根据特斯拉周一向美国监管机构提交的文件，马斯克旗下的特斯拉和SpaceX两家公司已经终止了合并谈判。文件称，两家公司的特别委员会一直在商谈可能的合并，但在条款上没能达成一致，其中包括各自公司值多少钱。消息传出后，特斯拉股价在早盘大幅下跌，而SpaceX的股价则小幅上涨。如果这笔交易谈成，将会是史上规模最大的企业合并之一，所以投资者一直在密切关注谈判进展。",
+      "why_zh": "马斯克的公司一举一动都是全球财经头条，这次“合并告吹”也是商业谈判的经典案例。“terms（条款）”“edged higher（小幅上涨）”是财经新闻里非常高频的说法。",
+      "image": "",
+      "image_credit": "",
+      "source": "NBC News; ABC News (US); CNBC; Fox Business; Gulf News; UPI; Yahoo Finance; Tesla Form 8-K (SEC)",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "vocab": [
+        {
+          "word": "terms",
+          "phonetic": "/tɜːmz/",
+          "pos": "n.",
+          "zh": "（协议、合同的）条款，条件",
+          "example": "The filing said special committees at the two companies had been negotiating a possible combination but could not agree on the terms, including how much each business was worth."
+        },
+        {
+          "word": "edged higher",
+          "phonetic": "/edʒd ˈhaɪə(r)/",
+          "pos": "phr. v.",
+          "zh": "小幅上涨（edge的过去式，表示慢慢移动）",
+          "example": "Tesla's shares fell sharply in early trading after the news, while SpaceX's shares edged higher."
+        }
+      ],
+      "explain": {
+        "one_liner": "马斯克旗下的特斯拉和SpaceX本来在谈合并，现在因为估值等条款谈不拢，正式喊停了。",
+        "facts": [
+          {
+            "icon": "🚗",
+            "name": "特斯拉（Tesla）",
+            "text": "电动车公司，周一向美国监管机构提交文件，宣布终止谈判。"
+          },
+          {
+            "icon": "🚀",
+            "name": "SpaceX",
+            "text": "火箭和太空公司，和特斯拉一样由马斯克领导。"
+          },
+          {
+            "icon": "🧑‍⚖️",
+            "name": "特别委员会",
+            "text": "两家公司各自设立，负责谈合并条款。"
+          },
+          {
+            "icon": "💰",
+            "name": "谈不拢的地方",
+            "text": "条款没达成一致，其中包括估值，也就是每家公司值多少钱。"
+          },
+          {
+            "icon": "📉",
+            "name": "股价反应",
+            "text": "特斯拉股价早盘大跌，SpaceX小幅上涨。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "特斯拉",
+            "b": "SpaceX",
+            "type": "neutral",
+            "label": "合并谈判终止"
+          },
+          {
+            "a": "估值分歧",
+            "b": "谈判破裂",
+            "type": "cause",
+            "label": "谈不拢的主要原因之一"
+          },
+          {
+            "a": "谈判终止",
+            "b": "特斯拉股价",
+            "type": "bad",
+            "label": "早盘大跌"
+          },
+          {
+            "a": "谈判终止",
+            "b": "SpaceX股价",
+            "type": "good",
+            "label": "小幅上涨"
+          }
+        ],
+        "points": [
+          "特斯拉和SpaceX终止了合并谈判，消息来自特斯拉提交给美国监管机构的文件。",
+          "两家公司的特别委员会在条款上谈不拢，包括估值问题。",
+          "特斯拉股价早盘大跌，SpaceX股价小幅上涨。",
+          "这笔交易如果谈成，会是史上最大的企业合并之一。"
+        ],
+        "relevance": "品牌合并或合作，往往卡在“到底值多少钱”上，这和营销里谈联名、谈代言费的道理很像。马斯克本人就是一个超级“个人品牌”，他的公司新闻会直接影响股价和公众情绪。在澳洲，特斯拉也是很常见的电动车品牌，了解这类新闻也方便你和同事聊天。",
+        "phrase": {
+          "en": "call off",
+          "zh": "取消，叫停"
+        }
+      }
+    },
+    {
+      "category": "australia",
+      "title_en": "Meta says it has removed 1.5 million Australian teen accounts in the ban's first year",
+      "title_zh": "澳洲青少年社媒禁令将满一年，Meta称已删除约150万个未满16岁账号",
+      "search_zh": "Meta 澳洲 16岁以下 社交媒体禁令 150万 账号 Instagram Facebook 一年",
+      "summary_en": "Meta says it has removed about 1.5 million Facebook and Instagram accounts belonging to Australians under 16 since the country's social media ban came into force about a year ago. According to the company's compliance report, more than 1 million of the accounts were on Instagram and roughly half a million were on Facebook. Meta stressed that the figures count accounts rather than individual people, because one young person may have more than one account. The numbers add to the debate over whether the world-first ban is really keeping young people off social media as it approaches its first anniversary.",
+      "summary_zh": "Meta表示，自从澳洲的社交媒体禁令大约一年前生效以来，它已经删除了约150万个属于16岁以下澳洲人的Facebook和Instagram账号。根据该公司的合规报告，其中超过100万个账号在Instagram上，大约50万个在Facebook上。Meta强调，这些数字统计的是账号而不是具体的人，因为一个年轻人可能有不止一个账号。禁令即将满一周年，这些数字也让“这项全球首创的禁令到底能不能真的让年轻人远离社交媒体”的讨论更加热烈。",
+      "why_zh": "澳洲的16岁以下社媒禁令是全世界都在关注的政策，和每个做社媒营销的人都有关。“compliance（合规）”“stressed（强调）”是职场和新闻里很实用的词。",
+      "image": "",
+      "image_credit": "",
+      "source": "Reuters (via US News, GMA, Rappler); Nikkei Asia; Benzinga; Nacionale; Best Media Info; Analytics Insight",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-06/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-in-first-year",
+      "vocab": [
+        {
+          "word": "compliance",
+          "phonetic": "/kəmˈplaɪəns/",
+          "pos": "n.",
+          "zh": "合规，遵守（规定）",
+          "example": "According to the company's compliance report, more than 1 million of the accounts were on Instagram and roughly half a million were on Facebook."
+        },
+        {
+          "word": "stressed",
+          "phonetic": "/strest/",
+          "pos": "v.",
+          "zh": "强调（stress的过去式）",
+          "example": "Meta stressed that the figures count accounts rather than individual people, because one young person may have more than one account."
+        }
+      ],
+      "explain": {
+        "one_liner": "澳洲禁止16岁以下青少年用社交媒体快一年了，Meta说它已经删了大约150万个青少年账号。",
+        "facts": [
+          {
+            "icon": "🇦🇺",
+            "name": "澳洲社媒禁令",
+            "text": "16岁以下不能使用相关社交媒体，大约一年前生效，被称为全球首创。"
+          },
+          {
+            "icon": "📱",
+            "name": "Meta",
+            "text": "Facebook和Instagram的母公司，发布了合规报告。"
+          },
+          {
+            "icon": "🔢",
+            "name": "约150万个账号",
+            "text": "Meta删除的16岁以下澳洲用户账号总数。"
+          },
+          {
+            "icon": "📸",
+            "name": "平台分布",
+            "text": "Instagram超过100万个，Facebook大约50万个。"
+          },
+          {
+            "icon": "👥",
+            "name": "账号≠人数",
+            "text": "一个人可能有好几个账号，所以不等于150万个孩子。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "社媒禁令",
+            "b": "Meta",
+            "type": "cause",
+            "label": "要求删除未满16岁账号"
+          },
+          {
+            "a": "Meta",
+            "b": "青少年账号",
+            "type": "neutral",
+            "label": "删除约150万个"
+          },
+          {
+            "a": "账号数字",
+            "b": "禁令效果讨论",
+            "type": "neutral",
+            "label": "让讨论更热烈"
+          }
+        ],
+        "points": [
+          "Meta说禁令生效约一年来，删除了约150万个16岁以下澳洲人的账号。",
+          "其中Instagram超过100万个，Facebook大约50万个。",
+          "Meta强调统计的是账号，不是人数。",
+          "禁令快满一周年，大家还在讨论它到底有没有用。"
+        ],
+        "relevance": "如果你的品牌目标人群包括青少年，在Instagram、Facebook上已经很难直接触达16岁以下用户了。做营销时要更关注家长群体、线下渠道和其他合规的方式。这个禁令也被其他国家关注，未来全球的社媒营销规则都可能受影响。",
+        "phrase": {
+          "en": "come into force",
+          "zh": "（法律、规定）生效"
+        }
+      }
+    },
+    {
+      "category": "world",
+      "title_en": "Wu Yize loses the UK Championship final but is set to become world No. 1",
+      "title_zh": "吴宜泽英锦赛决赛6比10不敌特鲁姆普，仍将登上世界第一",
+      "search_zh": "吴宜泽 英锦赛 决赛 特鲁姆普 6比10 世界第一 约克",
+      "summary_en": "China's Wu Yize lost 10-6 to England's Judd Trump in the final of snooker's UK Championship in York on Sunday, UK time. Wu, who won the World Championship in May, was playing in his first UK Championship final and fought back during the match, but Trump held on to win. Trump sealed the victory with a break of 66, claiming his third UK Championship title. Despite the defeat, Wu is set to become the new world number one after the tournament, so he still has plenty to celebrate.",
+      "summary_zh": "英国时间周日，在约克举行的斯诺克英国锦标赛决赛中，中国选手吴宜泽以6比10输给了英格兰选手贾德·特鲁姆普。今年5月刚拿下世锦赛冠军的吴宜泽，这是第一次打进英锦赛决赛，他在比赛中一度奋起追分，但特鲁姆普顶住了压力赢下比赛。特鲁姆普用一杆66分锁定胜局，拿到了个人第三个英锦赛冠军。虽然输了决赛，但吴宜泽将在赛后登上世界第一，所以他依然有很多值得庆祝的地方。",
+      "why_zh": "中国斯诺克选手登上世界第一是体育圈的大新闻，国内朋友圈应该都在讨论。“held on（坚持住）”“sealed（锁定）”是体育报道里超常用的表达。",
+      "image": "",
+      "image_credit": "",
+      "source": "ESPN; Sky Sports; Wikipedia (2026 UK Championship); NetEase (网易); Dongqiudi (懂球帝); Sina News (新浪新闻)",
+      "url": "https://www.espn.com/snooker/story/_/id/50707469/judd-trump-wu-yize-uk-championship",
+      "vocab": [
+        {
+          "word": "held on",
+          "phonetic": "/held ɒn/",
+          "pos": "phr. v.",
+          "zh": "坚持住，守住（hold on的过去式）",
+          "example": "Wu, who won the World Championship in May, was playing in his first UK Championship final and fought back during the match, but Trump held on to win."
+        },
+        {
+          "word": "sealed",
+          "phonetic": "/siːld/",
+          "pos": "v.",
+          "zh": "锁定，确保（胜利等）（seal的过去式）",
+          "example": "Trump sealed the victory with a break of 66, claiming his third UK Championship title."
+        }
+      ],
+      "explain": {
+        "one_liner": "吴宜泽在英锦赛决赛输给了特鲁姆普，但赛后他将成为斯诺克世界第一。",
+        "facts": [
+          {
+            "icon": "🎱",
+            "name": "吴宜泽（Wu Yize）",
+            "text": "中国斯诺克选手，今年5月夺得世锦赛冠军，第一次打进英锦赛决赛。"
+          },
+          {
+            "icon": "🏴",
+            "name": "贾德·特鲁姆普（Judd Trump）",
+            "text": "英格兰选手，以10比6获胜，第三次拿下英锦赛冠军。"
+          },
+          {
+            "icon": "🏆",
+            "name": "英国锦标赛（UK Championship）",
+            "text": "斯诺克重要赛事，今年在英国约克举行。"
+          },
+          {
+            "icon": "🥇",
+            "name": "世界第一",
+            "text": "虽然输了决赛，吴宜泽赛后将成为新的世界第一。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "吴宜泽",
+            "b": "特鲁姆普",
+            "type": "neutral",
+            "label": "决赛对手"
+          },
+          {
+            "a": "特鲁姆普",
+            "b": "英锦赛冠军",
+            "type": "good",
+            "label": "第三次夺冠"
+          },
+          {
+            "a": "吴宜泽",
+            "b": "世界第一",
+            "type": "good",
+            "label": "赛后登顶"
+          }
+        ],
+        "points": [
+          "特鲁姆普在约克以10比6击败吴宜泽，拿下英锦赛冠军。",
+          "吴宜泽今年5月拿了世锦赛冠军，这是他第一次进英锦赛决赛。",
+          "吴宜泽比赛中一度追分，但特鲁姆普用一杆66分锁定胜局。",
+          "输了决赛，但吴宜泽将成为新的世界第一。"
+        ],
+        "relevance": "体育明星是品牌营销的重要资源，一位中国世界第一会吸引很多赞助商的关注，尤其是面向华人市场的品牌。斯诺克在英国和中国都很受欢迎，这类话题也很适合做华人社群的内容。和澳洲同事聊体育时，也可以顺便聊聊这位新的世界第一。",
+        "phrase": {
+          "en": "fight back",
+          "zh": "反击，奋起追赶"
+        }
+      }
+    }
+  ]
+}

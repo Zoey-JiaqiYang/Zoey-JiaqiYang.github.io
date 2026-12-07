@@ -1,264 +1,275 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T01:54:16+11:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T01:56:16+11:00",
   "items": [
     {
       "category": "markets",
-      "title_en": "Economists expect the RBA to hold rates at 4.85% this week",
-      "title_zh": "澳储行周二公布利率决定，经济学家普遍预计维持4.85%不变",
-      "search_zh": "澳洲联储 RBA 12月8日 利率决定 4.85% 维持不变 今年加息五次",
-      "summary_en": "The Reserve Bank of Australia will announce its next interest rate decision on Tuesday, December 8, and economists widely expect it to keep the cash rate on hold at 4.85%. The cash rate has already been raised five times this year, which has pushed up repayments for many people with mortgages. Surveys by Finder and Reuters found that almost all of the economists they asked are tipping a hold, although a few warn that another rise cannot be ruled out. If the forecasts are right, borrowers would get a reprieve from rate rises over Christmas, but analysts will be watching the bank's statement closely for clues about what comes next.",
-      "summary_zh": "澳洲储备银行将于12月8日周二公布下一次利率决定，经济学家普遍预计现金利率将维持在4.85%不变。今年现金利率已经上调了五次，让很多有房贷的人还款压力变大。Finder和路透社的调查发现，几乎所有受访经济学家都预测这次会按兵不动，不过也有少数人提醒，不能排除再次加息的可能。如果预测准确，贷款人在圣诞期间就能暂时躲过加息，但分析人士会仔细研读央行的声明，寻找下一步走向的线索。",
-      "why_zh": "利率直接影响房贷、消费和广告预算，是在澳洲生活和工作都绕不开的话题。“tipping（预测、看好）”“reprieve（暂时的缓解）”是财经新闻里很地道的说法。",
+      "title_en": "Tesla and SpaceX call off merger talks",
+      "title_zh": "特斯拉与SpaceX终止合并谈判，双方在估值等条款上谈不拢",
+      "search_zh": "特斯拉 SpaceX 终止合并谈判 估值 马斯克 特别委员会 股价下跌",
+      "summary_en": "Tesla and SpaceX, two companies led by Elon Musk, have ended talks about merging, according to a filing Tesla made with US regulators on Monday. The filing said special committees at the two companies had been negotiating a possible combination but could not agree on the terms, including how much each business was worth. Tesla's shares fell sharply in early trading after the news, while SpaceX's shares edged higher. A deal would have been one of the largest corporate mergers ever, so investors had been watching the negotiations closely.",
+      "summary_zh": "根据特斯拉周一向美国监管机构提交的文件，马斯克旗下的特斯拉和SpaceX两家公司已经终止了合并谈判。文件称，两家公司的特别委员会一直在商谈可能的合并，但在条款上没能达成一致，其中包括各自公司值多少钱。消息传出后，特斯拉股价在早盘大幅下跌，而SpaceX的股价则小幅上涨。如果这笔交易谈成，将会是史上规模最大的企业合并之一，所以投资者一直在密切关注谈判进展。",
+      "why_zh": "马斯克的公司一举一动都是全球财经头条，这次“合并告吹”也是商业谈判的经典案例。“terms（条款）”“edged higher（小幅上涨）”是财经新闻里非常高频的说法。",
       "image": "",
       "image_credit": "",
-      "source": "Finder; Reuters poll (via SquawkNews); Property Update; TMGM / Standard Chartered; FinChiefs",
-      "url": "https://www.finder.com.au/news/finders-rba-survey-4-dec-2026",
+      "source": "NBC News; ABC News (US); CNBC; Fox Business; Gulf News; UPI; Yahoo Finance; Tesla Form 8-K (SEC)",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
       "vocab": [
         {
-          "word": "tipping",
-          "phonetic": "/ˈtɪpɪŋ/",
-          "pos": "v.",
-          "zh": "预测，看好（tip的现在分词，澳式常用）",
-          "example": "Surveys by Finder and Reuters found that almost all of the economists they asked are tipping a hold, although a few warn that another rise cannot be ruled out."
-        },
-        {
-          "word": "reprieve",
-          "phonetic": "/rɪˈpriːv/",
+          "word": "terms",
+          "phonetic": "/tɜːmz/",
           "pos": "n.",
-          "zh": "暂时的缓解，喘息机会",
-          "example": "If the forecasts are right, borrowers would get a reprieve from rate rises over Christmas, but analysts will be watching the bank's statement closely for clues about what comes next."
-        }
-      ],
-      "explain": {
-        "one_liner": "澳储行周二要公布利率决定，大多数经济学家认为这次会维持4.85%不变。",
-        "facts": [
-          {
-            "icon": "🏦",
-            "name": "澳洲储备银行（RBA）",
-            "text": "澳洲的央行，负责决定现金利率。"
-          },
-          {
-            "icon": "📅",
-            "name": "12月8日（周二）",
-            "text": "公布下一次利率决定的日子。"
-          },
-          {
-            "icon": "📈",
-            "name": "现金利率4.85%",
-            "text": "目前的水平，今年已经上调了五次。"
-          },
-          {
-            "icon": "📊",
-            "name": "Finder和路透社调查",
-            "text": "几乎所有受访经济学家都预测这次维持不变。"
-          }
-        ],
-        "relations": [
-          {
-            "a": "今年五次加息",
-            "b": "房贷还款",
-            "type": "cause",
-            "label": "让还款变多"
-          },
-          {
-            "a": "经济学家",
-            "b": "RBA",
-            "type": "neutral",
-            "label": "普遍预测维持不变"
-          },
-          {
-            "a": "维持利率",
-            "b": "贷款人",
-            "type": "good",
-            "label": "圣诞期间暂时喘口气"
-          }
-        ],
-        "points": [
-          "RBA周二公布利率决定，结果还没出来。",
-          "目前现金利率是4.85%，今年已加息五次。",
-          "大多数经济学家预计维持不变，但少数人认为不能排除再加息。",
-          "大家会关注央行声明，找下一步的线索。"
-        ],
-        "relevance": "利率高低直接影响大家的钱包：房贷压力大，消费者就会更谨慎，圣诞和新年的促销、品牌的广告预算都会受影响。做营销的人可以留意周二的结果，以及消费者对“省钱”“性价比”信息的反应。如果你自己有房贷或打算买房，这也是要关注的大事。",
-        "phrase": {
-          "en": "on hold",
-          "zh": "维持不变，暂停"
-        }
-      }
-    },
-    {
-      "category": "china",
-      "title_en": "Heavy snow blankets Beijing, with warnings for Monday's commute",
-      "title_zh": "北京迎来强降雪，暴雪和道路结冰预警齐发，周一早高峰受影响",
-      "search_zh": "北京 降雪 12月6日 暴雪预警 道路结冰预警 周一早高峰",
-      "summary_en": "Heavy snow fell across Beijing on Sunday, December 6, after the city's weather authorities issued a snowstorm warning and an icy-road warning that morning. By the afternoon, the snowfall across the city had already reached moderate levels, with heavier snow in the west than in the east. Forecasters said the snow would continue into the early hours of Monday and gradually ease off around the morning rush hour. Authorities warned that the weather could affect Monday's commute and urged people to take extra care on slippery roads.",
-      "summary_zh": "12月6日周日，北京全市迎来强降雪，当天上午，北京气象部门发布了暴雪预警和道路结冰预警。到下午，全市降雪已经达到中雪量级，而且西部的雪比东部更大。气象部门表示，降雪将持续到周一凌晨，并在早高峰前后逐渐减弱。有关部门提醒，这场雪可能影响周一的通勤，请大家在湿滑路面上格外小心。",
-      "why_zh": "北京下雪总能刷屏，国内亲友的朋友圈估计都是雪景。“ease off（减弱、缓和）”“slippery（湿滑的）”是天气和日常生活里很实用的词。",
-      "image": "",
-      "image_credit": "",
-      "source": "The Paper (澎湃新闻); Sina News (新浪新闻); Beijing Daily (京报网); Guangming Online (光明网); Tencent News (腾讯新闻)",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34639772",
-      "vocab": [
-        {
-          "word": "ease off",
-          "phonetic": "/iːz ɒf/",
-          "pos": "phr. v.",
-          "zh": "减弱，缓和",
-          "example": "Forecasters said the snow would continue into the early hours of Monday and gradually ease off around the morning rush hour."
+          "zh": "（协议、合同的）条款，条件",
+          "example": "The filing said special committees at the two companies had been negotiating a possible combination but could not agree on the terms, including how much each business was worth."
         },
         {
-          "word": "slippery",
-          "phonetic": "/ˈslɪpəri/",
-          "pos": "adj.",
-          "zh": "湿滑的",
-          "example": "Authorities warned that the weather could affect Monday's commute and urged people to take extra care on slippery roads."
+          "word": "edged higher",
+          "phonetic": "/edʒd ˈhaɪə(r)/",
+          "pos": "phr. v.",
+          "zh": "小幅上涨（edge的过去式，表示慢慢移动）",
+          "example": "Tesla's shares fell sharply in early trading after the news, while SpaceX's shares edged higher."
         }
       ],
       "explain": {
-        "one_liner": "北京周日下了一场大雪，可能一直下到周一早上，影响上班通勤。",
+        "one_liner": "马斯克旗下的特斯拉和SpaceX本来在谈合并，现在因为估值等条款谈不拢，正式喊停了。",
         "facts": [
-          {
-            "icon": "❄️",
-            "name": "北京降雪",
-            "text": "12月6日周日全市下雪，下午已达到中雪量级。"
-          },
-          {
-            "icon": "⚠️",
-            "name": "两个预警",
-            "text": "当天上午发布了暴雪预警和道路结冰预警。"
-          },
-          {
-            "icon": "🏔️",
-            "name": "西强东弱",
-            "text": "西部的雪比东部更大。"
-          },
           {
             "icon": "🚗",
-            "name": "周一通勤",
-            "text": "雪下到周一凌晨，早高峰前后才逐渐减弱。"
+            "name": "特斯拉（Tesla）",
+            "text": "电动车公司，周一向美国监管机构提交文件，宣布终止谈判。"
+          },
+          {
+            "icon": "🚀",
+            "name": "SpaceX",
+            "text": "火箭和太空公司，和特斯拉一样由马斯克领导。"
+          },
+          {
+            "icon": "🧑‍⚖️",
+            "name": "特别委员会",
+            "text": "两家公司各自设立，负责谈合并条款。"
+          },
+          {
+            "icon": "💰",
+            "name": "谈不拢的地方",
+            "text": "条款没达成一致，其中包括估值，也就是每家公司值多少钱。"
+          },
+          {
+            "icon": "📉",
+            "name": "股价反应",
+            "text": "特斯拉股价早盘大跌，SpaceX小幅上涨。"
           }
         ],
         "relations": [
           {
-            "a": "强降雪",
-            "b": "道路",
-            "type": "cause",
-            "label": "路面湿滑结冰"
-          },
-          {
-            "a": "气象部门",
-            "b": "市民",
+            "a": "特斯拉",
+            "b": "SpaceX",
             "type": "neutral",
-            "label": "发布预警"
+            "label": "合并谈判终止"
           },
           {
-            "a": "降雪",
-            "b": "周一早高峰",
+            "a": "估值分歧",
+            "b": "谈判破裂",
+            "type": "cause",
+            "label": "谈不拢的主要原因之一"
+          },
+          {
+            "a": "谈判终止",
+            "b": "特斯拉股价",
             "type": "bad",
-            "label": "可能影响通勤"
+            "label": "早盘大跌"
+          },
+          {
+            "a": "谈判终止",
+            "b": "SpaceX股价",
+            "type": "good",
+            "label": "小幅上涨"
           }
         ],
         "points": [
-          "北京周日迎来强降雪，上午发布了暴雪和道路结冰预警。",
-          "下午全市已达到中雪量级，西部雪更大。",
-          "雪会下到周一凌晨，早高峰前后减弱。",
-          "有关部门提醒注意路滑，小心出行。"
+          "特斯拉和SpaceX终止了合并谈判，消息来自特斯拉提交给美国监管机构的文件。",
+          "两家公司的特别委员会在条款上谈不拢，包括估值问题。",
+          "特斯拉股价早盘大跌，SpaceX股价小幅上涨。",
+          "这笔交易如果谈成，会是史上最大的企业合并之一。"
         ],
-        "relevance": "天气是很好的“借势营销”话题：一场雪就能带火热饮、火锅、羽绒服和外卖。面向华人客户做内容时，可以关注国内的天气热点，和澳洲正在过的炎热夏天形成有趣的对比。也可以顺便问候一下在北京的亲友。",
+        "relevance": "品牌合并或合作，往往卡在“到底值多少钱”上，这和营销里谈联名、谈代言费的道理很像。马斯克本人就是一个超级“个人品牌”，他的公司新闻会直接影响股价和公众情绪。在澳洲，特斯拉也是很常见的电动车品牌，了解这类新闻也方便你和同事聊天。",
         "phrase": {
-          "en": "rush hour",
-          "zh": "（上下班）高峰期"
+          "en": "call off",
+          "zh": "取消，叫停"
         }
       }
     },
     {
       "category": "australia",
-      "title_en": "Niemann wins the Australian Open golf in a play-off",
-      "title_zh": "尼曼加洞赛击败久常凉，第二次夺得澳大利亚高尔夫公开赛冠军",
-      "search_zh": "尼曼 澳大利亚公开赛 高尔夫 久常凉 加洞赛 Kingston Heath 墨尔本",
-      "summary_en": "Chilean golfer Joaquin Niemann has won the Australian Open at Kingston Heath in Melbourne, beating Japan's Ryo Hisatsune in a dramatic play-off on Sunday. Niemann started the final round with a four-shot lead, but Hisatsune charged up the leaderboard with a course-record 63, and the pair finished level at 14 under par. On the first extra hole, Niemann held his nerve and made a birdie to claim his second Australian Open title, while Rory McIlroy faded on the final day. The victory also earns Niemann a place at the Masters and the Open Championship, two of golf's biggest tournaments.",
-      "summary_zh": "智利高尔夫球手华金·尼曼在墨尔本Kingston Heath球场夺得澳大利亚公开赛冠军，他在周日的一场精彩加洞赛中击败了日本选手久常凉。尼曼带着四杆的领先优势进入最后一轮，但久常凉打出了刷新球场纪录的63杆，一路追上来，两人最终都以低于标准杆14杆的成绩并列。在第一个加洞上，尼曼稳住心态抓到小鸟球，第二次拿下澳大利亚公开赛冠军，而麦克罗伊在最后一天表现下滑。这场胜利还让尼曼获得了美国大师赛和英国公开赛的参赛资格，这是高尔夫最重要的两项赛事。",
-      "why_zh": "澳大利亚公开赛是澳洲夏天的体育大事，周末在墨尔本上演了反转大戏。“level（打平的）”“held his nerve（沉住气）”在体育和职场英语里都常用。",
+      "title_en": "Meta says it has removed 1.5 million Australian teen accounts in the ban's first year",
+      "title_zh": "澳洲青少年社媒禁令将满一年，Meta称已删除约150万个未满16岁账号",
+      "search_zh": "Meta 澳洲 16岁以下 社交媒体禁令 150万 账号 Instagram Facebook 一年",
+      "summary_en": "Meta says it has removed about 1.5 million Facebook and Instagram accounts belonging to Australians under 16 since the country's social media ban came into force about a year ago. According to the company's compliance report, more than 1 million of the accounts were on Instagram and roughly half a million were on Facebook. Meta stressed that the figures count accounts rather than individual people, because one young person may have more than one account. The numbers add to the debate over whether the world-first ban is really keeping young people off social media as it approaches its first anniversary.",
+      "summary_zh": "Meta表示，自从澳洲的社交媒体禁令大约一年前生效以来，它已经删除了约150万个属于16岁以下澳洲人的Facebook和Instagram账号。根据该公司的合规报告，其中超过100万个账号在Instagram上，大约50万个在Facebook上。Meta强调，这些数字统计的是账号而不是具体的人，因为一个年轻人可能有不止一个账号。禁令即将满一周年，这些数字也让“这项全球首创的禁令到底能不能真的让年轻人远离社交媒体”的讨论更加热烈。",
+      "why_zh": "澳洲的16岁以下社媒禁令是全世界都在关注的政策，和每个做社媒营销的人都有关。“compliance（合规）”“stressed（强调）”是职场和新闻里很实用的词。",
       "image": "",
       "image_credit": "",
-      "source": "ABC News; ESPN Australia; Golf Today; BusinessDay; AP (via KRMG); FOGOLF; New Straits Times",
-      "url": "https://www.espn.com.au/golf/story/_/id/50700672/joaquin-niemann-wins-second-australian-open-title-playoff",
+      "source": "Reuters (via US News, GMA, Rappler); Nikkei Asia; Benzinga; Nacionale; Best Media Info; Analytics Insight",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-06/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-in-first-year",
       "vocab": [
         {
-          "word": "level",
-          "phonetic": "/ˈlevl/",
-          "pos": "adj.",
-          "zh": "（比分）持平的，打平的",
-          "example": "Niemann started the final round with a four-shot lead, but Hisatsune charged up the leaderboard with a course-record 63, and the pair finished level at 14 under par."
+          "word": "compliance",
+          "phonetic": "/kəmˈplaɪəns/",
+          "pos": "n.",
+          "zh": "合规，遵守（规定）",
+          "example": "According to the company's compliance report, more than 1 million of the accounts were on Instagram and roughly half a million were on Facebook."
         },
         {
-          "word": "held his nerve",
-          "phonetic": "/held hɪz nɜːv/",
-          "pos": "idiom",
-          "zh": "沉住气，稳住心态（hold one's nerve的过去式）",
-          "example": "On the first extra hole, Niemann held his nerve and made a birdie to claim his second Australian Open title, while Rory McIlroy faded on the final day."
+          "word": "stressed",
+          "phonetic": "/strest/",
+          "pos": "v.",
+          "zh": "强调（stress的过去式）",
+          "example": "Meta stressed that the figures count accounts rather than individual people, because one young person may have more than one account."
         }
       ],
       "explain": {
-        "one_liner": "智利球手尼曼在墨尔本的加洞赛里赢了日本球手久常凉，第二次拿下澳大利亚高尔夫公开赛冠军。",
+        "one_liner": "澳洲禁止16岁以下青少年用社交媒体快一年了，Meta说它已经删了大约150万个青少年账号。",
         "facts": [
           {
-            "icon": "🏌️",
-            "name": "华金·尼曼（Joaquin Niemann）",
-            "text": "智利高尔夫球手，第二次夺得澳大利亚公开赛冠军。"
+            "icon": "🇦🇺",
+            "name": "澳洲社媒禁令",
+            "text": "16岁以下不能使用相关社交媒体，大约一年前生效，被称为全球首创。"
           },
           {
-            "icon": "🇯🇵",
-            "name": "久常凉（Ryo Hisatsune）",
-            "text": "日本球手，最后一轮打出刷新球场纪录的63杆，逼出加洞赛。"
+            "icon": "📱",
+            "name": "Meta",
+            "text": "Facebook和Instagram的母公司，发布了合规报告。"
           },
           {
-            "icon": "⛳",
-            "name": "Kingston Heath",
-            "text": "墨尔本的高尔夫球场，本届比赛的举办地。"
+            "icon": "🔢",
+            "name": "约150万个账号",
+            "text": "Meta删除的16岁以下澳洲用户账号总数。"
           },
           {
-            "icon": "🐦",
-            "name": "加洞赛",
-            "text": "两人都是低于标准杆14杆，尼曼在第一个加洞抓鸟获胜。"
+            "icon": "📸",
+            "name": "平台分布",
+            "text": "Instagram超过100万个，Facebook大约50万个。"
           },
           {
-            "icon": "🎟️",
-            "name": "大赛资格",
-            "text": "冠军获得美国大师赛和英国公开赛的参赛资格。"
+            "icon": "👥",
+            "name": "账号≠人数",
+            "text": "一个人可能有好几个账号，所以不等于150万个孩子。"
           }
         ],
         "relations": [
           {
-            "a": "尼曼",
-            "b": "久常凉",
-            "type": "neutral",
-            "label": "加洞赛对决"
-          },
-          {
-            "a": "久常凉的63杆",
-            "b": "加洞赛",
+            "a": "社媒禁令",
+            "b": "Meta",
             "type": "cause",
-            "label": "追平比分"
+            "label": "要求删除未满16岁账号"
           },
           {
-            "a": "夺冠",
-            "b": "大师赛和英国公开赛",
-            "type": "good",
-            "label": "拿到参赛资格"
+            "a": "Meta",
+            "b": "青少年账号",
+            "type": "neutral",
+            "label": "删除约150万个"
+          },
+          {
+            "a": "账号数字",
+            "b": "禁令效果讨论",
+            "type": "neutral",
+            "label": "让讨论更热烈"
           }
         ],
         "points": [
-          "尼曼带着四杆领先进入最后一轮，却被追平。",
-          "久常凉打出球场纪录63杆，两人都是低于标准杆14杆。",
-          "尼曼在第一个加洞抓鸟夺冠，这是他第二个澳公开冠军。",
-          "冠军还能参加大师赛和英国公开赛。"
+          "Meta说禁令生效约一年来，删除了约150万个16岁以下澳洲人的账号。",
+          "其中Instagram超过100万个，Facebook大约50万个。",
+          "Meta强调统计的是账号，不是人数。",
+          "禁令快满一周年，大家还在讨论它到底有没有用。"
         ],
-        "relevance": "澳洲的夏天是体育赛事季，高尔夫、板球、网球都是品牌赞助和营销的好时机。高尔夫的观众消费能力强，很多高端品牌、银行和汽车品牌都喜欢赞助。了解这些赛事，也方便你和澳洲同事、客户聊周末的话题。",
+        "relevance": "如果你的品牌目标人群包括青少年，在Instagram、Facebook上已经很难直接触达16岁以下用户了。做营销时要更关注家长群体、线下渠道和其他合规的方式。这个禁令也被其他国家关注，未来全球的社媒营销规则都可能受影响。",
         "phrase": {
-          "en": "play-off",
-          "zh": "加赛，加洞赛"
+          "en": "come into force",
+          "zh": "（法律、规定）生效"
+        }
+      }
+    },
+    {
+      "category": "world",
+      "title_en": "Wu Yize loses the UK Championship final but is set to become world No. 1",
+      "title_zh": "吴宜泽英锦赛决赛6比10不敌特鲁姆普，仍将登上世界第一",
+      "search_zh": "吴宜泽 英锦赛 决赛 特鲁姆普 6比10 世界第一 约克",
+      "summary_en": "China's Wu Yize lost 10-6 to England's Judd Trump in the final of snooker's UK Championship in York on Sunday, UK time. Wu, who won the World Championship in May, was playing in his first UK Championship final and fought back during the match, but Trump held on to win. Trump sealed the victory with a break of 66, claiming his third UK Championship title. Despite the defeat, Wu is set to become the new world number one after the tournament, so he still has plenty to celebrate.",
+      "summary_zh": "英国时间周日，在约克举行的斯诺克英国锦标赛决赛中，中国选手吴宜泽以6比10输给了英格兰选手贾德·特鲁姆普。今年5月刚拿下世锦赛冠军的吴宜泽，这是第一次打进英锦赛决赛，他在比赛中一度奋起追分，但特鲁姆普顶住了压力赢下比赛。特鲁姆普用一杆66分锁定胜局，拿到了个人第三个英锦赛冠军。虽然输了决赛，但吴宜泽将在赛后登上世界第一，所以他依然有很多值得庆祝的地方。",
+      "why_zh": "中国斯诺克选手登上世界第一是体育圈的大新闻，国内朋友圈应该都在讨论。“held on（坚持住）”“sealed（锁定）”是体育报道里超常用的表达。",
+      "image": "",
+      "image_credit": "",
+      "source": "ESPN; Sky Sports; Wikipedia (2026 UK Championship); NetEase (网易); Dongqiudi (懂球帝); Sina News (新浪新闻)",
+      "url": "https://www.espn.com/snooker/story/_/id/50707469/judd-trump-wu-yize-uk-championship",
+      "vocab": [
+        {
+          "word": "held on",
+          "phonetic": "/held ɒn/",
+          "pos": "phr. v.",
+          "zh": "坚持住，守住（hold on的过去式）",
+          "example": "Wu, who won the World Championship in May, was playing in his first UK Championship final and fought back during the match, but Trump held on to win."
+        },
+        {
+          "word": "sealed",
+          "phonetic": "/siːld/",
+          "pos": "v.",
+          "zh": "锁定，确保（胜利等）（seal的过去式）",
+          "example": "Trump sealed the victory with a break of 66, claiming his third UK Championship title."
+        }
+      ],
+      "explain": {
+        "one_liner": "吴宜泽在英锦赛决赛输给了特鲁姆普，但赛后他将成为斯诺克世界第一。",
+        "facts": [
+          {
+            "icon": "🎱",
+            "name": "吴宜泽（Wu Yize）",
+            "text": "中国斯诺克选手，今年5月夺得世锦赛冠军，第一次打进英锦赛决赛。"
+          },
+          {
+            "icon": "🏴",
+            "name": "贾德·特鲁姆普（Judd Trump）",
+            "text": "英格兰选手，以10比6获胜，第三次拿下英锦赛冠军。"
+          },
+          {
+            "icon": "🏆",
+            "name": "英国锦标赛（UK Championship）",
+            "text": "斯诺克重要赛事，今年在英国约克举行。"
+          },
+          {
+            "icon": "🥇",
+            "name": "世界第一",
+            "text": "虽然输了决赛，吴宜泽赛后将成为新的世界第一。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "吴宜泽",
+            "b": "特鲁姆普",
+            "type": "neutral",
+            "label": "决赛对手"
+          },
+          {
+            "a": "特鲁姆普",
+            "b": "英锦赛冠军",
+            "type": "good",
+            "label": "第三次夺冠"
+          },
+          {
+            "a": "吴宜泽",
+            "b": "世界第一",
+            "type": "good",
+            "label": "赛后登顶"
+          }
+        ],
+        "points": [
+          "特鲁姆普在约克以10比6击败吴宜泽，拿下英锦赛冠军。",
+          "吴宜泽今年5月拿了世锦赛冠军，这是他第一次进英锦赛决赛。",
+          "吴宜泽比赛中一度追分，但特鲁姆普用一杆66分锁定胜局。",
+          "输了决赛，但吴宜泽将成为新的世界第一。"
+        ],
+        "relevance": "体育明星是品牌营销的重要资源，一位中国世界第一会吸引很多赞助商的关注，尤其是面向华人市场的品牌。斯诺克在英国和中国都很受欢迎，这类话题也很适合做华人社群的内容。和澳洲同事聊体育时，也可以顺便聊聊这位新的世界第一。",
+        "phrase": {
+          "en": "fight back",
+          "zh": "反击，奋起追赶"
         }
       }
     }
