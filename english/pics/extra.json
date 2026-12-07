@@ -10303,5 +10303,211 @@
         ]
       }
     ]
+  },
+  {
+    "id": "hand-actions",
+    "added": "2026-12-08",
+    "name": "手部动作",
+    "icon": "✋",
+    "prompt": "这个动作怎么说？",
+    "items": [
+      {
+        "emoji": "🫳",
+        "w": "drop",
+        "ph": "/drɒp/",
+        "pos": "v.",
+        "zh": "扔下，掉落",
+        "ex": "Drop it in the bin on your way out.",
+        "tip": "drop sb off 送某人下车；drop by 顺路拜访",
+        "accept": [
+          "drop",
+          "let go"
+        ],
+        "near": [
+          "hand over"
+        ]
+      },
+      {
+        "emoji": "🫴",
+        "w": "hand over",
+        "ph": "/ˌhænd ˈəʊvə/",
+        "pos": "phr.",
+        "zh": "交出，递交",
+        "ex": "Please hand over your phones before the exam.",
+        "tip": "handover 名词：工作交接",
+        "accept": [
+          "hand over",
+          "give",
+          "pass"
+        ],
+        "near": [
+          "drop"
+        ]
+      },
+      {
+        "emoji": "🤏",
+        "w": "a pinch",
+        "ph": "/ə ˈpɪntʃ/",
+        "pos": "n.",
+        "zh": "一小撮",
+        "ex": "Add a pinch of salt.",
+        "tip": "take it with a pinch of salt = 半信半疑",
+        "accept": [
+          "a pinch",
+          "pinch",
+          "a little bit"
+        ],
+        "near": [
+          "one sec"
+        ]
+      },
+      {
+        "emoji": "👉",
+        "w": "point",
+        "ph": "/pɔɪnt/",
+        "pos": "v.",
+        "zh": "指",
+        "ex": "It's rude to point at people.",
+        "tip": "point out 指出；point the finger 指责",
+        "accept": [
+          "point",
+          "point at"
+        ],
+        "near": [
+          "swipe left"
+        ]
+      },
+      {
+        "emoji": "🤲",
+        "w": "cup your hands",
+        "ph": "/ˌkʌp jə ˈhændz/",
+        "pos": "phr.",
+        "zh": "双手捧成碗状",
+        "ex": "Cup your hands and I'll pour the seeds in.",
+        "tip": "cupped hands 捧着的双手",
+        "accept": [
+          "cup your hands",
+          "cupped hands"
+        ],
+        "near": [
+          "hand over"
+        ]
+      },
+      {
+        "emoji": "👆",
+        "w": "swipe up",
+        "ph": "/ˌswaɪp ˈʌp/",
+        "pos": "phr.",
+        "zh": "上滑",
+        "ex": "Swipe up to see the full story.",
+        "tip": "Instagram 广告常用 CTA：Swipe up",
+        "accept": [
+          "swipe up",
+          "swipe"
+        ],
+        "near": [
+          "scroll down"
+        ]
+      },
+      {
+        "emoji": "🫸",
+        "w": "push",
+        "ph": "/pʊʃ/",
+        "pos": "v.",
+        "zh": "推",
+        "ex": "Push the door, don't pull it!",
+        "tip": "pushy 强势、咄咄逼人",
+        "accept": [
+          "push",
+          "shove"
+        ],
+        "near": [
+          "hold back"
+        ]
+      },
+      {
+        "emoji": "🫷",
+        "w": "hold back",
+        "ph": "/ˌhəʊld ˈbæk/",
+        "pos": "phr.",
+        "zh": "阻止；忍住",
+        "ex": "She held back her tears during the speech.",
+        "tip": "hold back = 克制、不全力以赴",
+        "accept": [
+          "hold back",
+          "hold off",
+          "restrain"
+        ],
+        "near": [
+          "push"
+        ]
+      },
+      {
+        "emoji": "👇",
+        "w": "scroll down",
+        "ph": "/ˌskrəʊl ˈdaʊn/",
+        "pos": "phr.",
+        "zh": "往下滑",
+        "ex": "Scroll down to read the comments.",
+        "tip": "doomscrolling 一直刷坏消息",
+        "accept": [
+          "scroll down",
+          "scroll"
+        ],
+        "near": [
+          "swipe up"
+        ]
+      },
+      {
+        "emoji": "👈",
+        "w": "swipe left",
+        "ph": "/ˌswaɪp ˈleft/",
+        "pos": "phr.",
+        "zh": "左滑（拒绝）",
+        "ex": "She swiped left on every profile.",
+        "tip": "约会软件：左滑不喜欢，右滑喜欢",
+        "accept": [
+          "swipe left",
+          "swipe right"
+        ],
+        "near": [
+          "point"
+        ]
+      },
+      {
+        "emoji": "☝️",
+        "w": "one sec",
+        "ph": "/ˌwʌn ˈsek/",
+        "pos": "phr.",
+        "zh": "稍等一下",
+        "ex": "One sec — I'm just finishing this email.",
+        "tip": "= one second；也说 bear with me",
+        "accept": [
+          "one sec",
+          "just a sec",
+          "one second",
+          "bear with me"
+        ],
+        "near": [
+          "a pinch"
+        ]
+      },
+      {
+        "emoji": "🤟",
+        "w": "love ya",
+        "ph": "/ˈlʌv jə/",
+        "pos": "phr.",
+        "zh": "爱你哦（随意的说法）",
+        "ex": "See you tonight — love ya!",
+        "tip": "🤟 是手语“I love you”；love ya 亲友之间很随意",
+        "accept": [
+          "love you",
+          "luv ya"
+        ],
+        "near": [
+          "one sec"
+        ]
+      }
+    ]
   }
 ]
