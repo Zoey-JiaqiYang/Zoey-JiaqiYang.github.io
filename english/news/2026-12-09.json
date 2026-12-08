@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T01:55:26+11:00",
+  "items": [
+    {
+      "category": "markets",
+      "title_en": "RBA holds the cash rate at 4.85% but warns its job is not done",
+      "title_zh": "澳联储维持4.85%利率不变，行长警告抗通胀“还没结束”",
+      "search_zh": "澳联储 RBA 12月 利率决议 维持 4.85% 布洛克 通胀 2027",
+      "summary_en": "The Reserve Bank of Australia kept the cash rate on hold at 4.85% on Tuesday, in a unanimous decision at its final meeting of 2026. The pause follows five interest rate rises this year, which pushed the cash rate to its highest level since 2008. Governor Michele Bullock warned that the decision did not mean the bank's job was done, saying inflation remains too high. She also cautioned that 2027 could be a difficult year, so a rate cut is unlikely to come soon.",
+      "summary_zh": "澳大利亚储备银行（澳联储）周二宣布将现金利率维持在4.85%不变，这是它2026年最后一次议息会议，决定获得一致通过。在此之前，澳联储今年已经加息五次，把现金利率推到了2008年以来的最高水平。行长米歇尔·布洛克警告说，这次按兵不动并不意味着央行的任务已经完成，因为通胀仍然太高。她还提醒，2027年可能会是艰难的一年，所以降息短期内不太可能到来。",
+      "why_zh": "利率直接关系到房贷、房租和消费者的钱包，是在澳洲生活和工作都绕不开的话题。“unanimous（一致同意的）”“cautioned（提醒，告诫）”是财经新闻里的高频词。",
+      "image": "",
+      "image_credit": "",
+      "source": "Domain; Yahoo Finance Australia; The Rural; Babypips; FXStreet; InvestingLive; Particle News; World Today News; Brit Brief; NewsBeep",
+      "url": "https://www.domain.com.au/news/live-rba-interest-rate-december-2026-announcement-1590482/",
+      "vocab": [
+        {
+          "word": "unanimous",
+          "phonetic": "/juˈnænɪməs/",
+          "pos": "adj.",
+          "zh": "一致同意的，全体通过的",
+          "example": "The Reserve Bank of Australia kept the cash rate on hold at 4.85% on Tuesday, in a unanimous decision at its final meeting of 2026."
+        },
+        {
+          "word": "cautioned",
+          "phonetic": "/ˈkɔːʃənd/",
+          "pos": "v.",
+          "zh": "提醒，告诫（caution的过去式）",
+          "example": "She also cautioned that 2027 could be a difficult year, so a rate cut is unlikely to come soon."
+        }
+      ],
+      "explain": {
+        "one_liner": "澳联储今年加息五次后，这次决定先停一停，利率保持4.85%，但行长说通胀还太高，明年可能不好过。",
+        "facts": [
+          {
+            "icon": "🏦",
+            "name": "澳联储（RBA）",
+            "text": "澳大利亚的中央银行，负责决定现金利率。"
+          },
+          {
+            "icon": "📊",
+            "name": "现金利率 4.85%",
+            "text": "这次保持不变，是2008年以来的最高水平。"
+          },
+          {
+            "icon": "⬆️",
+            "name": "今年加息五次",
+            "text": "在这次暂停之前，澳联储今年已经连续加息五次。"
+          },
+          {
+            "icon": "🗳️",
+            "name": "一致通过",
+            "text": "这是2026年最后一次议息会议，决定获得一致通过。"
+          },
+          {
+            "icon": "👩‍💼",
+            "name": "行长布洛克（Michele Bullock）",
+            "text": "她说任务还没完成，通胀仍然太高，2027年可能很艰难。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "通胀太高",
+            "b": "今年五次加息",
+            "type": "cause",
+            "label": "加息的原因"
+          },
+          {
+            "a": "澳联储",
+            "b": "现金利率",
+            "type": "neutral",
+            "label": "维持4.85%不变"
+          },
+          {
+            "a": "通胀仍高",
+            "b": "降息希望",
+            "type": "bad",
+            "label": "短期内不太可能降息"
+          }
+        ],
+        "points": [
+          "澳联储周二把现金利率维持在4.85%，决定一致通过。",
+          "今年已经加息五次，利率是2008年以来最高。",
+          "行长布洛克说通胀仍然太高，央行的任务还没完成。",
+          "她提醒2027年可能很艰难，短期内不太可能降息。"
+        ],
+        "relevance": "利率高，意味着很多家庭的房贷压力大、可支配收入少，消费会更谨慎。做营销时，圣诞季和明年的推广可以更强调“性价比”和实际优惠。了解利率动向，也能帮你更好地判断客户和老板的预算会不会收紧。",
+        "phrase": {
+          "en": "on hold",
+          "zh": "暂停，维持不变"
+        }
+      }
+    },
+    {
+      "category": "china",
+      "title_en": "China's car sales fall in November as the home market heads for its worst year in over a decade",
+      "title_zh": "中国11月汽车销量下滑，国内车市或迎十多年来最差一年",
+      "search_zh": "中国 11月 汽车销量 下降10.7% 乘联会 国内 下降23.1% 出口 新能源 占比超70% 以旧换新",
+      "summary_en": "China's total car sales, including exports, fell 10.7% in November from a year earlier, according to the China Passenger Car Association. Passenger car sales inside China dropped 23.1%, and the domestic market is heading for its worst year in more than a decade. Exports rose sharply, but the strong overseas shipments were not enough to make up for weaker demand at home, which reports partly linked to a reduced government trade-in subsidy. Meanwhile, electric and plug-in hybrid cars made up more than 70% of domestic sales, showing how far the market has shifted towards new energy vehicles.",
+      "summary_zh": "根据中国乘用车市场信息联席会（乘联会）的数据，11月中国汽车总销量（包括出口）同比下降了10.7%。国内乘用车销量下降了23.1%，国内车市正走向十多年来最差的一年。出口大幅增长，但海外销量再强也没能弥补国内需求的疲软，有报道认为这部分与政府缩减以旧换新补贴有关。与此同时，纯电动和插电混动汽车占国内销量的70%以上，说明车市向新能源汽车转型的程度已经很深。",
+      "why_zh": "中国是全球最大的汽车市场，比亚迪等中国品牌在澳洲也越来越常见。“make up for（弥补）”“shifted（转变）”是商业新闻和日常工作中都很实用的表达。",
+      "image": "",
+      "image_credit": "",
+      "source": "Reuters (via New Straits Times, The Standard HK, TimesLive, MarketScreener, Investing.com); Investing.com; GazeWire; PiQ Markets; CnEVPost; Autonergy",
+      "url": "https://www.nst.com.my/business/corporate/2026/12/1595084/chinas-car-sales-fall-november-home-market-heads-worst-year-12",
+      "vocab": [
+        {
+          "word": "make up for",
+          "phonetic": "/meɪk ʌp fɔː(r)/",
+          "pos": "phr. v.",
+          "zh": "弥补，补偿",
+          "example": "Exports rose sharply, but the strong overseas shipments were not enough to make up for weaker demand at home, which reports partly linked to a reduced government trade-in subsidy."
+        },
+        {
+          "word": "shifted",
+          "phonetic": "/ʃɪftɪd/",
+          "pos": "v.",
+          "zh": "转变，转移（shift的过去分词）",
+          "example": "Meanwhile, electric and plug-in hybrid cars made up more than 70% of domestic sales, showing how far the market has shifted towards new energy vehicles."
+        }
+      ],
+      "explain": {
+        "one_liner": "中国人在国内买车少了很多，出口虽然大涨也补不回来，不过新能源车已经占了七成以上。",
+        "facts": [
+          {
+            "icon": "🚗",
+            "name": "总销量下降10.7%",
+            "text": "11月中国汽车总销量（含出口）同比下降10.7%。"
+          },
+          {
+            "icon": "🏠",
+            "name": "国内销量下降23.1%",
+            "text": "国内车市正走向十多年来最差的一年。"
+          },
+          {
+            "icon": "🚢",
+            "name": "出口大涨",
+            "text": "海外销量大幅增长，但没能弥补国内的下滑。"
+          },
+          {
+            "icon": "💸",
+            "name": "以旧换新补贴",
+            "text": "有报道认为国内需求变弱，部分和补贴缩减有关。"
+          },
+          {
+            "icon": "🔋",
+            "name": "新能源车占比超70%",
+            "text": "纯电动和插电混动车占国内销量的七成以上。"
+          },
+          {
+            "icon": "📋",
+            "name": "乘联会（CPCA）",
+            "text": "中国乘用车市场信息联席会，发布这些数据的行业机构。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "补贴缩减",
+            "b": "国内需求变弱",
+            "type": "cause",
+            "label": "报道认为的部分原因"
+          },
+          {
+            "a": "出口增长",
+            "b": "总销量",
+            "type": "good",
+            "label": "起到支撑作用"
+          },
+          {
+            "a": "国内需求变弱",
+            "b": "总销量",
+            "type": "bad",
+            "label": "拖累整体销量"
+          },
+          {
+            "a": "新能源车",
+            "b": "国内车市",
+            "type": "neutral",
+            "label": "占比超过70%"
+          }
+        ],
+        "points": [
+          "11月中国汽车总销量（含出口）同比下降10.7%。",
+          "国内销量下降23.1%，国内车市可能迎来十多年来最差的一年。",
+          "出口大幅增长，但不足以弥补国内需求的疲软。",
+          "新能源车已经占国内销量的七成以上。"
+        ],
+        "relevance": "国内卖不动，中国车企就会更努力开拓海外市场，澳洲就是重要市场之一，未来这里的汽车广告和品牌竞争可能会更激烈。对做营销的人来说，这也是一个“国内饱和、出海找增长”的典型案例。新能源车占比这么高，也说明消费者观念变化可以非常快。",
+        "phrase": {
+          "en": "head for",
+          "zh": "走向，朝……发展"
+        }
+      }
+    },
+    {
+      "category": "world",
+      "title_en": "Brazilian scientists map the world's largest tropical marine forest",
+      "title_zh": "巴西科学家绘制出全球最大热带海洋森林，面积约为纽约市19倍",
+      "search_zh": "巴西 全球最大 热带海洋森林 海藻 14500平方公里 巴伊亚 圣埃斯皮里图 Current Biology",
+      "summary_en": "Brazilian scientists say they have mapped the world's largest tropical marine forest, a huge underwater ecosystem of seaweed and algae off the country's coast. According to the study, published in the journal Current Biology, the forest covers at least 14,500 square kilometres, about 19 times the size of New York City. It lies off southern Bahia and northern Espírito Santo states, and its full size may be even bigger because parts of it have not yet been mapped. The researchers, led by Rodrigo Moura of the Federal University of Rio de Janeiro, highlighted the forest's role in absorbing carbon and called for it to be protected.",
+      "summary_zh": "巴西科学家表示，他们绘制出了全球最大的热带海洋森林，这是巴西近海一个由海草和藻类组成的巨大水下生态系统。根据发表在《当代生物学》（Current Biology）期刊上的研究，这片森林的面积至少有14500平方公里，大约是纽约市的19倍。它位于巴伊亚州南部和圣埃斯皮里图州北部的近海，而且实际面积可能更大，因为有些部分还没有被绘制出来。由里约热内卢联邦大学的罗德里戈·莫拉带领的研究团队强调了这片森林吸收碳的作用，并呼吁对它加以保护。",
+      "why_zh": "“海底森林”是一个很新奇、很好聊的科学发现，也和气候、环保话题相关。“ecosystem（生态系统）”“highlighted（强调）”在新闻和工作汇报里都很常用。",
+      "image": "",
+      "image_credit": "",
+      "source": "Reuters (via Yahoo News, US News, GMA Network, Geo.tv); Al Jazeera; The Good News Brief; Briev",
+      "url": "https://www.yahoo.com/news/science/articles/brazil-scientists-map-world-largest-130758252.html",
+      "vocab": [
+        {
+          "word": "ecosystem",
+          "phonetic": "/ˈiːkəʊsɪstəm/",
+          "pos": "n.",
+          "zh": "生态系统",
+          "example": "Brazilian scientists say they have mapped the world's largest tropical marine forest, a huge underwater ecosystem of seaweed and algae off the country's coast."
+        },
+        {
+          "word": "highlighted",
+          "phonetic": "/ˈhaɪlaɪtɪd/",
+          "pos": "v.",
+          "zh": "强调，突出（highlight的过去式）",
+          "example": "The researchers, led by Rodrigo Moura of the Federal University of Rio de Janeiro, highlighted the forest's role in absorbing carbon and called for it to be protected."
+        }
+      ],
+      "explain": {
+        "one_liner": "巴西近海发现了一大片由海草和藻类组成的“海底森林”，是目前全球已知最大的热带海洋森林。",
+        "facts": [
+          {
+            "icon": "🌊",
+            "name": "热带海洋森林",
+            "text": "由海草和藻类组成的水下生态系统，位于巴西近海。"
+          },
+          {
+            "icon": "📏",
+            "name": "至少14500平方公里",
+            "text": "大约是纽约市的19倍，实际可能更大。"
+          },
+          {
+            "icon": "📍",
+            "name": "位置",
+            "text": "巴伊亚州南部和圣埃斯皮里图州北部的近海。"
+          },
+          {
+            "icon": "📖",
+            "name": "《当代生物学》",
+            "text": "发表这项研究的科学期刊。"
+          },
+          {
+            "icon": "🔬",
+            "name": "罗德里戈·莫拉（Rodrigo Moura）",
+            "text": "里约热内卢联邦大学的研究人员，带领这项研究。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "巴西科学家",
+            "b": "海洋森林",
+            "type": "neutral",
+            "label": "绘制地图"
+          },
+          {
+            "a": "海洋森林",
+            "b": "碳",
+            "type": "good",
+            "label": "帮助吸收碳"
+          },
+          {
+            "a": "研究人员",
+            "b": "海洋森林",
+            "type": "good",
+            "label": "呼吁加以保护"
+          }
+        ],
+        "points": [
+          "巴西科学家绘制出全球最大的热带海洋森林。",
+          "它由海草和藻类组成，面积至少14500平方公里，约为纽约市的19倍。",
+          "部分区域还没绘制完，实际面积可能更大。",
+          "研究人员强调它能吸收碳，呼吁保护。"
+        ],
+        "relevance": "环保和可持续是澳洲品牌非常重视的话题，这类正面的科学新闻很适合做成轻松的社媒内容。澳洲自己也有大堡礁和海藻林，“海洋保护”话题在本地很有共鸣。学会用简单的话讲清一个科学发现，也是营销写作的好练习。",
+        "phrase": {
+          "en": "call for",
+          "zh": "呼吁，要求"
+        }
+      }
+    }
+  ]
+}
