@@ -10509,5 +10509,212 @@
         ]
       }
     ]
+  },
+  {
+    "id": "plants-2",
+    "added": "2026-12-09",
+    "name": "植物与花",
+    "icon": "🌿",
+    "prompt": "这个叫什么？",
+    "items": [
+      {
+        "emoji": "🌲",
+        "w": "pine tree",
+        "ph": "/ˈpaɪn triː/",
+        "pos": "n.",
+        "zh": "松树",
+        "ex": "We put up a real pine tree for Christmas.",
+        "tip": "pine cone 松果；pine for 渴望",
+        "accept": [
+          "pine tree",
+          "pine",
+          "fir tree"
+        ],
+        "near": [
+          "palm tree"
+        ]
+      },
+      {
+        "emoji": "🌴",
+        "w": "palm tree",
+        "ph": "/ˈpɑːm triː/",
+        "pos": "n.",
+        "zh": "棕榈树",
+        "ex": "The resort was lined with palm trees.",
+        "tip": "palm 的 l 不发音",
+        "accept": [
+          "palm tree",
+          "coconut palm"
+        ],
+        "near": [
+          "pine tree"
+        ]
+      },
+      {
+        "emoji": "🍁",
+        "w": "maple leaf",
+        "ph": "/ˈmeɪpl liːf/",
+        "pos": "n.",
+        "zh": "枫叶",
+        "ex": "The maple leaf is on Canada's flag.",
+        "tip": "maple syrup 枫糖浆",
+        "accept": [
+          "maple leaf",
+          "maple"
+        ],
+        "near": [
+          "four-leaf clover"
+        ]
+      },
+      {
+        "emoji": "🍀",
+        "w": "four-leaf clover",
+        "ph": "/ˌfɔː liːf ˈkləʊvə/",
+        "pos": "n.",
+        "zh": "四叶草",
+        "ex": "Finding a four-leaf clover is meant to bring luck.",
+        "tip": "clover 三叶草；lucky charm 幸运物",
+        "accept": [
+          "four-leaf clover",
+          "clover",
+          "lucky clover"
+        ],
+        "near": [
+          "maple leaf"
+        ]
+      },
+      {
+        "emoji": "🌼",
+        "w": "daisy",
+        "ph": "/ˈdeɪzi/",
+        "pos": "n.",
+        "zh": "雏菊",
+        "ex": "Daisies popped up all over the lawn.",
+        "tip": "fresh as a daisy = 精神饱满",
+        "accept": [
+          "daisy",
+          "daisies"
+        ],
+        "near": [
+          "hibiscus"
+        ]
+      },
+      {
+        "emoji": "🌺",
+        "w": "hibiscus",
+        "ph": "/hɪˈbɪskəs/",
+        "pos": "n.",
+        "zh": "木槿花，扶桑花",
+        "ex": "Hibiscus grows really well in Queensland.",
+        "tip": "重音在第二音节",
+        "accept": [
+          "hibiscus",
+          "hibiscus flower"
+        ],
+        "near": [
+          "daisy"
+        ]
+      },
+      {
+        "emoji": "💐",
+        "w": "bouquet",
+        "ph": "/buˈkeɪ/",
+        "pos": "n.",
+        "zh": "花束",
+        "ex": "He brought her a bouquet for her birthday.",
+        "tip": "发音 /buˈkeɪ/；bunch of flowers 更口语",
+        "accept": [
+          "bouquet",
+          "bunch of flowers",
+          "flowers"
+        ],
+        "near": [
+          "lavender"
+        ]
+      },
+      {
+        "emoji": "🍄",
+        "w": "mushroom",
+        "ph": "/ˈmʌʃruːm/",
+        "pos": "n.",
+        "zh": "蘑菇",
+        "ex": "Don't pick wild mushrooms — some are poisonous.",
+        "tip": "mushroom 也可作动词：迅速增长",
+        "accept": [
+          "mushroom",
+          "mushrooms",
+          "fungi"
+        ],
+        "near": [
+          "bamboo"
+        ]
+      },
+      {
+        "emoji": "🪻",
+        "w": "lavender",
+        "ph": "/ˈlævəndə/",
+        "pos": "n.",
+        "zh": "薰衣草",
+        "ex": "The lavender farm in Tasmania is stunning.",
+        "tip": "也指淡紫色",
+        "accept": [
+          "lavender",
+          "lavender flower"
+        ],
+        "near": [
+          "bouquet"
+        ]
+      },
+      {
+        "emoji": "🪷",
+        "w": "lotus",
+        "ph": "/ˈləʊtəs/",
+        "pos": "n.",
+        "zh": "莲花，荷花",
+        "ex": "The lotus pond was in full bloom.",
+        "tip": "lotus root 莲藕",
+        "accept": [
+          "lotus",
+          "water lily"
+        ],
+        "near": [
+          "hibiscus"
+        ]
+      },
+      {
+        "emoji": "🎋",
+        "w": "bamboo",
+        "ph": "/ˌbæmˈbuː/",
+        "pos": "n.",
+        "zh": "竹子",
+        "ex": "Pandas eat mostly bamboo.",
+        "tip": "bamboo shoots 竹笋",
+        "accept": [
+          "bamboo",
+          "bamboo shoots"
+        ],
+        "near": [
+          "mushroom"
+        ]
+      },
+      {
+        "emoji": "🪵",
+        "w": "firewood",
+        "ph": "/ˈfaɪəwʊd/",
+        "pos": "n.",
+        "zh": "木柴",
+        "ex": "Grab some firewood for the campfire.",
+        "tip": "log 原木；kindling 引火柴",
+        "accept": [
+          "firewood",
+          "log",
+          "logs",
+          "wood"
+        ],
+        "near": [
+          "pine tree"
+        ]
+      }
+    ]
   }
 ]
