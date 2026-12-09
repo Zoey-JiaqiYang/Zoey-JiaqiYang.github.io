@@ -10716,5 +10716,219 @@
         ]
       }
     ]
+  },
+  {
+    "id": "vehicles-2",
+    "added": "2026-12-10",
+    "name": "交通工具 2",
+    "icon": "🚏",
+    "prompt": "这个叫什么？",
+    "items": [
+      {
+        "emoji": "🚲",
+        "w": "push bike",
+        "ph": "/ˈpʊʃ baɪk/",
+        "pos": "n.",
+        "zh": "自行车（澳洲口语）",
+        "ex": "I ride my push bike to the station.",
+        "tip": "澳洲口语 push bike / pushie；正式 bicycle",
+        "accept": [
+          "push bike",
+          "bike",
+          "bicycle",
+          "pushie"
+        ],
+        "near": [
+          "moped"
+        ]
+      },
+      {
+        "emoji": "🛵",
+        "w": "moped",
+        "ph": "/ˈməʊped/",
+        "pos": "n.",
+        "zh": "轻便摩托车",
+        "ex": "Delivery riders zip around on mopeds.",
+        "tip": "scooter 在澳洲常指踏板车/电动滑板车",
+        "accept": [
+          "moped",
+          "scooter",
+          "motor scooter"
+        ],
+        "near": [
+          "push bike"
+        ]
+      },
+      {
+        "emoji": "🚜",
+        "w": "tractor",
+        "ph": "/ˈtræktə/",
+        "pos": "n.",
+        "zh": "拖拉机",
+        "ex": "The farmer was out on his tractor at dawn.",
+        "tip": "farm machinery 农机",
+        "accept": [
+          "tractor",
+          "farm tractor"
+        ],
+        "near": [
+          "semi-trailer"
+        ]
+      },
+      {
+        "emoji": "🚛",
+        "w": "semi-trailer",
+        "ph": "/ˌsemi ˈtreɪlə/",
+        "pos": "n.",
+        "zh": "半挂卡车",
+        "ex": "Watch out for semi-trailers on the highway.",
+        "tip": "澳洲口语 semi；road train 公路列车（超长货车）",
+        "accept": [
+          "semi-trailer",
+          "semi",
+          "truck",
+          "road train"
+        ],
+        "near": [
+          "tractor"
+        ]
+      },
+      {
+        "emoji": "🚌",
+        "w": "coach",
+        "ph": "/kəʊtʃ/",
+        "pos": "n.",
+        "zh": "长途大巴",
+        "ex": "We took a coach from Sydney to Canberra.",
+        "tip": "城市公交叫 bus；coach 指长途/旅游大巴",
+        "accept": [
+          "coach",
+          "bus",
+          "long-distance bus"
+        ],
+        "near": [
+          "steam train"
+        ]
+      },
+      {
+        "emoji": "🚖",
+        "w": "taxi rank",
+        "ph": "/ˈtæksi ræŋk/",
+        "pos": "n.",
+        "zh": "出租车候车点",
+        "ex": "There's a taxi rank outside the airport.",
+        "tip": "澳洲/英国说 taxi rank，美国 taxi stand",
+        "accept": [
+          "taxi rank",
+          "taxi stand",
+          "cab rank"
+        ],
+        "near": [
+          "coach"
+        ]
+      },
+      {
+        "emoji": "🚤",
+        "w": "speedboat",
+        "ph": "/ˈspiːdbəʊt/",
+        "pos": "n.",
+        "zh": "快艇",
+        "ex": "We hired a speedboat on the Gold Coast.",
+        "tip": "jet ski 水上摩托",
+        "accept": [
+          "speedboat",
+          "motorboat"
+        ],
+        "near": [
+          "sailing"
+        ]
+      },
+      {
+        "emoji": "⛵",
+        "w": "sailing",
+        "ph": "/ˈseɪlɪŋ/",
+        "pos": "n.",
+        "zh": "帆船运动",
+        "ex": "The Sydney to Hobart is a famous sailing race.",
+        "tip": "plain sailing = 一帆风顺",
+        "accept": [
+          "sailing",
+          "sailboat",
+          "yacht"
+        ],
+        "near": [
+          "speedboat"
+        ]
+      },
+      {
+        "emoji": "🚂",
+        "w": "steam train",
+        "ph": "/ˈstiːm treɪn/",
+        "pos": "n.",
+        "zh": "蒸汽火车",
+        "ex": "Puffing Billy is a famous steam train near Melbourne.",
+        "tip": "Puffing Billy 是维州的老式蒸汽小火车",
+        "accept": [
+          "steam train",
+          "steam engine",
+          "locomotive"
+        ],
+        "near": [
+          "coach"
+        ]
+      },
+      {
+        "emoji": "🛺",
+        "w": "tuk-tuk",
+        "ph": "/ˈtʊk tʊk/",
+        "pos": "n.",
+        "zh": "嘟嘟车",
+        "ex": "We took a tuk-tuk around Bangkok.",
+        "tip": "东南亚常见三轮车",
+        "accept": [
+          "tuk-tuk",
+          "tuktuk",
+          "auto rickshaw"
+        ],
+        "near": [
+          "moped"
+        ]
+      },
+      {
+        "emoji": "🚢",
+        "w": "cargo ship",
+        "ph": "/ˈkɑːɡəʊ ʃɪp/",
+        "pos": "n.",
+        "zh": "货轮",
+        "ex": "The cargo ship was stuck outside the port.",
+        "tip": "container ship 集装箱船",
+        "accept": [
+          "cargo ship",
+          "container ship",
+          "freighter"
+        ],
+        "near": [
+          "speedboat"
+        ]
+      },
+      {
+        "emoji": "🛷",
+        "w": "sled",
+        "ph": "/sled/",
+        "pos": "n.",
+        "zh": "雪橇",
+        "ex": "Santa's sled is pulled by reindeer.",
+        "tip": "英国说 sledge；toboggan 平底雪橇",
+        "accept": [
+          "sled",
+          "sledge",
+          "sleigh",
+          "toboggan"
+        ],
+        "near": [
+          "tractor"
+        ]
+      }
+    ]
   }
 ]
