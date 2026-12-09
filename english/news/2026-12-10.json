@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T01:55:02+11:00",
+  "items": [
+    {
+      "category": "australia",
+      "title_en": "Woolworths keeps online shopping offline after a second cyber incident",
+      "title_zh": "伍尔沃斯一周内再遭网络安全事件，网购服务持续暂停",
+      "search_zh": "伍尔沃斯 Woolworths 网络攻击 网购暂停 退款 第二次 网络安全事件 1400万 客户数据",
+      "summary_en": "Woolworths has kept its websites and apps offline for a second day after detecting a second cyber incident in less than a week. The supermarket giant said it had found potential unauthorised activity across more of its systems on Tuesday and shut down online shopping in Australia and New Zealand as a precaution. Online orders are being refunded, and other parts of the group, such as Big W and BWS, have also been affected, although customers can still shop in physical stores. The disruption follows an earlier breach, disclosed last week, in which data linked to up to 14 million customers was accessed, and the company has not yet said when online services will return.",
+      "summary_zh": "伍尔沃斯（Woolworths）在不到一周内发现第二起网络安全事件后，旗下网站和应用已连续第二天处于下线状态。这家超市巨头表示，它周二发现更多系统中可能存在未经授权的活动，于是作为预防措施，关闭了澳大利亚和新西兰的网购服务。网上订单正在办理退款，集团旗下的Big W和BWS等业务也受到影响，不过顾客仍然可以去实体店购物。在此之前，公司上周披露了一起数据泄露事件，涉及多达1400万名客户的数据被访问，而公司目前还没有说明网购服务什么时候能恢复。",
+      "why_zh": "伍尔沃斯是很多人每周都会去的超市，这件事和日常生活息息相关，也是品牌危机处理的现实案例。“precaution（预防措施）”“disruption（中断，扰乱）”在新闻和职场中都很常用。",
+      "image": "",
+      "image_credit": "",
+      "source": "ABC News; 1News; Information Age (ACS); news.com.au; The Nightly; Mail Community; Yahoo News Australia",
+      "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-continues-online-orders-refunded-after-hack/107477406",
+      "vocab": [
+        {
+          "word": "precaution",
+          "phonetic": "/prɪˈkɔːʃn/",
+          "pos": "n.",
+          "zh": "预防措施，防范",
+          "example": "The supermarket giant said it had found potential unauthorised activity across more of its systems on Tuesday and shut down online shopping in Australia and New Zealand as a precaution."
+        },
+        {
+          "word": "disruption",
+          "phonetic": "/dɪsˈrʌpʃn/",
+          "pos": "n.",
+          "zh": "中断，扰乱",
+          "example": "The disruption follows an earlier breach, disclosed last week, in which data linked to up to 14 million customers was accessed, and the company has not yet said when online services will return."
+        }
+      ],
+      "explain": {
+        "one_liner": "伍尔沃斯一周内第二次出现网络安全问题，只好先把网购关掉，网上订单全部退款，实体店照常营业。",
+        "facts": [
+          {
+            "icon": "🛒",
+            "name": "伍尔沃斯（Woolworths）",
+            "text": "澳洲的超市巨头，旗下还有Big W、BWS等业务。"
+          },
+          {
+            "icon": "⚠️",
+            "name": "第二起网络安全事件",
+            "text": "周二发现更多系统可能有未经授权的活动，距上次不到一周。"
+          },
+          {
+            "icon": "📴",
+            "name": "网购暂停",
+            "text": "澳大利亚和新西兰的网站和应用已连续第二天下线。"
+          },
+          {
+            "icon": "💳",
+            "name": "订单退款",
+            "text": "网上订单正在退款，顾客仍可去实体店购物。"
+          },
+          {
+            "icon": "🔓",
+            "name": "上周的数据泄露",
+            "text": "涉及多达1400万名客户的数据被访问。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "可疑的未经授权活动",
+            "b": "网购暂停",
+            "type": "cause",
+            "label": "作为预防措施关闭网购"
+          },
+          {
+            "a": "伍尔沃斯",
+            "b": "网上订单顾客",
+            "type": "good",
+            "label": "办理退款"
+          },
+          {
+            "a": "网购暂停",
+            "b": "Big W、BWS等业务",
+            "type": "bad",
+            "label": "一起受到影响"
+          },
+          {
+            "a": "上周的数据泄露",
+            "b": "这次的网络安全事件",
+            "type": "neutral",
+            "label": "不到一周内接连发生"
+          }
+        ],
+        "points": [
+          "伍尔沃斯不到一周内发现第二起网络安全事件，网站和应用连续两天下线。",
+          "澳大利亚和新西兰的网购都被关闭，网上订单正在退款。",
+          "Big W、BWS等业务也受影响，但实体店照常营业。",
+          "上周的数据泄露涉及多达1400万名客户，网购何时恢复还没有说法。"
+        ],
+        "relevance": "圣诞购物季正是网购高峰，一个大品牌的线上渠道突然停摆，会直接影响销售和顾客信任。做营销的人可以留意伍尔沃斯怎样和顾客沟通、怎样安抚情绪，这是很好的危机公关学习案例。同时也提醒我们，客户数据安全已经成为品牌形象的一部分。",
+        "phrase": {
+          "en": "as a precaution",
+          "zh": "作为预防措施，以防万一"
+        }
+      }
+    },
+    {
+      "category": "china",
+      "title_en": "China's consumer prices rise 0.6% in November as vegetables and pork get cheaper",
+      "title_zh": "中国11月CPI同比上涨0.6%，蔬菜猪肉降价，汽油涨价",
+      "search_zh": "国家统计局 11月 CPI 同比上涨0.6% 鲜菜 下降23.6% 猪肉 下降9% 汽油 上涨超20% 核心CPI 0.8%",
+      "summary_en": "China's consumer price index rose 0.6% in November from a year earlier, slightly slower than the 0.7% increase in October, according to the National Bureau of Statistics. Food was the main drag, with fresh vegetable prices down 23.6% and pork prices down 9% compared with a year ago. On the other hand, petrol prices jumped by more than 20%, and some electronics, such as data storage devices, also became noticeably more expensive. Core inflation, which leaves out food and energy prices, stayed at 0.8%, the same as in October.",
+      "summary_zh": "根据国家统计局的数据，11月中国居民消费价格指数（CPI）同比上涨0.6%，比10月0.7%的涨幅略有放缓。食品是主要的拖累因素，鲜菜价格同比下降23.6%，猪肉价格下降9%。另一方面，汽油价格大涨超过20%，数据存储设备等一些电子产品也明显变贵了。不包括食品和能源价格的核心CPI保持在0.8%，和10月持平。",
+      "why_zh": "物价和每个人的菜篮子、钱包都有关系，看懂CPI新闻能帮你理解中国消费市场的变化。“drag（拖累因素）”“noticeably（明显地）”是财经报道里很实用的词。",
+      "image": "",
+      "image_credit": "",
+      "source": "Xinhua; China Daily; People's Daily Online; BigGo Finance; Longbridge; FX Broker Trust; Economy.com.pk",
+      "url": "https://english.news.cn/20261209/fb9d2437a9ed420fa534e01d47855c64/c.html",
+      "vocab": [
+        {
+          "word": "drag",
+          "phonetic": "/dræɡ/",
+          "pos": "n.",
+          "zh": "拖累，阻碍因素",
+          "example": "Food was the main drag, with fresh vegetable prices down 23.6% and pork prices down 9% compared with a year ago."
+        },
+        {
+          "word": "noticeably",
+          "phonetic": "/ˈnəʊtɪsəbli/",
+          "pos": "adv.",
+          "zh": "明显地，显著地",
+          "example": "On the other hand, petrol prices jumped by more than 20%, and some electronics, such as data storage devices, also became noticeably more expensive."
+        }
+      ],
+      "explain": {
+        "one_liner": "11月中国物价整体只涨了0.6%，菜和猪肉便宜了不少，但汽油和一些电子产品贵了。",
+        "facts": [
+          {
+            "icon": "📊",
+            "name": "CPI上涨0.6%",
+            "text": "11月居民消费价格同比上涨0.6%，比10月的0.7%略慢。"
+          },
+          {
+            "icon": "🥬",
+            "name": "鲜菜下降23.6%",
+            "text": "蔬菜价格比一年前便宜了很多。"
+          },
+          {
+            "icon": "🐷",
+            "name": "猪肉下降9%",
+            "text": "猪肉价格同比下降9%。"
+          },
+          {
+            "icon": "⛽",
+            "name": "汽油上涨超20%",
+            "text": "汽油明显变贵，数据存储设备等电子产品也涨价了。"
+          },
+          {
+            "icon": "🎯",
+            "name": "核心CPI 0.8%",
+            "text": "不算食品和能源的物价涨幅，和10月一样。"
+          },
+          {
+            "icon": "🏛️",
+            "name": "国家统计局",
+            "text": "发布这些物价数据的官方机构。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "蔬菜和猪肉降价",
+            "b": "整体CPI",
+            "type": "bad",
+            "label": "主要的拖累因素"
+          },
+          {
+            "a": "汽油和电子产品涨价",
+            "b": "整体CPI",
+            "type": "cause",
+            "label": "推高物价"
+          },
+          {
+            "a": "核心CPI",
+            "b": "10月",
+            "type": "neutral",
+            "label": "保持0.8%不变"
+          }
+        ],
+        "points": [
+          "11月中国CPI同比上涨0.6%，比10月的0.7%略慢。",
+          "鲜菜价格下降23.6%，猪肉下降9%，食品是主要拖累。",
+          "汽油上涨超20%，一些电子产品也明显变贵。",
+          "核心CPI保持在0.8%，和10月持平。"
+        ],
+        "relevance": "中国物价涨得慢，说明消费者花钱比较谨慎，这会影响中国品牌和面向华人市场的营销策略。电子产品变贵也可能影响手机、电脑等产品在澳洲的定价和促销。在澳洲做营销，懂一点中国的消费数据，和华人客户或中国合作方沟通时会更有底气。",
+        "phrase": {
+          "en": "on the other hand",
+          "zh": "另一方面"
+        }
+      }
+    },
+    {
+      "category": "entertainment",
+      "title_en": "Film version of 'Hidden Love' is set to open in Chinese cinemas on December 12",
+      "title_zh": "电影《偷偷藏不住》北京举行首映礼，12月12日全国上映",
+      "search_zh": "电影 偷偷藏不住 12月12日 上映 朱珞宁 周皓崎 张裕笛 首映礼",
+      "summary_en": "The film version of Hidden Love, based on Zhu Yi's popular novel, is set to open in cinemas across China on December 12. The story, which was also turned into a TV drama in 2023, follows Sang Zhi's secret crush on her older brother's friend, Duan Jiaxu. Newcomer Zhu Luoning plays Sang Zhi, Zhou Haoqi plays Duan Jiaxu, and the film is directed by Zhang Yudi. The cast attended a premiere in Beijing on December 6, and the film had earlier been planned for a summer release before moving to December.",
+      "summary_zh": "改编自竹已人气小说的电影版《偷偷藏不住》将于12月12日在全国院线上映。这个故事在2023年也被拍成过电视剧，讲的是桑稚暗恋哥哥的朋友段嘉许的故事。新人演员朱珞宁饰演桑稚，周皓崎饰演段嘉许，导演是张裕笛。主创团队12月6日在北京出席了首映礼，这部电影此前原本计划在暑期上映，后来改到了12月。",
+      "why_zh": "《偷偷藏不住》是很多人追过的青春甜宠故事，电影版上映会是近期的热门话题。“crush（暗恋）”“premiere（首映）”都是聊影视剧时的常用词。",
+      "image": "",
+      "image_credit": "",
+      "source": "MyDramaList News; Sina Entertainment; 17173 News; Baidu Baike; Yangtse Evening Post; Movie Release Radar",
+      "url": "https://news.mydramalist.com/article/27468-hidden-love-movie-zhu-luo-ning-zhou-hao-qi-december-12",
+      "vocab": [
+        {
+          "word": "crush",
+          "phonetic": "/krʌʃ/",
+          "pos": "n.",
+          "zh": "暗恋，迷恋",
+          "example": "The story, which was also turned into a TV drama in 2023, follows Sang Zhi's secret crush on her older brother's friend, Duan Jiaxu."
+        },
+        {
+          "word": "premiere",
+          "phonetic": "/ˈpremieə(r)/",
+          "pos": "n.",
+          "zh": "首映，首映礼",
+          "example": "The cast attended a premiere in Beijing on December 6, and the film had earlier been planned for a summer release before moving to December."
+        }
+      ]
+    }
+  ]
+}
