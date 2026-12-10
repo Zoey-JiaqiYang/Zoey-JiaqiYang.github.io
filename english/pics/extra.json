@@ -10930,5 +10930,212 @@
         ]
       }
     ]
+  },
+  {
+    "id": "maths-symbols",
+    "added": "2026-12-11",
+    "name": "数学与符号",
+    "icon": "🔣",
+    "prompt": "这个符号怎么说？",
+    "items": [
+      {
+        "emoji": "➕",
+        "w": "plus",
+        "ph": "/plʌs/",
+        "pos": "prep./n.",
+        "zh": "加；加号",
+        "ex": "Two plus two is four.",
+        "tip": "also a plus = 一个加分项/优点",
+        "accept": [
+          "plus",
+          "add"
+        ],
+        "near": [
+          "minus"
+        ]
+      },
+      {
+        "emoji": "➖",
+        "w": "minus",
+        "ph": "/ˈmaɪnəs/",
+        "pos": "prep./n.",
+        "zh": "减；减号",
+        "ex": "Ten minus three is seven.",
+        "tip": "minus 也说负数：minus 5 degrees",
+        "accept": [
+          "minus",
+          "take away",
+          "subtract"
+        ],
+        "near": [
+          "plus"
+        ]
+      },
+      {
+        "emoji": "✖️",
+        "w": "times",
+        "ph": "/taɪmz/",
+        "pos": "prep.",
+        "zh": "乘",
+        "ex": "Three times four is twelve.",
+        "tip": "正式说 multiplied by",
+        "accept": [
+          "times",
+          "multiplied by"
+        ],
+        "near": [
+          "divided by"
+        ]
+      },
+      {
+        "emoji": "➗",
+        "w": "divided by",
+        "ph": "/dɪˈvaɪdɪd baɪ/",
+        "pos": "phr.",
+        "zh": "除以",
+        "ex": "Twelve divided by three is four.",
+        "tip": "split the bill 平分账单",
+        "accept": [
+          "divided by",
+          "divide",
+          "over"
+        ],
+        "near": [
+          "times"
+        ]
+      },
+      {
+        "emoji": "🟰",
+        "w": "equals",
+        "ph": "/ˈiːkwəlz/",
+        "pos": "v.",
+        "zh": "等于",
+        "ex": "Five plus five equals ten.",
+        "tip": "口语也说 is / makes",
+        "accept": [
+          "equals",
+          "is",
+          "makes"
+        ],
+        "near": [
+          "plus"
+        ]
+      },
+      {
+        "emoji": "*️⃣",
+        "w": "asterisk",
+        "ph": "/ˈæstərɪsk/",
+        "pos": "n.",
+        "zh": "星号",
+        "ex": "An asterisk means terms and conditions apply.",
+        "tip": "广告里的 * 常指“条款适用”；读音别读成 asterix",
+        "accept": [
+          "asterisk",
+          "star symbol"
+        ],
+        "near": [
+          "question mark"
+        ]
+      },
+      {
+        "emoji": "‼️",
+        "w": "exclamation mark",
+        "ph": "/ˌekskləˈmeɪʃn mɑːk/",
+        "pos": "n.",
+        "zh": "感叹号",
+        "ex": "Don't put three exclamation marks in a work email!",
+        "tip": "美国说 exclamation point",
+        "accept": [
+          "exclamation mark",
+          "exclamation point"
+        ],
+        "near": [
+          "question mark"
+        ]
+      },
+      {
+        "emoji": "❓",
+        "w": "question mark",
+        "ph": "/ˈkwestʃən mɑːk/",
+        "pos": "n.",
+        "zh": "问号",
+        "ex": "There's a big question mark over the launch date.",
+        "tip": "比喻：不确定的事",
+        "accept": [
+          "question mark",
+          "query"
+        ],
+        "near": [
+          "exclamation mark"
+        ]
+      },
+      {
+        "emoji": "〰️",
+        "w": "wavy line",
+        "ph": "/ˌweɪvi ˈlaɪn/",
+        "pos": "n.",
+        "zh": "波浪线",
+        "ex": "Spellcheck puts a red wavy line under typos.",
+        "tip": "squiggly line 也很常用",
+        "accept": [
+          "wavy line",
+          "squiggly line",
+          "squiggle"
+        ],
+        "near": [
+          "asterisk"
+        ]
+      },
+      {
+        "emoji": "🔢",
+        "w": "digits",
+        "ph": "/ˈdɪdʒɪts/",
+        "pos": "n.",
+        "zh": "数字（位数）",
+        "ex": "Your PIN must be four digits.",
+        "tip": "double digits 两位数",
+        "accept": [
+          "digits",
+          "numbers",
+          "digit"
+        ],
+        "near": [
+          "square"
+        ]
+      },
+      {
+        "emoji": "⏹️",
+        "w": "square",
+        "ph": "/skweə/",
+        "pos": "n.",
+        "zh": "正方形",
+        "ex": "Cut the toast into little squares.",
+        "tip": "square metre 平方米；back to square one 回到原点",
+        "accept": [
+          "square",
+          "squares"
+        ],
+        "near": [
+          "diamond"
+        ]
+      },
+      {
+        "emoji": "🔷",
+        "w": "diamond",
+        "ph": "/ˈdaɪəmənd/",
+        "pos": "n.",
+        "zh": "菱形；钻石",
+        "ex": "The road sign is diamond-shaped.",
+        "tip": "rhombus 是数学说法",
+        "accept": [
+          "diamond",
+          "rhombus",
+          "diamond shape"
+        ],
+        "near": [
+          "square"
+        ]
+      }
+    ]
   }
 ]
