@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T01:56:18+11:00",
+  "items": [
+    {
+      "category": "australia",
+      "title_en": "David Jones sets final trading dates for its 19 closing stores",
+      "title_zh": "David Jones公布19家门店最后营业日期，最后一家开到1月9日",
+      "search_zh": "David Jones 大卫琼斯 百货 关店 19家门店 最后营业日期 12月19日 1月9日 自愿托管 寻找新买家",
+      "summary_en": "Department store chain David Jones has confirmed the final trading dates for the 19 stores it is closing across Australia and New Zealand. The first stores will shut from December 19, more will close on December 28 and six on January 3, while the last one, at Robina Town Centre in Queensland, will trade until January 9. The retailer entered voluntary administration on November 5, and the closures will cut its network of 38 stores in half. Meanwhile, the search for a new owner for the business is still going on.",
+      "summary_zh": "百货连锁David Jones已确认，它在澳大利亚和新西兰要关闭的19家门店的最后营业日期。第一批门店将从12月19日起关闭，另一批在12月28日关闭，还有六家在1月3日关闭，最后一家位于昆士兰州Robina Town Centre的门店将营业到1月9日。这家零售商在11月5日进入自愿托管（voluntary administration），这次关店会让它原有的38家门店减少一半。与此同时，为这家企业寻找新买家的工作仍在进行中。",
+      "why_zh": "David Jones是澳洲很有名的百货品牌，它关店直接关系到圣诞购物和很多人的工作。“voluntary administration（自愿托管）”是澳洲公司陷入财务困难时常见的说法，“trade（营业）”在零售新闻里也经常出现。",
+      "image": "",
+      "image_credit": "",
+      "source": "ABC News; The Express Gazette; SBS News; Rolling Out",
+      "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372",
+      "vocab": [
+        {
+          "word": "trade",
+          "phonetic": "/treɪd/",
+          "pos": "v.",
+          "zh": "（商店）营业，做生意",
+          "example": "The first stores will shut from December 19, more will close on December 28 and six on January 3, while the last one, at Robina Town Centre in Queensland, will trade until January 9."
+        },
+        {
+          "word": "voluntary administration",
+          "phonetic": "/ˈvɒləntri ədˌmɪnɪˈstreɪʃn/",
+          "pos": "n.",
+          "zh": "自愿托管（澳洲公司财务困难时的一种程序）",
+          "example": "The retailer entered voluntary administration on November 5, and the closures will cut its network of 38 stores in half."
+        }
+      ],
+      "explain": {
+        "one_liner": "老牌百货David Jones陷入困境，一半门店将在圣诞到新年期间陆续关门。",
+        "facts": [
+          {
+            "icon": "🏬",
+            "name": "David Jones",
+            "text": "澳洲知名的百货连锁品牌，在澳大利亚和新西兰都有门店。"
+          },
+          {
+            "icon": "📉",
+            "name": "19家门店关闭",
+            "text": "原有38家门店，这次关掉一半。"
+          },
+          {
+            "icon": "📅",
+            "name": "关店时间表",
+            "text": "12月19日起第一批关，12月28日、1月3日再关两批。"
+          },
+          {
+            "icon": "📍",
+            "name": "最后一家",
+            "text": "昆士兰州Robina Town Centre店，营业到1月9日。"
+          },
+          {
+            "icon": "⚖️",
+            "name": "自愿托管",
+            "text": "公司11月5日进入自愿托管，正在寻找新买家。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "财务困难",
+            "b": "David Jones",
+            "type": "cause",
+            "label": "导致进入自愿托管"
+          },
+          {
+            "a": "自愿托管",
+            "b": "19家门店",
+            "type": "bad",
+            "label": "关闭一半门店"
+          },
+          {
+            "a": "David Jones",
+            "b": "新买家",
+            "type": "neutral",
+            "label": "出售程序仍在进行"
+          }
+        ],
+        "points": [
+          "David Jones公布了19家门店的最后营业日期。",
+          "关店从12月19日开始，分几批进行，最后一家开到1月9日。",
+          "公司11月5日进入自愿托管，门店数量减半。",
+          "寻找新买家的工作还在继续。"
+        ],
+        "relevance": "百货商场曾经是品牌展示和圣诞促销的核心渠道。David Jones大规模关店，说明澳洲实体零售压力很大，也会影响很多品牌的线下渠道和圣诞营销安排。做营销的你可以多关注品牌如何调整线上线下的投放。",
+        "phrase": {
+          "en": "cut ... in half",
+          "zh": "把……减少一半"
+        }
+      }
+    },
+    {
+      "category": "markets",
+      "title_en": "Australian shares have their worst day since March as miners slump",
+      "title_zh": "澳股创3月以来最差单日表现，矿业股领跌",
+      "search_zh": "澳股 ASX 200 下跌2.44% 8874.8点 3月以来最差 华尔街 抛售 人工智能 矿业股 金价 铜价 年中预算更新",
+      "summary_en": "Australian shares had their worst day since March on Friday, with the S&P/ASX 200 index closing 2.44% lower at 8,874.8 points. The fall followed a sharp sell-off on Wall Street, where the S&P 500 and the Nasdaq dropped around 3% amid worries about inflation, interest rates and heavy spending on artificial intelligence. Mining companies led the losses after the prices of gold and copper fell overnight. Investors were also cautious after the government's mid-year budget update lowered its economic growth forecasts and raised its unemployment forecasts.",
+      "summary_zh": "澳大利亚股市周五迎来自3月以来最糟糕的一天，标普/澳交所200指数收跌2.44%，报8874.8点。此前华尔街出现大幅抛售，标普500指数和纳斯达克指数下跌约3%，市场担心通胀、利率以及在人工智能上的巨额投入。由于金价和铜价隔夜下跌，矿业公司领跌。政府的年中预算更新下调了经济增长预测、上调了失业率预测，这也让投资者更加谨慎。",
+      "why_zh": "股市大跌会影响很多人的养老金（super），也是财经新闻最常见的话题。“sell-off（抛售）”“cautious（谨慎的）”在商业和日常英语里都很实用。",
+      "image": "",
+      "image_credit": "",
+      "source": "IBTimes Australia; Yahoo Finance (Reuters); The Bull; Matrix News; Swingfolio; ABC News",
+      "url": "https://www.ibtimes.com.au/asx-200-worst-fall-nine-months-miners-tech-1880271",
+      "vocab": [
+        {
+          "word": "sell-off",
+          "phonetic": "/ˈsel ɒf/",
+          "pos": "n.",
+          "zh": "抛售，大量卖出",
+          "example": "The fall followed a sharp sell-off on Wall Street, where the S&P 500 and the Nasdaq dropped around 3% amid worries about inflation, interest rates and heavy spending on artificial intelligence."
+        },
+        {
+          "word": "cautious",
+          "phonetic": "/ˈkɔːʃəs/",
+          "pos": "adj.",
+          "zh": "谨慎的，小心的",
+          "example": "Investors were also cautious after the government's mid-year budget update lowered its economic growth forecasts and raised its unemployment forecasts."
+        }
+      ],
+      "explain": {
+        "one_liner": "美股大跌加上金属价格下跌，澳股周五遭遇3月以来最惨的一天。",
+        "facts": [
+          {
+            "icon": "📉",
+            "name": "ASX 200",
+            "text": "澳洲股市主要指数，周五收跌2.44%，报8874.8点。"
+          },
+          {
+            "icon": "🗓️",
+            "name": "3月以来最差",
+            "text": "这是该指数自3月以来最糟糕的单日表现。"
+          },
+          {
+            "icon": "🇺🇸",
+            "name": "华尔街抛售",
+            "text": "标普500和纳斯达克下跌约3%。"
+          },
+          {
+            "icon": "⛏️",
+            "name": "矿业股",
+            "text": "金价和铜价下跌，矿业公司领跌。"
+          },
+          {
+            "icon": "📊",
+            "name": "年中预算更新",
+            "text": "政府下调增长预测、上调失业率预测。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "华尔街抛售",
+            "b": "澳股",
+            "type": "cause",
+            "label": "带动澳股下跌"
+          },
+          {
+            "a": "金价和铜价下跌",
+            "b": "矿业股",
+            "type": "bad",
+            "label": "矿业公司领跌"
+          },
+          {
+            "a": "年中预算更新",
+            "b": "投资者",
+            "type": "cause",
+            "label": "让投资者更加谨慎"
+          }
+        ],
+        "points": [
+          "ASX 200周五收跌2.44%，报8874.8点，是3月以来最差的一天。",
+          "美股前一晚大跌约3%，市场担心通胀、利率和人工智能投入。",
+          "金价和铜价下跌，矿业股领跌。",
+          "政府年中预算更新下调增长预测，投资者更谨慎。"
+        ],
+        "relevance": "股市波动会影响消费者的信心和花钱意愿，尤其是在圣诞购物季。当经济预测变弱、大家更谨慎时，品牌的营销信息往往要更强调“性价比”和“值得”，而不是单纯推高价产品。",
+        "phrase": {
+          "en": "lead the losses",
+          "zh": "领跌"
+        }
+      }
+    },
+    {
+      "category": "world",
+      "title_en": "Festival study finds mosquitoes are more attracted to beer drinkers",
+      "title_zh": "音乐节研究：喝啤酒的人更招蚊子，常涂防晒的人反而少",
+      "search_zh": "蚊子 喜欢 喝啤酒的人 音乐节 研究 荷兰 Lowlands 拉德堡德大学 防晒霜 同床 PLOS",
+      "summary_en": "Scientists who tested festivalgoers in the Netherlands have found that people who had recently drunk beer were more attractive to mosquitoes. A team from Radboud University Medical Center set up a pop-up laboratory at the 2023 Lowlands music festival, and their results have now been published in the journal PLOS Neglected Tropical Diseases. Mosquitoes were also more drawn to people who had shared a bed the night before, while people who regularly used sunscreen attracted fewer of them. Because measured blood alcohol levels made no clear difference, the researchers suggest the effect may be specific to beer, though the exact reason is still unclear.",
+      "summary_zh": "科学家在荷兰对音乐节观众做了测试，发现最近喝过啤酒的人更招蚊子。来自拉德堡德大学医学中心（Radboud University Medical Center）的团队在2023年的Lowlands音乐节上搭建了一个临时实验室，研究结果现在已发表在《PLOS被忽视热带病》期刊上。前一晚和别人同睡一张床的人也更招蚊子，而经常涂防晒霜的人吸引的蚊子更少。由于测出来的血液酒精浓度并没有明显影响，研究人员认为这种效果可能和啤酒本身有关，不过具体原因还不清楚。",
+      "why_zh": "澳洲夏天正是蚊子多、音乐节多的季节，这个研究有趣又实用。“pop-up（临时的，快闪的）”在营销里很常用，“specific to（特有的，专属于）”能帮你更准确地表达。",
+      "image": "",
+      "image_credit": "",
+      "source": "ABC News; NPR; Euronews; National Geographic; Irish Examiner; PLOS Neglected Tropical Diseases",
+      "url": "https://www.abc.net.au/news/science/2026-12-11/mosquitoes-beer-festival-party/107255058",
+      "vocab": [
+        {
+          "word": "pop-up",
+          "phonetic": "/ˈpɒp ʌp/",
+          "pos": "adj.",
+          "zh": "临时搭建的，快闪的",
+          "example": "A team from Radboud University Medical Center set up a pop-up laboratory at the 2023 Lowlands music festival, and their results have now been published in the journal PLOS Neglected Tropical Diseases."
+        },
+        {
+          "word": "specific to",
+          "phonetic": "/spəˈsɪfɪk tuː/",
+          "pos": "phr.",
+          "zh": "特有的，只和……有关的",
+          "example": "Because measured blood alcohol levels made no clear difference, the researchers suggest the effect may be specific to beer, though the exact reason is still unclear."
+        }
+      ],
+      "explain": {
+        "one_liner": "科学家在音乐节上做实验：喝啤酒的人更招蚊子，常涂防晒的人反而更少被盯上。",
+        "facts": [
+          {
+            "icon": "🔬",
+            "name": "拉德堡德大学医学中心",
+            "text": "荷兰的研究团队，做了这项研究。"
+          },
+          {
+            "icon": "🎶",
+            "name": "Lowlands音乐节",
+            "text": "2023年在荷兰举办，团队在现场搭了临时实验室。"
+          },
+          {
+            "icon": "🍺",
+            "name": "啤酒",
+            "text": "最近喝过啤酒的人更招蚊子。"
+          },
+          {
+            "icon": "🛏️",
+            "name": "同床",
+            "text": "前一晚和别人同睡一张床的人也更招蚊子。"
+          },
+          {
+            "icon": "🧴",
+            "name": "防晒霜",
+            "text": "经常涂防晒霜的人吸引的蚊子更少。"
+          },
+          {
+            "icon": "📄",
+            "name": "期刊发表",
+            "text": "结果发表在《PLOS被忽视热带病》期刊上。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "喝啤酒",
+            "b": "蚊子",
+            "type": "cause",
+            "label": "更容易吸引蚊子"
+          },
+          {
+            "a": "经常涂防晒霜",
+            "b": "蚊子",
+            "type": "good",
+            "label": "吸引的蚊子更少"
+          },
+          {
+            "a": "血液酒精浓度",
+            "b": "蚊子的兴趣",
+            "type": "neutral",
+            "label": "没有明显影响"
+          }
+        ],
+        "points": [
+          "研究在2023年荷兰Lowlands音乐节现场进行。",
+          "最近喝过啤酒的人更招蚊子。",
+          "同床的人更招蚊子，常涂防晒的人更少。",
+          "酒精浓度没明显影响，原因可能和啤酒本身有关，但还不清楚。"
+        ],
+        "relevance": "澳洲夏天户外活动、音乐节和啤酒消费都很多。这种“有趣科学”很容易在社交媒体上传播，防晒、驱蚊、啤酒品牌都可以借这类话题做轻松的内容营销，但要注意不要夸大研究结论。",
+        "phrase": {
+          "en": "be drawn to",
+          "zh": "被……吸引"
+        }
+      }
+    }
+  ]
+}

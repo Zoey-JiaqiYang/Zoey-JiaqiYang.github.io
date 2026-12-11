@@ -1,222 +1,281 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T01:56:02+11:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T01:56:18+11:00",
   "items": [
     {
-      "category": "world",
-      "title_en": "UN report warns damaged land and water problems put global food supplies at risk",
-      "title_zh": "联合国报告：近四分之一农地退化，全球粮食供应面临风险",
-      "search_zh": "联合国 全球土地展望 第三版 UNCCD 土地退化 农业用地 四分之一 粮食生产 水资源",
-      "summary_en": "A new United Nations report warns that damaged land and growing water problems are putting the world's food supplies at risk. The third Global Land Outlook, released on December 10 by the UN Convention to Combat Desertification (UNCCD), says nearly a quarter of the world's agricultural land is already degraded. It also finds that more than half of global food production takes place in areas where water storage is declining or unreliable, showing how closely land and water problems are linked. The report calls on governments to change course by reforming how land is managed and financed, as well as the way food is farmed.",
-      "summary_zh": "联合国一份新报告警告，土地受损和日益严重的水资源问题正在让全球粮食供应面临风险。这份由《联合国防治荒漠化公约》（UNCCD）于12月10日发布的第三版《全球土地展望》指出，全球近四分之一的农业用地已经退化。报告还发现，全球一半以上的粮食生产发生在蓄水量正在减少或不稳定的地区，这说明土地问题和水的问题紧密相连。报告呼吁各国政府改变方向，改革土地的管理和资金投入方式，以及粮食的种植方式。",
-      "why_zh": "粮食和水关系到每个人的餐桌，这类全球报告也常常影响食品价格和品牌的可持续发展话题。“degraded（退化的）”“unreliable（不可靠的，不稳定的）”在新闻和工作中都很常见。",
+      "category": "australia",
+      "title_en": "David Jones sets final trading dates for its 19 closing stores",
+      "title_zh": "David Jones公布19家门店最后营业日期，最后一家开到1月9日",
+      "search_zh": "David Jones 大卫琼斯 百货 关店 19家门店 最后营业日期 12月19日 1月9日 自愿托管 寻找新买家",
+      "summary_en": "Department store chain David Jones has confirmed the final trading dates for the 19 stores it is closing across Australia and New Zealand. The first stores will shut from December 19, more will close on December 28 and six on January 3, while the last one, at Robina Town Centre in Queensland, will trade until January 9. The retailer entered voluntary administration on November 5, and the closures will cut its network of 38 stores in half. Meanwhile, the search for a new owner for the business is still going on.",
+      "summary_zh": "百货连锁David Jones已确认，它在澳大利亚和新西兰要关闭的19家门店的最后营业日期。第一批门店将从12月19日起关闭，另一批在12月28日关闭，还有六家在1月3日关闭，最后一家位于昆士兰州Robina Town Centre的门店将营业到1月9日。这家零售商在11月5日进入自愿托管（voluntary administration），这次关店会让它原有的38家门店减少一半。与此同时，为这家企业寻找新买家的工作仍在进行中。",
+      "why_zh": "David Jones是澳洲很有名的百货品牌，它关店直接关系到圣诞购物和很多人的工作。“voluntary administration（自愿托管）”是澳洲公司陷入财务困难时常见的说法，“trade（营业）”在零售新闻里也经常出现。",
       "image": "",
       "image_credit": "",
-      "source": "Ahram Online; ThePrint; Down To Earth; The Climate Watch; Energy Live News; Water Magazine",
-      "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=585603",
+      "source": "ABC News; The Express Gazette; SBS News; Rolling Out",
+      "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372",
       "vocab": [
         {
-          "word": "degraded",
-          "phonetic": "/dɪˈɡreɪdɪd/",
-          "pos": "adj.",
-          "zh": "退化的，受损的",
-          "example": "The third Global Land Outlook, released on December 10 by the UN Convention to Combat Desertification (UNCCD), says nearly a quarter of the world's agricultural land is already degraded."
+          "word": "trade",
+          "phonetic": "/treɪd/",
+          "pos": "v.",
+          "zh": "（商店）营业，做生意",
+          "example": "The first stores will shut from December 19, more will close on December 28 and six on January 3, while the last one, at Robina Town Centre in Queensland, will trade until January 9."
         },
         {
-          "word": "unreliable",
-          "phonetic": "/ˌʌnrɪˈlaɪəbl/",
-          "pos": "adj.",
-          "zh": "不可靠的，不稳定的",
-          "example": "It also finds that more than half of global food production takes place in areas where water storage is declining or unreliable, showing how closely land and water problems are linked."
+          "word": "voluntary administration",
+          "phonetic": "/ˈvɒləntri ədˌmɪnɪˈstreɪʃn/",
+          "pos": "n.",
+          "zh": "自愿托管（澳洲公司财务困难时的一种程序）",
+          "example": "The retailer entered voluntary administration on November 5, and the closures will cut its network of 38 stores in half."
         }
       ],
       "explain": {
-        "one_liner": "联合国说：地越来越“累”，水越来越不稳，种粮食的基础正在变弱。",
+        "one_liner": "老牌百货David Jones陷入困境，一半门店将在圣诞到新年期间陆续关门。",
         "facts": [
           {
-            "icon": "🇺🇳",
-            "name": "UNCCD",
-            "text": "《联合国防治荒漠化公约》，这份报告的发布方。"
+            "icon": "🏬",
+            "name": "David Jones",
+            "text": "澳洲知名的百货连锁品牌，在澳大利亚和新西兰都有门店。"
           },
           {
-            "icon": "📘",
-            "name": "《全球土地展望》第三版",
-            "text": "12月10日发布，关注土地、水和粮食。"
+            "icon": "📉",
+            "name": "19家门店关闭",
+            "text": "原有38家门店，这次关掉一半。"
           },
           {
-            "icon": "🌾",
-            "name": "近四分之一农地退化",
-            "text": "全球将近四分之一的农业用地已经受损。"
+            "icon": "📅",
+            "name": "关店时间表",
+            "text": "12月19日起第一批关，12月28日、1月3日再关两批。"
           },
           {
-            "icon": "💧",
-            "name": "一半以上粮食生产",
-            "text": "发生在蓄水量减少或不稳定的地区。"
+            "icon": "📍",
+            "name": "最后一家",
+            "text": "昆士兰州Robina Town Centre店，营业到1月9日。"
+          },
+          {
+            "icon": "⚖️",
+            "name": "自愿托管",
+            "text": "公司11月5日进入自愿托管，正在寻找新买家。"
           }
         ],
         "relations": [
           {
-            "a": "土地退化",
-            "b": "粮食供应",
-            "type": "bad",
-            "label": "让粮食供应面临风险"
-          },
-          {
-            "a": "水资源问题",
-            "b": "粮食生产",
-            "type": "bad",
-            "label": "一半以上的粮食产地缺水或水不稳定"
-          },
-          {
-            "a": "土地问题",
-            "b": "水的问题",
-            "type": "neutral",
-            "label": "紧密相连"
-          },
-          {
-            "a": "联合国报告",
-            "b": "各国政府",
+            "a": "财务困难",
+            "b": "David Jones",
             "type": "cause",
-            "label": "呼吁改革土地管理和种植方式"
+            "label": "导致进入自愿托管"
+          },
+          {
+            "a": "自愿托管",
+            "b": "19家门店",
+            "type": "bad",
+            "label": "关闭一半门店"
+          },
+          {
+            "a": "David Jones",
+            "b": "新买家",
+            "type": "neutral",
+            "label": "出售程序仍在进行"
           }
         ],
         "points": [
-          "联合国12月10日发布第三版《全球土地展望》。",
-          "全球近四分之一的农业用地已经退化。",
-          "一半以上的粮食生产发生在蓄水量减少或不稳定的地区。",
-          "报告呼吁政府改革土地管理、资金投入和种植方式。"
+          "David Jones公布了19家门店的最后营业日期。",
+          "关店从12月19日开始，分几批进行，最后一家开到1月9日。",
+          "公司11月5日进入自愿托管，门店数量减半。",
+          "寻找新买家的工作还在继续。"
         ],
-        "relevance": "澳洲是农业大国，土地和水的问题会影响食品价格和供应。很多食品、零售品牌都在讲“可持续”“本地种植”的故事，了解这类报告能帮你写出更有依据的品牌内容，也能避免说空话、被质疑“漂绿”。",
+        "relevance": "百货商场曾经是品牌展示和圣诞促销的核心渠道。David Jones大规模关店，说明澳洲实体零售压力很大，也会影响很多品牌的线下渠道和圣诞营销安排。做营销的你可以多关注品牌如何调整线上线下的投放。",
         "phrase": {
-          "en": "change course",
-          "zh": "改变方向，换一种做法"
+          "en": "cut ... in half",
+          "zh": "把……减少一半"
         }
       }
     },
     {
       "category": "markets",
-      "title_en": "Northern Star shares fall after Gold Fields drops its takeover offer",
-      "title_zh": "金田撤回收购要约，北方之星股价大跌",
-      "search_zh": "北方之星 Northern Star 金田 Gold Fields 撤回 收购要约 390亿澳元 股价下跌",
-      "summary_en": "Shares in Australian gold miner Northern Star Resources fell sharply on Wednesday after South African rival Gold Fields walked away from its takeover offer. Gold Fields had made a sweetened proposal that valued Northern Star at about A$39 billion, but Northern Star's board rejected it, saying it undervalued the company. Gold Fields said it was disappointed and could not move forward without engagement from the board, so it withdrew its proposal on Tuesday. Gold Fields has not announced any other deal, and its own shares rose after the news.",
-      "summary_zh": "南非竞争对手金田（Gold Fields）放弃收购要约后，澳大利亚金矿公司北方之星（Northern Star Resources）的股价周三大幅下跌。金田此前提出了一份提高后的收购方案，对北方之星的估值约为390亿澳元，但北方之星董事会拒绝了这份方案，称它低估了公司的价值。金田表示很失望，并称如果董事会不愿接触商谈，就无法推进，因此在周二撤回了方案。金田还没有宣布其他交易，而它自己的股价在消息公布后上涨了。",
-      "why_zh": "大公司收购谈判是财经新闻的常见题材，也和很多人的养老金投资有关。“sweetened（加码的，条件更优厚的）”“engagement（接触，商谈）”是商业英语里很实用的词。",
+      "title_en": "Australian shares have their worst day since March as miners slump",
+      "title_zh": "澳股创3月以来最差单日表现，矿业股领跌",
+      "search_zh": "澳股 ASX 200 下跌2.44% 8874.8点 3月以来最差 华尔街 抛售 人工智能 矿业股 金价 铜价 年中预算更新",
+      "summary_en": "Australian shares had their worst day since March on Friday, with the S&P/ASX 200 index closing 2.44% lower at 8,874.8 points. The fall followed a sharp sell-off on Wall Street, where the S&P 500 and the Nasdaq dropped around 3% amid worries about inflation, interest rates and heavy spending on artificial intelligence. Mining companies led the losses after the prices of gold and copper fell overnight. Investors were also cautious after the government's mid-year budget update lowered its economic growth forecasts and raised its unemployment forecasts.",
+      "summary_zh": "澳大利亚股市周五迎来自3月以来最糟糕的一天，标普/澳交所200指数收跌2.44%，报8874.8点。此前华尔街出现大幅抛售，标普500指数和纳斯达克指数下跌约3%，市场担心通胀、利率以及在人工智能上的巨额投入。由于金价和铜价隔夜下跌，矿业公司领跌。政府的年中预算更新下调了经济增长预测、上调了失业率预测，这也让投资者更加谨慎。",
+      "why_zh": "股市大跌会影响很多人的养老金（super），也是财经新闻最常见的话题。“sell-off（抛售）”“cautious（谨慎的）”在商业和日常英语里都很实用。",
       "image": "",
       "image_credit": "",
-      "source": "Yahoo Finance Australia; Investing.com; Bloomberg; Seeking Alpha; The Motley Fool Australia; Market Index; Miningmx",
-      "url": "https://au.finance.yahoo.com/news/northern-star-shares-tumble-nearly-005800427.html",
+      "source": "IBTimes Australia; Yahoo Finance (Reuters); The Bull; Matrix News; Swingfolio; ABC News",
+      "url": "https://www.ibtimes.com.au/asx-200-worst-fall-nine-months-miners-tech-1880271",
       "vocab": [
         {
-          "word": "sweetened",
-          "phonetic": "/ˈswiːtnd/",
-          "pos": "adj.",
-          "zh": "（报价）加码的，更优厚的",
-          "example": "Gold Fields had made a sweetened proposal that valued Northern Star at about A$39 billion, but Northern Star's board rejected it, saying it undervalued the company."
+          "word": "sell-off",
+          "phonetic": "/ˈsel ɒf/",
+          "pos": "n.",
+          "zh": "抛售，大量卖出",
+          "example": "The fall followed a sharp sell-off on Wall Street, where the S&P 500 and the Nasdaq dropped around 3% amid worries about inflation, interest rates and heavy spending on artificial intelligence."
         },
         {
-          "word": "engagement",
-          "phonetic": "/ɪnˈɡeɪdʒmənt/",
-          "pos": "n.",
-          "zh": "接触，商谈",
-          "example": "Gold Fields said it was disappointed and could not move forward without engagement from the board, so it withdrew its proposal on Tuesday."
+          "word": "cautious",
+          "phonetic": "/ˈkɔːʃəs/",
+          "pos": "adj.",
+          "zh": "谨慎的，小心的",
+          "example": "Investors were also cautious after the government's mid-year budget update lowered its economic growth forecasts and raised its unemployment forecasts."
         }
       ],
       "explain": {
-        "one_liner": "南非金田想买下澳洲金矿公司北方之星，被拒后直接放弃，北方之星股价应声大跌。",
+        "one_liner": "美股大跌加上金属价格下跌，澳股周五遭遇3月以来最惨的一天。",
         "facts": [
           {
-            "icon": "⛏️",
-            "name": "北方之星（Northern Star）",
-            "text": "澳大利亚的金矿公司，这次被收购的对象。"
-          },
-          {
-            "icon": "🇿🇦",
-            "name": "金田（Gold Fields）",
-            "text": "南非的金矿公司，提出收购的一方。"
-          },
-          {
-            "icon": "💰",
-            "name": "约390亿澳元",
-            "text": "金田加码后的方案对北方之星的估值。"
-          },
-          {
-            "icon": "🚫",
-            "name": "董事会拒绝",
-            "text": "北方之星董事会认为方案低估了公司价值。"
-          },
-          {
             "icon": "📉",
-            "name": "股价大跌",
-            "text": "金田周二撤回方案后，北方之星股价周三大幅下跌。"
+            "name": "ASX 200",
+            "text": "澳洲股市主要指数，周五收跌2.44%，报8874.8点。"
+          },
+          {
+            "icon": "🗓️",
+            "name": "3月以来最差",
+            "text": "这是该指数自3月以来最糟糕的单日表现。"
+          },
+          {
+            "icon": "🇺🇸",
+            "name": "华尔街抛售",
+            "text": "标普500和纳斯达克下跌约3%。"
+          },
+          {
+            "icon": "⛏️",
+            "name": "矿业股",
+            "text": "金价和铜价下跌，矿业公司领跌。"
+          },
+          {
+            "icon": "📊",
+            "name": "年中预算更新",
+            "text": "政府下调增长预测、上调失业率预测。"
           }
         ],
         "relations": [
           {
-            "a": "金田",
-            "b": "北方之星",
-            "type": "neutral",
-            "label": "提出加码收购方案"
-          },
-          {
-            "a": "北方之星董事会",
-            "b": "金田的方案",
-            "type": "bad",
-            "label": "以低估价值为由拒绝"
-          },
-          {
-            "a": "金田撤回方案",
-            "b": "北方之星股价",
+            "a": "华尔街抛售",
+            "b": "澳股",
             "type": "cause",
-            "label": "导致股价大跌"
+            "label": "带动澳股下跌"
           },
           {
-            "a": "撤回消息",
-            "b": "金田股价",
-            "type": "good",
-            "label": "金田自己的股价上涨"
+            "a": "金价和铜价下跌",
+            "b": "矿业股",
+            "type": "bad",
+            "label": "矿业公司领跌"
+          },
+          {
+            "a": "年中预算更新",
+            "b": "投资者",
+            "type": "cause",
+            "label": "让投资者更加谨慎"
           }
         ],
         "points": [
-          "金田提出约390亿澳元的加码收购方案，被北方之星董事会拒绝。",
-          "董事会认为方案低估了公司价值。",
-          "金田因无法和董事会商谈，周二撤回了方案。",
-          "北方之星股价周三大跌，金田自己的股价反而上涨。"
+          "ASX 200周五收跌2.44%，报8874.8点，是3月以来最差的一天。",
+          "美股前一晚大跌约3%，市场担心通胀、利率和人工智能投入。",
+          "金价和铜价下跌，矿业股领跌。",
+          "政府年中预算更新下调增长预测，投资者更谨慎。"
         ],
-        "relevance": "北方之星是澳洲股市里的大公司，很多人的养老金（super）里都可能间接持有它的股票。这件事也说明“预期”对价格的影响：大家期待收购时股价被托高，期待落空就会下跌。做营销时，管理客户预期同样重要。",
+        "relevance": "股市波动会影响消费者的信心和花钱意愿，尤其是在圣诞购物季。当经济预测变弱、大家更谨慎时，品牌的营销信息往往要更强调“性价比”和“值得”，而不是单纯推高价产品。",
         "phrase": {
-          "en": "walk away from",
-          "zh": "放弃，退出（谈判或交易）"
+          "en": "lead the losses",
+          "zh": "领跌"
         }
       }
     },
     {
-      "category": "entertainment",
-      "title_en": "Sichuan TV announces a guofeng New Year's Eve show with a line-up of traditional-style singers",
-      "title_zh": "四川卫视官宣国风跨年夜，“半个国风圈”齐聚成都",
-      "search_zh": "四川卫视 花开天下 国风跨年夜 成都 银临 司南 叶里 首波阵容",
-      "summary_en": "Sichuan Satellite TV has officially announced a guofeng, or Chinese traditional-style, New Year's Eve show, and the news quickly became a talking point online. The show, called \"Blossoms Across the Land\", will take place in Chengdu at 8pm on December 31. The first performers named include well-known guofeng singers such as Yin Lin, Si Nan and Ye Li, which led fans to joke that \"half of the guofeng music world\" is coming. The announcement described this as the first batch of performers, so more names may still be added.",
-      "summary_zh": "四川卫视正式官宣了一场国风跨年晚会，消息很快成为网上的热门话题。这场名为“花开天下”的晚会将于12月31日晚上8点在成都举行。首批公布的嘉宾包括银临、司南、叶里等知名国风歌手，粉丝们因此调侃“半个国风圈”都来了。官宣说这只是首批嘉宾，所以之后可能还会有更多人加入。",
-      "why_zh": "跨年晚会阵容每年都是微博热搜常客，国风音乐也越来越受欢迎。“talking point（热门话题）”“batch（一批）”在日常聊天和工作中都很好用。",
+      "category": "world",
+      "title_en": "Festival study finds mosquitoes are more attracted to beer drinkers",
+      "title_zh": "音乐节研究：喝啤酒的人更招蚊子，常涂防晒的人反而少",
+      "search_zh": "蚊子 喜欢 喝啤酒的人 音乐节 研究 荷兰 Lowlands 拉德堡德大学 防晒霜 同床 PLOS",
+      "summary_en": "Scientists who tested festivalgoers in the Netherlands have found that people who had recently drunk beer were more attractive to mosquitoes. A team from Radboud University Medical Center set up a pop-up laboratory at the 2023 Lowlands music festival, and their results have now been published in the journal PLOS Neglected Tropical Diseases. Mosquitoes were also more drawn to people who had shared a bed the night before, while people who regularly used sunscreen attracted fewer of them. Because measured blood alcohol levels made no clear difference, the researchers suggest the effect may be specific to beer, though the exact reason is still unclear.",
+      "summary_zh": "科学家在荷兰对音乐节观众做了测试，发现最近喝过啤酒的人更招蚊子。来自拉德堡德大学医学中心（Radboud University Medical Center）的团队在2023年的Lowlands音乐节上搭建了一个临时实验室，研究结果现在已发表在《PLOS被忽视热带病》期刊上。前一晚和别人同睡一张床的人也更招蚊子，而经常涂防晒霜的人吸引的蚊子更少。由于测出来的血液酒精浓度并没有明显影响，研究人员认为这种效果可能和啤酒本身有关，不过具体原因还不清楚。",
+      "why_zh": "澳洲夏天正是蚊子多、音乐节多的季节，这个研究有趣又实用。“pop-up（临时的，快闪的）”在营销里很常用，“specific to（特有的，专属于）”能帮你更准确地表达。",
       "image": "",
       "image_credit": "",
-      "source": "Sina Entertainment; Sina News; Weibo",
-      "url": "https://k.sina.cn/article_7879776356_1d5abd86406801b7b7.html",
+      "source": "ABC News; NPR; Euronews; National Geographic; Irish Examiner; PLOS Neglected Tropical Diseases",
+      "url": "https://www.abc.net.au/news/science/2026-12-11/mosquitoes-beer-festival-party/107255058",
       "vocab": [
         {
-          "word": "talking point",
-          "phonetic": "/ˈtɔːkɪŋ pɔɪnt/",
-          "pos": "n.",
-          "zh": "热门话题，谈论的焦点",
-          "example": "Sichuan Satellite TV has officially announced a guofeng, or Chinese traditional-style, New Year's Eve show, and the news quickly became a talking point online."
+          "word": "pop-up",
+          "phonetic": "/ˈpɒp ʌp/",
+          "pos": "adj.",
+          "zh": "临时搭建的，快闪的",
+          "example": "A team from Radboud University Medical Center set up a pop-up laboratory at the 2023 Lowlands music festival, and their results have now been published in the journal PLOS Neglected Tropical Diseases."
         },
         {
-          "word": "batch",
-          "phonetic": "/bætʃ/",
-          "pos": "n.",
-          "zh": "一批",
-          "example": "The announcement described this as the first batch of performers, so more names may still be added."
+          "word": "specific to",
+          "phonetic": "/spəˈsɪfɪk tuː/",
+          "pos": "phr.",
+          "zh": "特有的，只和……有关的",
+          "example": "Because measured blood alcohol levels made no clear difference, the researchers suggest the effect may be specific to beer, though the exact reason is still unclear."
         }
-      ]
+      ],
+      "explain": {
+        "one_liner": "科学家在音乐节上做实验：喝啤酒的人更招蚊子，常涂防晒的人反而更少被盯上。",
+        "facts": [
+          {
+            "icon": "🔬",
+            "name": "拉德堡德大学医学中心",
+            "text": "荷兰的研究团队，做了这项研究。"
+          },
+          {
+            "icon": "🎶",
+            "name": "Lowlands音乐节",
+            "text": "2023年在荷兰举办，团队在现场搭了临时实验室。"
+          },
+          {
+            "icon": "🍺",
+            "name": "啤酒",
+            "text": "最近喝过啤酒的人更招蚊子。"
+          },
+          {
+            "icon": "🛏️",
+            "name": "同床",
+            "text": "前一晚和别人同睡一张床的人也更招蚊子。"
+          },
+          {
+            "icon": "🧴",
+            "name": "防晒霜",
+            "text": "经常涂防晒霜的人吸引的蚊子更少。"
+          },
+          {
+            "icon": "📄",
+            "name": "期刊发表",
+            "text": "结果发表在《PLOS被忽视热带病》期刊上。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "喝啤酒",
+            "b": "蚊子",
+            "type": "cause",
+            "label": "更容易吸引蚊子"
+          },
+          {
+            "a": "经常涂防晒霜",
+            "b": "蚊子",
+            "type": "good",
+            "label": "吸引的蚊子更少"
+          },
+          {
+            "a": "血液酒精浓度",
+            "b": "蚊子的兴趣",
+            "type": "neutral",
+            "label": "没有明显影响"
+          }
+        ],
+        "points": [
+          "研究在2023年荷兰Lowlands音乐节现场进行。",
+          "最近喝过啤酒的人更招蚊子。",
+          "同床的人更招蚊子，常涂防晒的人更少。",
+          "酒精浓度没明显影响，原因可能和啤酒本身有关，但还不清楚。"
+        ],
+        "relevance": "澳洲夏天户外活动、音乐节和啤酒消费都很多。这种“有趣科学”很容易在社交媒体上传播，防晒、驱蚊、啤酒品牌都可以借这类话题做轻松的内容营销，但要注意不要夸大研究结论。",
+        "phrase": {
+          "en": "be drawn to",
+          "zh": "被……吸引"
+        }
+      }
     }
   ]
 }
