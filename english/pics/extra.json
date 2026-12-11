@@ -11137,5 +11137,214 @@
         ]
       }
     ]
+  },
+  {
+    "id": "festivals",
+    "added": "2026-12-12",
+    "name": "节日与庆祝",
+    "icon": "🎊",
+    "prompt": "这个怎么说？",
+    "items": [
+      {
+        "emoji": "🧨",
+        "w": "firecracker",
+        "ph": "/ˈfaɪəkrækə/",
+        "pos": "n.",
+        "zh": "鞭炮",
+        "ex": "Firecrackers are banned for the public in most of Australia.",
+        "tip": "fireworks 烟花；crackers 澳洲也指拉炮",
+        "accept": [
+          "firecracker",
+          "firecrackers",
+          "crackers"
+        ],
+        "near": [
+          "sparkler"
+        ]
+      },
+      {
+        "emoji": "🏮",
+        "w": "red lantern",
+        "ph": "/ˌred ˈlæntən/",
+        "pos": "n.",
+        "zh": "红灯笼",
+        "ex": "Red lanterns lined the street for Lunar New Year.",
+        "tip": "Lantern Festival 元宵节",
+        "accept": [
+          "red lantern",
+          "lantern",
+          "lanterns"
+        ],
+        "near": [
+          "wind chime"
+        ]
+      },
+      {
+        "emoji": "🐉",
+        "w": "dragon dance",
+        "ph": "/ˈdræɡən dɑːns/",
+        "pos": "n.",
+        "zh": "舞龙",
+        "ex": "We watched the dragon dance in Chinatown.",
+        "tip": "lion dance 舞狮",
+        "accept": [
+          "dragon dance",
+          "lion dance",
+          "dragon"
+        ],
+        "near": [
+          "Year of the Horse"
+        ]
+      },
+      {
+        "emoji": "🎇",
+        "w": "sparkler",
+        "ph": "/ˈspɑːklə/",
+        "pos": "n.",
+        "zh": "仙女棒，手持烟花",
+        "ex": "The kids waved sparklers at midnight.",
+        "tip": "sparkle 闪耀",
+        "accept": [
+          "sparkler",
+          "sparklers"
+        ],
+        "near": [
+          "firecracker"
+        ]
+      },
+      {
+        "emoji": "🎐",
+        "w": "wind chime",
+        "ph": "/ˈwɪnd tʃaɪm/",
+        "pos": "n.",
+        "zh": "风铃",
+        "ex": "The wind chime tinkles every time there's a breeze.",
+        "tip": "chime 也指钟声",
+        "accept": [
+          "wind chime",
+          "wind chimes",
+          "chimes"
+        ],
+        "near": [
+          "red lantern"
+        ]
+      },
+      {
+        "emoji": "🪔",
+        "w": "Diwali",
+        "ph": "/dɪˈwɑːli/",
+        "pos": "n.",
+        "zh": "排灯节（印度节日）",
+        "ex": "Our Indian colleagues brought sweets for Diwali.",
+        "tip": "Festival of Lights 光明节",
+        "accept": [
+          "Diwali",
+          "Deepavali",
+          "Festival of Lights"
+        ],
+        "near": [
+          "Hanukkah"
+        ]
+      },
+      {
+        "emoji": "🕎",
+        "w": "Hanukkah",
+        "ph": "/ˈhɑːnəkə/",
+        "pos": "n.",
+        "zh": "光明节（犹太节日）",
+        "ex": "Happy Hanukkah to everyone celebrating!",
+        "tip": "menorah 烛台；也拼 Chanukah",
+        "accept": [
+          "Hanukkah",
+          "Chanukah",
+          "menorah"
+        ],
+        "near": [
+          "Diwali"
+        ]
+      },
+      {
+        "emoji": "🔟",
+        "w": "countdown",
+        "ph": "/ˈkaʊntdaʊn/",
+        "pos": "n.",
+        "zh": "倒计时",
+        "ex": "The New Year's Eve countdown starts at 11:59.",
+        "tip": "count down 动词",
+        "accept": [
+          "countdown",
+          "count down"
+        ],
+        "near": [
+          "New Year's resolution"
+        ]
+      },
+      {
+        "emoji": "📜",
+        "w": "New Year's resolution",
+        "ph": "/ˌnjuː jɪəz rezəˈluːʃn/",
+        "pos": "n.",
+        "zh": "新年计划",
+        "ex": "My New Year's resolution is to read more.",
+        "tip": "make a resolution 下决心",
+        "accept": [
+          "New Year's resolution",
+          "resolution",
+          "resolutions"
+        ],
+        "near": [
+          "countdown"
+        ]
+      },
+      {
+        "emoji": "🐴",
+        "w": "Year of the Horse",
+        "ph": "/ˌjɪər əv ðə ˈhɔːs/",
+        "pos": "n.",
+        "zh": "马年",
+        "ex": "2026 is the Year of the Horse.",
+        "tip": "zodiac sign 生肖/星座",
+        "accept": [
+          "Year of the Horse",
+          "horse year",
+          "zodiac"
+        ],
+        "near": [
+          "dragon dance"
+        ]
+      },
+      {
+        "emoji": "💃",
+        "w": "dance the night away",
+        "ph": "/ˌdɑːns ðə naɪt əˈweɪ/",
+        "pos": "phr.",
+        "zh": "跳舞到天亮",
+        "ex": "We danced the night away at the NYE party.",
+        "tip": "NYE = New Year's Eve",
+        "accept": [
+          "dance the night away",
+          "dance all night"
+        ],
+        "near": [
+          "sparkler"
+        ]
+      },
+      {
+        "emoji": "🎑",
+        "w": "Mid-Autumn Festival",
+        "ph": "/ˌmɪd ˈɔːtəm ˌfestɪvl/",
+        "pos": "n.",
+        "zh": "中秋节",
+        "ex": "We had a hotpot for Mid-Autumn Festival.",
+        "tip": "也叫 Moon Festival",
+        "accept": [
+          "Mid-Autumn Festival",
+          "Moon Festival"
+        ],
+        "near": [
+          "red lantern"
+        ]
+      }
+    ]
   }
 ]
