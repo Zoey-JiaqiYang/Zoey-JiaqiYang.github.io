@@ -11346,5 +11346,204 @@
         ]
       }
     ]
+  },
+  {
+    "id": "animal-sounds",
+    "added": "2026-12-13",
+    "name": "拟声词",
+    "icon": "🔊",
+    "prompt": "这个声音怎么说？",
+    "items": [
+      {
+        "emoji": "🐓",
+        "w": "crow",
+        "ph": "/krəʊ/",
+        "pos": "v.",
+        "zh": "（公鸡）打鸣",
+        "ex": "The rooster crows at 5am every day.",
+        "tip": "crow 也指乌鸦；crow about sth 吹嘘",
+        "accept": [
+          "crow",
+          "cock-a-doodle-doo"
+        ],
+        "near": [
+          "cheep"
+        ]
+      },
+      {
+        "emoji": "🐄",
+        "w": "moo",
+        "ph": "/muː/",
+        "pos": "v./n.",
+        "zh": "（牛）哞哞叫",
+        "ex": "The cows were mooing in the paddock.",
+        "tip": "paddock 澳洲指围起来的草场",
+        "accept": [
+          "moo"
+        ],
+        "near": [
+          "neigh"
+        ]
+      },
+      {
+        "emoji": "🦆",
+        "w": "quack",
+        "ph": "/kwæk/",
+        "pos": "v./n.",
+        "zh": "（鸭）嘎嘎叫；庸医",
+        "ex": "The ducks quacked for bread.",
+        "tip": "quack 俚语也指“江湖医生”",
+        "accept": [
+          "quack"
+        ],
+        "near": [
+          "caw"
+        ]
+      },
+      {
+        "emoji": "🐯",
+        "w": "roar",
+        "ph": "/rɔː/",
+        "pos": "v./n.",
+        "zh": "吼叫",
+        "ex": "The crowd roared when the goal went in.",
+        "tip": "roaring success = 巨大成功",
+        "accept": [
+          "roar",
+          "roaring"
+        ],
+        "near": [
+          "screech"
+        ]
+      },
+      {
+        "emoji": "🐖",
+        "w": "oink",
+        "ph": "/ɔɪŋk/",
+        "pos": "v./n.",
+        "zh": "（猪）哼哼",
+        "ex": "Kids love making the pig go \"oink oink\".",
+        "tip": "grunt 也可形容猪叫",
+        "accept": [
+          "oink",
+          "grunt"
+        ],
+        "near": [
+          "moo"
+        ]
+      },
+      {
+        "emoji": "🐎",
+        "w": "neigh",
+        "ph": "/neɪ/",
+        "pos": "v./n.",
+        "zh": "（马）嘶鸣",
+        "ex": "We heard the horses neigh in the stables.",
+        "tip": "gh 不发音，读音同 nay",
+        "accept": [
+          "neigh",
+          "whinny"
+        ],
+        "near": [
+          "hee-haw"
+        ]
+      },
+      {
+        "emoji": "🫏",
+        "w": "hee-haw",
+        "ph": "/ˈhiː hɔː/",
+        "pos": "n.",
+        "zh": "（驴）叫声",
+        "ex": "The donkey let out a loud hee-haw.",
+        "tip": "bray 是驴叫的动词",
+        "accept": [
+          "hee-haw",
+          "bray"
+        ],
+        "near": [
+          "neigh"
+        ]
+      },
+      {
+        "emoji": "🐦‍⬛",
+        "w": "caw",
+        "ph": "/kɔː/",
+        "pos": "v./n.",
+        "zh": "（乌鸦）呱呱叫",
+        "ex": "The crows won't stop cawing outside my window.",
+        "tip": "澳洲 crow 叫声很响",
+        "accept": [
+          "caw"
+        ],
+        "near": [
+          "quack"
+        ]
+      },
+      {
+        "emoji": "🐥",
+        "w": "cheep",
+        "ph": "/tʃiːp/",
+        "pos": "v./n.",
+        "zh": "（小鸡）叽叽叫",
+        "ex": "The chicks cheeped in the box.",
+        "tip": "别和 cheap（便宜）搞混，读音一样",
+        "accept": [
+          "cheep",
+          "chirp",
+          "tweet"
+        ],
+        "near": [
+          "crow"
+        ]
+      },
+      {
+        "emoji": "🦃",
+        "w": "gobble",
+        "ph": "/ˈɡɒbl/",
+        "pos": "v.",
+        "zh": "（火鸡）咯咯叫；狼吞虎咽",
+        "ex": "He gobbled his lunch in five minutes.",
+        "tip": "gobble up 狼吞虎咽",
+        "accept": [
+          "gobble",
+          "gobble up"
+        ],
+        "near": [
+          "oink"
+        ]
+      },
+      {
+        "emoji": "🦅",
+        "w": "screech",
+        "ph": "/skriːtʃ/",
+        "pos": "v./n.",
+        "zh": "尖叫，刺耳声",
+        "ex": "The car screeched to a halt.",
+        "tip": "screech 刹车声、鸟尖叫都可以",
+        "accept": [
+          "screech",
+          "shriek"
+        ],
+        "near": [
+          "roar"
+        ]
+      },
+      {
+        "emoji": "🐿️",
+        "w": "chatter",
+        "ph": "/ˈtʃætə/",
+        "pos": "v./n.",
+        "zh": "叽叽喳喳；闲聊",
+        "ex": "There was a lot of chatter about the new boss.",
+        "tip": "office chatter 办公室闲聊",
+        "accept": [
+          "chatter",
+          "chit-chat"
+        ],
+        "near": [
+          "cheep"
+        ]
+      }
+    ]
   }
 ]
