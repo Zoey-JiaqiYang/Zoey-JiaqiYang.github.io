@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T01:55:11+11:00",
+  "items": [
+    {
+      "category": "australia",
+      "title_en": "Australians forecast to spend more than $12 billion on Christmas gifts",
+      "title_zh": "澳洲人今年圣诞礼物预计花费超120亿澳元，人均约810澳元",
+      "search_zh": "澳大利亚 圣诞礼物 消费预测 120亿澳元 人均810澳元 澳大利亚零售委员会 Roy Morgan 服装鞋子睡衣",
+      "summary_en": "Australians are expected to spend more than $12 billion on Christmas presents this year, according to a forecast by the Australian Retail Council (ARC) and Roy Morgan. The average shopper is tipped to spend about $810 on gifts, which is $53 more than last year. Almost one in five shoppers (19 per cent) plan to give clothes, shoes or sleepwear, while small, inexpensive gifts are the next most popular choice. ARC chief executive Chris Rodwell said that, even so, households are watching their budgets closely this Christmas.",
+      "summary_zh": "根据澳大利亚零售委员会（ARC）和Roy Morgan的预测，澳洲人今年预计将在圣诞礼物上花费超过120亿澳元。平均每位购物者预计在礼物上花大约810澳元，比去年多53澳元。将近五分之一的购物者（19%）打算送衣服、鞋子或睡衣，其次最受欢迎的是小巧又便宜的礼物。ARC首席执行官Chris Rodwell表示，尽管如此，今年圣诞各个家庭还是在仔细盯着自己的预算。",
+      "why_zh": "圣诞购物季是澳洲零售和营销最重要的时段，这组数字能帮你了解消费者的心态。“tipped（被预计）”是澳洲新闻里很常见的说法，“inexpensive（不贵的）”比 cheap 听起来更礼貌、更专业。",
+      "image": "",
+      "image_credit": "",
+      "source": "Yahoo News Australia; news.com.au network; Wise Voter; Retail Beauty",
+      "url": "https://au.news.yahoo.com/surprising-gifts-aussies-buying-xmas-000801036.html",
+      "vocab": [
+        {
+          "word": "tipped",
+          "phonetic": "/tɪpt/",
+          "pos": "adj.",
+          "zh": "被预计（会……），被看好",
+          "example": "The average shopper is tipped to spend about $810 on gifts, which is $53 more than last year."
+        },
+        {
+          "word": "inexpensive",
+          "phonetic": "/ˌɪnɪkˈspensɪv/",
+          "pos": "adj.",
+          "zh": "不贵的，价格实惠的",
+          "example": "Almost one in five shoppers (19 per cent) plan to give clothes, shoes or sleepwear, while small, inexpensive gifts are the next most popular choice."
+        }
+      ],
+      "explain": {
+        "one_liner": "今年圣诞澳洲人礼物总花费预计超过120亿澳元，人均比去年多一点，但大家还是很看紧钱包。",
+        "facts": [
+          {
+            "icon": "🎁",
+            "name": "总花费",
+            "text": "预计澳洲人今年在圣诞礼物上花超过120亿澳元。"
+          },
+          {
+            "icon": "🧾",
+            "name": "人均约810澳元",
+            "text": "平均每位购物者花约810澳元，比去年多53澳元。"
+          },
+          {
+            "icon": "👕",
+            "name": "最受欢迎",
+            "text": "19%的人打算送衣服、鞋子或睡衣，其次是小巧便宜的礼物。"
+          },
+          {
+            "icon": "🏪",
+            "name": "澳大利亚零售委员会（ARC）",
+            "text": "和调研公司Roy Morgan一起做了这份预测。"
+          },
+          {
+            "icon": "🗣️",
+            "name": "Chris Rodwell",
+            "text": "ARC首席执行官，他说家庭还是在仔细盯着预算。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "ARC",
+            "b": "Roy Morgan",
+            "type": "good",
+            "label": "合作发布圣诞消费预测"
+          },
+          {
+            "a": "购物者",
+            "b": "礼物花费",
+            "type": "neutral",
+            "label": "人均比去年多53澳元"
+          },
+          {
+            "a": "看紧预算",
+            "b": "小巧便宜的礼物",
+            "type": "cause",
+            "label": "实惠礼物很受欢迎"
+          }
+        ],
+        "points": [
+          "今年澳洲人圣诞礼物总花费预计超过120亿澳元。",
+          "人均约810澳元，比去年多53澳元。",
+          "衣服、鞋子、睡衣最受欢迎，其次是小巧便宜的礼物。",
+          "零售委员会负责人说，家庭依然很注意预算。"
+        ],
+        "relevance": "这类预测是零售品牌做圣诞营销的重要参考：大家愿意花钱，但更精打细算。做营销的你可以多突出“实用”“性价比”“小而精致”，比如服装、睡衣、平价小礼物的组合推荐，会更贴近澳洲消费者现在的心态。",
+        "phrase": {
+          "en": "watch your budget closely",
+          "zh": "仔细盯着预算，精打细算"
+        }
+      }
+    },
+    {
+      "category": "markets",
+      "title_en": "OpenAI pushes back the reveal of its first hardware device to 2027",
+      "title_zh": "OpenAI首款硬件设备推迟亮相：今年不发布了，改到2027年",
+      "search_zh": "OpenAI 硬件设备 推迟 2027年 Jony Ive 乔尼·艾夫 Fortune 财富杂志 ChatGPT",
+      "summary_en": "OpenAI, the company behind ChatGPT, will not reveal its first consumer hardware device in 2026 as it had planned, according to a report by Fortune. The company confirmed the change, which means the public's first look at the device has been pushed back to 2027. The gadget is being designed with the help of former Apple designer Jony Ive, and it has attracted a lot of curiosity in the tech world. OpenAI did not explain the reason for the delay and has kept most details about the product secret.",
+      "summary_zh": "据《财富》（Fortune）杂志报道，ChatGPT背后的公司OpenAI不会像原计划那样在2026年发布它的第一款消费级硬件设备。公司已经确认了这一变化，这意味着公众第一次看到这款设备的时间被推迟到了2027年。这款小设备是在前苹果设计师乔尼·艾夫（Jony Ive）的参与下设计的，在科技圈引起了很多好奇。OpenAI没有解释推迟的原因，关于这款产品的大部分细节也仍然保密。",
+      "why_zh": "大公司的新品发布时间表，常常牵动整个科技和营销圈的关注。“push back（推迟）”是职场里谈项目时间的高频说法，“curiosity（好奇心）”也是营销里“制造悬念”的关键词。",
+      "image": "",
+      "image_credit": "",
+      "source": "Fortune (via Reuters/Investing.com); Global Banking & Finance Review; MLQ.ai; Digital Today",
+      "url": "https://www.investing.com/news/stock-market-news/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune-reports-5083120",
+      "vocab": [
+        {
+          "word": "pushed back",
+          "phonetic": "/pʊʃt bæk/",
+          "pos": "phr. v.",
+          "zh": "推迟，延后",
+          "example": "The company confirmed the change, which means the public's first look at the device has been pushed back to 2027."
+        },
+        {
+          "word": "curiosity",
+          "phonetic": "/ˌkjʊəriˈɒsəti/",
+          "pos": "n.",
+          "zh": "好奇心，好奇",
+          "example": "The gadget is being designed with the help of former Apple designer Jony Ive, and it has attracted a lot of curiosity in the tech world."
+        }
+      ],
+      "explain": {
+        "one_liner": "OpenAI原本打算今年让大家看到它的第一款硬件，现在改到2027年才亮相。",
+        "facts": [
+          {
+            "icon": "🤖",
+            "name": "OpenAI",
+            "text": "开发ChatGPT的公司，正在做第一款消费级硬件设备。"
+          },
+          {
+            "icon": "📰",
+            "name": "Fortune（《财富》）",
+            "text": "最先报道这次推迟的媒体，OpenAI已经确认。"
+          },
+          {
+            "icon": "📅",
+            "name": "2027年",
+            "text": "公众第一次看到这款设备的时间被推迟到2027年。"
+          },
+          {
+            "icon": "✏️",
+            "name": "乔尼·艾夫（Jony Ive）",
+            "text": "前苹果设计师，参与设计这款设备。"
+          },
+          {
+            "icon": "🤐",
+            "name": "原因和细节",
+            "text": "OpenAI没有解释原因，产品大部分细节仍然保密。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "OpenAI",
+            "b": "乔尼·艾夫",
+            "type": "good",
+            "label": "合作设计硬件设备"
+          },
+          {
+            "a": "Fortune",
+            "b": "OpenAI",
+            "type": "neutral",
+            "label": "报道推迟，公司确认"
+          },
+          {
+            "a": "推迟亮相",
+            "b": "2027年",
+            "type": "cause",
+            "label": "公众要再等一等才能看到"
+          }
+        ],
+        "points": [
+          "OpenAI不会在2026年发布第一款硬件设备了。",
+          "公司确认，公众第一次看到它要等到2027年。",
+          "这款设备由前苹果设计师乔尼·艾夫参与设计，很受关注。",
+          "OpenAI没说推迟原因，产品细节也大多保密。"
+        ],
+        "relevance": "新品“先保密、再揭晓”本身就是一种营销手法，能持续制造好奇和讨论。做营销的你可以留意：发布时间改变时，品牌怎样沟通才能保住期待感；未来这类AI硬件进入澳洲市场，也可能改变消费者获取信息和购物的方式。",
+        "phrase": {
+          "en": "push back a launch",
+          "zh": "推迟发布"
+        }
+      }
+    },
+    {
+      "category": "entertainment",
+      "title_en": "Huo Qishan and actress Na Ran marry in Hong Kong",
+      "title_zh": "霍启山娜然香港大婚：霍家大宅中西合璧，婚纱照刷屏",
+      "search_zh": "霍启山 娜然 婚礼 霍家大宅 中西合璧 君悦酒店 霍启刚 郭晶晶 婚纱照",
+      "summary_en": "Huo Qishan, the younger brother of Huo Qigang, the husband of Olympic diving champion Guo Jingjing, married actress Na Ran in Hong Kong on December 12, 2026. The ceremony was held at the Huo family home and mixed Chinese and Western traditions, with more than 100 relatives and friends attending. Later that day, the couple held a private reception at the Grand Hyatt Hong Kong, where they did not give interviews to the media. Wedding photos showing the couple in both Chinese-style and Western-style outfits were released and quickly became a hot topic on Chinese social media.",
+      "summary_zh": "霍启山是霍启刚的弟弟，而霍启刚是奥运跳水冠军郭晶晶的丈夫；2026年12月12日，霍启山在香港与女演员娜然结婚。婚礼仪式在霍家大宅举行，融合了中式和西式传统，有一百多位亲友到场。当天晚些时候，这对新人在香港君悦酒店举办了私人酒会，没有接受媒体采访。两人身穿中式和西式礼服的婚纱照公布后，很快成了中国社交媒体上的热门话题。",
+      "why_zh": "豪门婚礼是微博上的超级热点，也是聊天时的轻松话题。“reception（婚宴、酒会）”和“outfits（整套服装）”都是参加澳洲婚礼、派对时很实用的词。",
+      "image": "",
+      "image_credit": "",
+      "source": "Sina News; Sing Tao Daily; China.com; ifeng; Wenxuecity",
+      "url": "https://news.sina.com.cn/zx/2026-12-12/doc-inkcwrcz2782338.shtml",
+      "vocab": [
+        {
+          "word": "reception",
+          "phonetic": "/rɪˈsepʃn/",
+          "pos": "n.",
+          "zh": "（婚礼后的）宴会，招待会",
+          "example": "Later that day, the couple held a private reception at the Grand Hyatt Hong Kong, where they did not give interviews to the media."
+        },
+        {
+          "word": "outfits",
+          "phonetic": "/ˈaʊtfɪts/",
+          "pos": "n.",
+          "zh": "（一套）服装，装束",
+          "example": "Wedding photos showing the couple in both Chinese-style and Western-style outfits were released and quickly became a hot topic on Chinese social media."
+        }
+      ]
+    }
+  ]
+}
