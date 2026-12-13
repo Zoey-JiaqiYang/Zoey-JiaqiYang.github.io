@@ -11545,5 +11545,212 @@
         ]
       }
     ]
+  },
+  {
+    "id": "retro-tech",
+    "added": "2026-12-14",
+    "name": "复古科技",
+    "icon": "📼",
+    "prompt": "这个叫什么？",
+    "items": [
+      {
+        "emoji": "☎️",
+        "w": "landline",
+        "ph": "/ˈlændlaɪn/",
+        "pos": "n.",
+        "zh": "座机",
+        "ex": "Hardly anyone under 40 has a landline now.",
+        "tip": "mobile 手机（澳洲说法），美国说 cell phone",
+        "accept": [
+          "landline",
+          "home phone",
+          "telephone"
+        ],
+        "near": [
+          "pager"
+        ]
+      },
+      {
+        "emoji": "📠",
+        "w": "fax machine",
+        "ph": "/ˈfæks məˌʃiːn/",
+        "pos": "n.",
+        "zh": "传真机",
+        "ex": "Some doctors' offices still use a fax machine.",
+        "tip": "fax 也可作动词：fax it over",
+        "accept": [
+          "fax machine",
+          "fax"
+        ],
+        "near": [
+          "landline"
+        ]
+      },
+      {
+        "emoji": "📀",
+        "w": "DVD",
+        "ph": "/ˌdiː viː ˈdiː/",
+        "pos": "n.",
+        "zh": "DVD 光盘",
+        "ex": "We used to rent DVDs every Friday night.",
+        "tip": "streaming 取代了 DVD",
+        "accept": [
+          "DVD",
+          "DVDs",
+          "disc"
+        ],
+        "near": [
+          "VHS"
+        ]
+      },
+      {
+        "emoji": "📼",
+        "w": "VHS",
+        "ph": "/ˌviː eɪtʃ ˈes/",
+        "pos": "n.",
+        "zh": "录像带",
+        "ex": "Mum still has our home videos on VHS.",
+        "tip": "videotape / video cassette",
+        "accept": [
+          "VHS",
+          "videotape",
+          "video tape",
+          "cassette"
+        ],
+        "near": [
+          "DVD"
+        ]
+      },
+      {
+        "emoji": "🎞️",
+        "w": "film reel",
+        "ph": "/ˈfɪlm riːl/",
+        "pos": "n.",
+        "zh": "胶片卷",
+        "ex": "The old film reels were digitised by the archive.",
+        "tip": "highlight reel 精彩集锦",
+        "accept": [
+          "film reel",
+          "reel",
+          "film"
+        ],
+        "near": [
+          "projector"
+        ]
+      },
+      {
+        "emoji": "📽️",
+        "w": "projector",
+        "ph": "/prəˈdʒektə/",
+        "pos": "n.",
+        "zh": "投影仪",
+        "ex": "Can you plug your laptop into the projector?",
+        "tip": "会议室常用；project 投射",
+        "accept": [
+          "projector",
+          "film projector"
+        ],
+        "near": [
+          "film reel"
+        ]
+      },
+      {
+        "emoji": "📟",
+        "w": "pager",
+        "ph": "/ˈpeɪdʒə/",
+        "pos": "n.",
+        "zh": "寻呼机，BP机",
+        "ex": "Doctors on call used to carry pagers.",
+        "tip": "beeper 美式说法",
+        "accept": [
+          "pager",
+          "beeper"
+        ],
+        "near": [
+          "landline"
+        ]
+      },
+      {
+        "emoji": "🕹️",
+        "w": "joystick",
+        "ph": "/ˈdʒɔɪstɪk/",
+        "pos": "n.",
+        "zh": "游戏摇杆",
+        "ex": "Retro arcade games use a joystick.",
+        "tip": "controller 游戏手柄",
+        "accept": [
+          "joystick",
+          "controller"
+        ],
+        "near": [
+          "dial"
+        ]
+      },
+      {
+        "emoji": "🎥",
+        "w": "camcorder",
+        "ph": "/ˈkæmkɔːdə/",
+        "pos": "n.",
+        "zh": "手持摄像机",
+        "ex": "Dad filmed every birthday on his camcorder.",
+        "tip": "= camera + recorder",
+        "accept": [
+          "camcorder",
+          "video camera"
+        ],
+        "near": [
+          "projector"
+        ]
+      },
+      {
+        "emoji": "📡",
+        "w": "satellite dish",
+        "ph": "/ˈsætəlaɪt dɪʃ/",
+        "pos": "n.",
+        "zh": "卫星天线锅",
+        "ex": "There's a satellite dish on the farmhouse roof.",
+        "tip": "Foxtel 早期用卫星锅收看",
+        "accept": [
+          "satellite dish",
+          "dish",
+          "antenna"
+        ],
+        "near": [
+          "joystick"
+        ]
+      },
+      {
+        "emoji": "🎛️",
+        "w": "dial",
+        "ph": "/ˈdaɪəl/",
+        "pos": "n./v.",
+        "zh": "旋钮；拨号",
+        "ex": "Turn the dial to adjust the volume.",
+        "tip": "dial a number 拨号；dial up/down 调高/调低",
+        "accept": [
+          "dial",
+          "knob"
+        ],
+        "near": [
+          "joystick"
+        ]
+      },
+      {
+        "emoji": "🖲️",
+        "w": "trackball",
+        "ph": "/ˈtrækbɔːl/",
+        "pos": "n.",
+        "zh": "轨迹球",
+        "ex": "Old laptops had a trackball instead of a touchpad.",
+        "tip": "touchpad / trackpad 触控板",
+        "accept": [
+          "trackball",
+          "track ball"
+        ],
+        "near": [
+          "dial"
+        ]
+      }
+    ]
   }
 ]
