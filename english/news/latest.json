@@ -1,215 +1,282 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T01:55:11+11:00",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T01:57:28+11:00",
   "items": [
     {
-      "category": "australia",
-      "title_en": "Australians forecast to spend more than $12 billion on Christmas gifts",
-      "title_zh": "澳洲人今年圣诞礼物预计花费超120亿澳元，人均约810澳元",
-      "search_zh": "澳大利亚 圣诞礼物 消费预测 120亿澳元 人均810澳元 澳大利亚零售委员会 Roy Morgan 服装鞋子睡衣",
-      "summary_en": "Australians are expected to spend more than $12 billion on Christmas presents this year, according to a forecast by the Australian Retail Council (ARC) and Roy Morgan. The average shopper is tipped to spend about $810 on gifts, which is $53 more than last year. Almost one in five shoppers (19 per cent) plan to give clothes, shoes or sleepwear, while small, inexpensive gifts are the next most popular choice. ARC chief executive Chris Rodwell said that, even so, households are watching their budgets closely this Christmas.",
-      "summary_zh": "根据澳大利亚零售委员会（ARC）和Roy Morgan的预测，澳洲人今年预计将在圣诞礼物上花费超过120亿澳元。平均每位购物者预计在礼物上花大约810澳元，比去年多53澳元。将近五分之一的购物者（19%）打算送衣服、鞋子或睡衣，其次最受欢迎的是小巧又便宜的礼物。ARC首席执行官Chris Rodwell表示，尽管如此，今年圣诞各个家庭还是在仔细盯着自己的预算。",
-      "why_zh": "圣诞购物季是澳洲零售和营销最重要的时段，这组数字能帮你了解消费者的心态。“tipped（被预计）”是澳洲新闻里很常见的说法，“inexpensive（不贵的）”比 cheap 听起来更礼貌、更专业。",
+      "category": "china",
+      "title_en": "Strong earthquake hits Gansu, killing at least 60 people",
+      "title_zh": "甘肃白银市会宁县发生5.8级地震，至少60人遇难",
+      "search_zh": "甘肃 白银 会宁县 地震 5.8级 中国地震台网 美国地质调查局 5.4级 宁夏 救援 帐篷 火炉 棉大衣",
+      "summary_en": "A strong earthquake struck Huining county in Baiyin city, in China's northwestern Gansu province, at 5:13am local time on Monday, December 14, 2026. China's earthquake agency measured it at magnitude 5.8, while the US Geological Survey put it at 5.4. At least 60 people have died and more than 100 have been injured, including a few people in the neighbouring Ningxia region, and the toll may still rise. Rescuers are searching collapsed buildings in freezing temperatures, and authorities are sending winter tents, stoves and heavy coats to people in the area.",
+      "summary_zh": "2026年12月14日星期一当地时间凌晨5点13分，中国西北部甘肃省白银市会宁县发生强烈地震。中国的地震机构测定这次地震为5.8级，而美国地质调查局测定为5.4级。目前至少60人遇难、100多人受伤，其中包括邻近的宁夏地区的几个人，伤亡人数可能还会上升。救援人员正在严寒中搜寻倒塌的房屋，有关部门正在向当地群众运送冬季帐篷、火炉和厚棉大衣。",
+      "why_zh": "这是近期中国国内的重大新闻，了解它能帮你看懂新闻里描述自然灾害的常用英文。“struck（袭击、发生）”常用来说地震、风暴来袭，“freezing（极冷的、冰冻的）”在描述天气和救援环境时非常常见。",
       "image": "",
       "image_credit": "",
-      "source": "Yahoo News Australia; news.com.au network; Wise Voter; Retail Beauty",
-      "url": "https://au.news.yahoo.com/surprising-gifts-aussies-buying-xmas-000801036.html",
+      "source": "AP (via CBS News, Yahoo, KSN); Al Jazeera; IOL; Fox News; CBC",
+      "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/",
       "vocab": [
         {
-          "word": "tipped",
-          "phonetic": "/tɪpt/",
-          "pos": "adj.",
-          "zh": "被预计（会……），被看好",
-          "example": "The average shopper is tipped to spend about $810 on gifts, which is $53 more than last year."
+          "word": "struck",
+          "phonetic": "/strʌk/",
+          "pos": "v.",
+          "zh": "（灾害）袭击，突然发生（strike的过去式）",
+          "example": "A strong earthquake struck Huining county in Baiyin city, in China's northwestern Gansu province, at 5:13am local time on Monday, December 14, 2026."
         },
         {
-          "word": "inexpensive",
-          "phonetic": "/ˌɪnɪkˈspensɪv/",
+          "word": "freezing",
+          "phonetic": "/ˈfriːzɪŋ/",
           "pos": "adj.",
-          "zh": "不贵的，价格实惠的",
-          "example": "Almost one in five shoppers (19 per cent) plan to give clothes, shoes or sleepwear, while small, inexpensive gifts are the next most popular choice."
+          "zh": "极冷的，冰冻的",
+          "example": "Rescuers are searching collapsed buildings in freezing temperatures, and authorities are sending winter tents, stoves and heavy coats to people in the area."
         }
       ],
       "explain": {
-        "one_liner": "今年圣诞澳洲人礼物总花费预计超过120亿澳元，人均比去年多一点，但大家还是很看紧钱包。",
+        "one_liner": "甘肃会宁县清晨发生强烈地震，已有至少60人遇难，救援人员正在严寒中救人。",
         "facts": [
           {
-            "icon": "🎁",
-            "name": "总花费",
-            "text": "预计澳洲人今年在圣诞礼物上花超过120亿澳元。"
+            "icon": "📍",
+            "name": "甘肃省白银市会宁县",
+            "text": "震中所在地，甘肃位于中国西北部。"
           },
           {
-            "icon": "🧾",
-            "name": "人均约810澳元",
-            "text": "平均每位购物者花约810澳元，比去年多53澳元。"
+            "icon": "⏰",
+            "name": "发生时间",
+            "text": "2026年12月14日星期一，当地时间凌晨5点13分。"
           },
           {
-            "icon": "👕",
-            "name": "最受欢迎",
-            "text": "19%的人打算送衣服、鞋子或睡衣，其次是小巧便宜的礼物。"
+            "icon": "📏",
+            "name": "震级",
+            "text": "震级是表示地震大小的数字。中国地震机构测定为5.8级，美国地质调查局测定为5.4级。"
           },
           {
-            "icon": "🏪",
-            "name": "澳大利亚零售委员会（ARC）",
-            "text": "和调研公司Roy Morgan一起做了这份预测。"
+            "icon": "🕯️",
+            "name": "伤亡",
+            "text": "至少60人遇难、100多人受伤，邻近的宁夏也有几人，数字可能还会上升。"
           },
           {
-            "icon": "🗣️",
-            "name": "Chris Rodwell",
-            "text": "ARC首席执行官，他说家庭还是在仔细盯着预算。"
+            "icon": "❄️",
+            "name": "严寒中救援",
+            "text": "天气很冷，救援人员在倒塌的房屋中搜寻，冬天让救援和受灾群众的生活都更困难。"
+          },
+          {
+            "icon": "⛺",
+            "name": "救灾物资",
+            "text": "有关部门运送冬季帐篷、火炉和厚棉大衣。"
           }
         ],
         "relations": [
           {
-            "a": "ARC",
-            "b": "Roy Morgan",
-            "type": "good",
-            "label": "合作发布圣诞消费预测"
+            "a": "地震",
+            "b": "会宁县",
+            "type": "bad",
+            "label": "造成房屋倒塌和人员伤亡"
           },
           {
-            "a": "购物者",
-            "b": "礼物花费",
-            "type": "neutral",
-            "label": "人均比去年多53澳元"
-          },
-          {
-            "a": "看紧预算",
-            "b": "小巧便宜的礼物",
+            "a": "严寒天气",
+            "b": "救援工作",
             "type": "cause",
-            "label": "实惠礼物很受欢迎"
+            "label": "让救援更困难"
+          },
+          {
+            "a": "有关部门",
+            "b": "受灾群众",
+            "type": "good",
+            "label": "送去帐篷、火炉和棉大衣"
+          },
+          {
+            "a": "中国地震机构",
+            "b": "美国地质调查局",
+            "type": "neutral",
+            "label": "测出的震级不同：5.8级和5.4级"
           }
         ],
         "points": [
-          "今年澳洲人圣诞礼物总花费预计超过120亿澳元。",
-          "人均约810澳元，比去年多53澳元。",
-          "衣服、鞋子、睡衣最受欢迎，其次是小巧便宜的礼物。",
-          "零售委员会负责人说，家庭依然很注意预算。"
+          "12月14日清晨，甘肃白银市会宁县发生强烈地震。",
+          "中国地震机构测定为5.8级，美国地质调查局测定为5.4级。",
+          "至少60人遇难、100多人受伤，包括邻近宁夏的几个人。",
+          "救援在严寒中进行，帐篷、火炉和棉大衣正在送往灾区。"
         ],
-        "relevance": "这类预测是零售品牌做圣诞营销的重要参考：大家愿意花钱，但更精打细算。做营销的你可以多突出“实用”“性价比”“小而精致”，比如服装、睡衣、平价小礼物的组合推荐，会更贴近澳洲消费者现在的心态。",
+        "relevance": "发生重大灾害时，品牌的沟通要格外谨慎。做营销的你要留意：面向华人社区的社交媒体内容，在这段时间最好暂停太欢乐的促销或玩笑式文案，语气保持克制和关怀；如果品牌参与捐助，也应低调、真诚，不要借灾害做宣传。",
         "phrase": {
-          "en": "watch your budget closely",
-          "zh": "仔细盯着预算，精打细算"
+          "en": "the toll may still rise",
+          "zh": "伤亡人数可能还会上升"
+        }
+      }
+    },
+    {
+      "category": "australia",
+      "title_en": "Sea fog surprises Sydney beachgoers during the heatwave",
+      "title_zh": "热浪中的怪景：海雾突然涌上悉尼海滩，游客吃了一惊",
+      "search_zh": "悉尼 海雾 海滩 热浪 周日下午 暖湿空气 冷海水",
+      "summary_en": "An eerie sea fog rolled onto Sydney's beaches on Sunday afternoon, catching many beachgoers by surprise in the middle of a heatwave. Temperatures in the city climbed above 30 degrees, and it was even hotter in Sydney's western suburbs. Weather experts explained that the fog formed when warm, humid air moved over cooler ocean water near the coast. The unusual scene came as eastern Australia sweltered through its second severe heatwave in about two weeks.",
+      "summary_zh": "周日下午，一场有点诡异的海雾涌上了悉尼的海滩，正值热浪期间，许多去海滩的人都吃了一惊。当时市内气温升到30度以上，悉尼西区还要更热。天气专家解释说，这场雾是暖湿空气从靠近海岸的较冷海水上方经过时形成的。这一罕见景象出现时，澳大利亚东部正经历大约两周内的第二轮严重热浪。",
+      "why_zh": "天气是澳洲人最爱聊的话题，夏天的热浪和怪天气更是聊天开场白。“eerie（诡异的）”很适合形容奇怪的景象，“swelter（热得难受）”是澳洲新闻描述热浪的高频词。",
+      "image": "",
+      "image_credit": "",
+      "source": "The New Daily; Weatherzone; N Globe News; News Minimalist",
+      "url": "https://www.thenewdaily.com.au/news/weather/2026/12/14/heatwave-fog",
+      "vocab": [
+        {
+          "word": "eerie",
+          "phonetic": "/ˈɪəri/",
+          "pos": "adj.",
+          "zh": "诡异的，阴森怪异的",
+          "example": "An eerie sea fog rolled onto Sydney's beaches on Sunday afternoon, catching many beachgoers by surprise in the middle of a heatwave."
+        },
+        {
+          "word": "sweltered",
+          "phonetic": "/ˈsweltəd/",
+          "pos": "v.",
+          "zh": "（在高温中）热得难受，酷热难耐",
+          "example": "The unusual scene came as eastern Australia sweltered through its second severe heatwave in about two weeks."
+        }
+      ],
+      "explain": {
+        "one_liner": "大热天里，悉尼海滩突然被一层海雾盖住，原因是暖湿空气碰上了较冷的海水。",
+        "facts": [
+          {
+            "icon": "🌫️",
+            "name": "海雾",
+            "text": "周日下午涌上悉尼的海滩，让很多人吃了一惊。"
+          },
+          {
+            "icon": "🌡️",
+            "name": "气温",
+            "text": "市内超过30度，悉尼西区更热。"
+          },
+          {
+            "icon": "🌊",
+            "name": "成因",
+            "text": "暖湿空气经过靠近海岸的较冷海水上方，就形成了雾。"
+          },
+          {
+            "icon": "🔥",
+            "name": "热浪",
+            "text": "澳洲东部大约两周内经历第二轮严重热浪。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "暖湿空气",
+            "b": "较冷海水",
+            "type": "cause",
+            "label": "相遇后形成海雾"
+          },
+          {
+            "a": "海雾",
+            "b": "海滩游客",
+            "type": "neutral",
+            "label": "让大家吃了一惊"
+          },
+          {
+            "a": "热浪",
+            "b": "悉尼西区",
+            "type": "bad",
+            "label": "那里更热"
+          }
+        ],
+        "points": [
+          "周日下午，海雾突然涌上悉尼海滩。",
+          "当时气温超过30度，西区更热。",
+          "雾是暖湿空气遇到较冷海水形成的。",
+          "这是澳洲东部约两周内第二轮严重热浪。"
+        ],
+        "relevance": "热浪和怪天气会直接影响人们的出行和消费：大家可能更想去海边、买冷饮、开空调，也可能改成待在室内。做营销的你可以借天气话题做及时内容（比如“热浪必备清单”），但要注意语气轻松、提醒大家注意防暑安全。",
+        "phrase": {
+          "en": "catch someone by surprise",
+          "zh": "让某人措手不及、吃了一惊"
         }
       }
     },
     {
       "category": "markets",
-      "title_en": "OpenAI pushes back the reveal of its first hardware device to 2027",
-      "title_zh": "OpenAI首款硬件设备推迟亮相：今年不发布了，改到2027年",
-      "search_zh": "OpenAI 硬件设备 推迟 2027年 Jony Ive 乔尼·艾夫 Fortune 财富杂志 ChatGPT",
-      "summary_en": "OpenAI, the company behind ChatGPT, will not reveal its first consumer hardware device in 2026 as it had planned, according to a report by Fortune. The company confirmed the change, which means the public's first look at the device has been pushed back to 2027. The gadget is being designed with the help of former Apple designer Jony Ive, and it has attracted a lot of curiosity in the tech world. OpenAI did not explain the reason for the delay and has kept most details about the product secret.",
-      "summary_zh": "据《财富》（Fortune）杂志报道，ChatGPT背后的公司OpenAI不会像原计划那样在2026年发布它的第一款消费级硬件设备。公司已经确认了这一变化，这意味着公众第一次看到这款设备的时间被推迟到了2027年。这款小设备是在前苹果设计师乔尼·艾夫（Jony Ive）的参与下设计的，在科技圈引起了很多好奇。OpenAI没有解释推迟的原因，关于这款产品的大部分细节也仍然保密。",
-      "why_zh": "大公司的新品发布时间表，常常牵动整个科技和营销圈的关注。“push back（推迟）”是职场里谈项目时间的高频说法，“curiosity（好奇心）”也是营销里“制造悬念”的关键词。",
+      "title_en": "Pop Mart to open its first US global flagship on New York's Fifth Avenue",
+      "title_zh": "泡泡玛特将在纽约第五大道开美国首家全球旗舰店，12月18日开业",
+      "search_zh": "泡泡玛特 纽约 第五大道 美国首家全球旗舰店 12月18日 7000平方英尺 Labubu 时代广场 SoHo",
+      "summary_en": "Chinese toy company Pop Mart, famous for its Labubu characters, has announced that it will open its first US global flagship store on New York's Fifth Avenue on December 18, 2026. The store will cover about 7,000 square feet across two levels, with special areas for popular characters and exclusive products for the opening. The company says it now has more than 100 retail locations in the United States. Pop Mart also plans to open more flagship stores in New York, in Times Square and SoHo, in 2027.",
+      "summary_zh": "以Labubu等角色闻名的中国潮玩公司泡泡玛特宣布，将于2026年12月18日在纽约第五大道开设其在美国的首家全球旗舰店。这家店面积约7000平方英尺，分为两层，设有热门角色专区，开业时还会推出独家商品。公司表示，目前它在美国已有超过100个零售点。泡泡玛特还计划在2027年于纽约的时代广场和SoHo再开旗舰店。",
+      "why_zh": "中国品牌出海、在全球最贵的商业街开旗舰店，是品牌营销的经典案例。“flagship（旗舰店）”和“exclusive（独家的、限定的）”都是零售和营销里的必会词。",
       "image": "",
       "image_credit": "",
-      "source": "Fortune (via Reuters/Investing.com); Global Banking & Finance Review; MLQ.ai; Digital Today",
-      "url": "https://www.investing.com/news/stock-market-news/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune-reports-5083120",
+      "source": "Business Wire (via Morningstar/Yahoo Finance); Inside Retail US; Collectibles News; Retail TechInnovation Hub; Bleeding Cool",
+      "url": "https://www.businesswire.com/news/home/20261211011938/en/POP-MART-to-Open-First-U.S.-Global-Flagship-on-Fifth-Avenue-in-New-York-City",
       "vocab": [
         {
-          "word": "pushed back",
-          "phonetic": "/pʊʃt bæk/",
-          "pos": "phr. v.",
-          "zh": "推迟，延后",
-          "example": "The company confirmed the change, which means the public's first look at the device has been pushed back to 2027."
+          "word": "flagship",
+          "phonetic": "/ˈflæɡʃɪp/",
+          "pos": "n.",
+          "zh": "旗舰（店）；最重要的门店",
+          "example": "Chinese toy company Pop Mart, famous for its Labubu characters, has announced that it will open its first US global flagship store on New York's Fifth Avenue on December 18, 2026."
         },
         {
-          "word": "curiosity",
-          "phonetic": "/ˌkjʊəriˈɒsəti/",
-          "pos": "n.",
-          "zh": "好奇心，好奇",
-          "example": "The gadget is being designed with the help of former Apple designer Jony Ive, and it has attracted a lot of curiosity in the tech world."
+          "word": "exclusive",
+          "phonetic": "/ɪkˈskluːsɪv/",
+          "pos": "adj.",
+          "zh": "独家的，限定的",
+          "example": "The store will cover about 7,000 square feet across two levels, with special areas for popular characters and exclusive products for the opening."
         }
       ],
       "explain": {
-        "one_liner": "OpenAI原本打算今年让大家看到它的第一款硬件，现在改到2027年才亮相。",
+        "one_liner": "泡泡玛特要在纽约最有名的购物街开美国第一家全球旗舰店，还计划明年再开更多。",
         "facts": [
           {
-            "icon": "🤖",
-            "name": "OpenAI",
-            "text": "开发ChatGPT的公司，正在做第一款消费级硬件设备。"
+            "icon": "🧸",
+            "name": "泡泡玛特（Pop Mart）",
+            "text": "中国潮玩公司，以Labubu等角色闻名。"
           },
           {
-            "icon": "📰",
-            "name": "Fortune（《财富》）",
-            "text": "最先报道这次推迟的媒体，OpenAI已经确认。"
+            "icon": "🗽",
+            "name": "第五大道旗舰店",
+            "text": "美国首家全球旗舰店，计划2026年12月18日开业。"
+          },
+          {
+            "icon": "📐",
+            "name": "约7000平方英尺",
+            "text": "两层楼，有热门角色专区，开业有独家商品。"
+          },
+          {
+            "icon": "🏬",
+            "name": "超过100个零售点",
+            "text": "公司说它在美国已有100多个零售点。"
           },
           {
             "icon": "📅",
-            "name": "2027年",
-            "text": "公众第一次看到这款设备的时间被推迟到2027年。"
-          },
-          {
-            "icon": "✏️",
-            "name": "乔尼·艾夫（Jony Ive）",
-            "text": "前苹果设计师，参与设计这款设备。"
-          },
-          {
-            "icon": "🤐",
-            "name": "原因和细节",
-            "text": "OpenAI没有解释原因，产品大部分细节仍然保密。"
+            "name": "2027年计划",
+            "text": "打算在纽约时代广场和SoHo再开旗舰店。"
           }
         ],
         "relations": [
           {
-            "a": "OpenAI",
-            "b": "乔尼·艾夫",
+            "a": "泡泡玛特",
+            "b": "纽约第五大道",
             "type": "good",
-            "label": "合作设计硬件设备"
+            "label": "开设美国首家全球旗舰店"
           },
           {
-            "a": "Fortune",
-            "b": "OpenAI",
-            "type": "neutral",
-            "label": "报道推迟，公司确认"
-          },
-          {
-            "a": "推迟亮相",
-            "b": "2027年",
+            "a": "独家商品",
+            "b": "粉丝",
             "type": "cause",
-            "label": "公众要再等一等才能看到"
+            "label": "吸引大家开业时来店"
+          },
+          {
+            "a": "美国100多个零售点",
+            "b": "更多旗舰店",
+            "type": "neutral",
+            "label": "继续扩张"
           }
         ],
         "points": [
-          "OpenAI不会在2026年发布第一款硬件设备了。",
-          "公司确认，公众第一次看到它要等到2027年。",
-          "这款设备由前苹果设计师乔尼·艾夫参与设计，很受关注。",
-          "OpenAI没说推迟原因，产品细节也大多保密。"
+          "泡泡玛特将于12月18日在纽约第五大道开美国首家全球旗舰店。",
+          "店面约7000平方英尺，两层，有角色专区和独家商品。",
+          "公司在美国已有100多个零售点。",
+          "2027年还计划在时代广场和SoHo开旗舰店。"
         ],
-        "relevance": "新品“先保密、再揭晓”本身就是一种营销手法，能持续制造好奇和讨论。做营销的你可以留意：发布时间改变时，品牌怎样沟通才能保住期待感；未来这类AI硬件进入澳洲市场，也可能改变消费者获取信息和购物的方式。",
+        "relevance": "这是中国品牌用“角色IP + 旗舰店体验 + 限定商品”打开海外市场的好例子。做营销的你可以学习它怎样用开业活动和独家商品制造话题；泡泡玛特在澳洲也很受欢迎，你身边的消费者很可能就是它的粉丝。",
         "phrase": {
-          "en": "push back a launch",
-          "zh": "推迟发布"
+          "en": "open a flagship store",
+          "zh": "开旗舰店"
         }
       }
-    },
-    {
-      "category": "entertainment",
-      "title_en": "Huo Qishan and actress Na Ran marry in Hong Kong",
-      "title_zh": "霍启山娜然香港大婚：霍家大宅中西合璧，婚纱照刷屏",
-      "search_zh": "霍启山 娜然 婚礼 霍家大宅 中西合璧 君悦酒店 霍启刚 郭晶晶 婚纱照",
-      "summary_en": "Huo Qishan, the younger brother of Huo Qigang, the husband of Olympic diving champion Guo Jingjing, married actress Na Ran in Hong Kong on December 12, 2026. The ceremony was held at the Huo family home and mixed Chinese and Western traditions, with more than 100 relatives and friends attending. Later that day, the couple held a private reception at the Grand Hyatt Hong Kong, where they did not give interviews to the media. Wedding photos showing the couple in both Chinese-style and Western-style outfits were released and quickly became a hot topic on Chinese social media.",
-      "summary_zh": "霍启山是霍启刚的弟弟，而霍启刚是奥运跳水冠军郭晶晶的丈夫；2026年12月12日，霍启山在香港与女演员娜然结婚。婚礼仪式在霍家大宅举行，融合了中式和西式传统，有一百多位亲友到场。当天晚些时候，这对新人在香港君悦酒店举办了私人酒会，没有接受媒体采访。两人身穿中式和西式礼服的婚纱照公布后，很快成了中国社交媒体上的热门话题。",
-      "why_zh": "豪门婚礼是微博上的超级热点，也是聊天时的轻松话题。“reception（婚宴、酒会）”和“outfits（整套服装）”都是参加澳洲婚礼、派对时很实用的词。",
-      "image": "",
-      "image_credit": "",
-      "source": "Sina News; Sing Tao Daily; China.com; ifeng; Wenxuecity",
-      "url": "https://news.sina.com.cn/zx/2026-12-12/doc-inkcwrcz2782338.shtml",
-      "vocab": [
-        {
-          "word": "reception",
-          "phonetic": "/rɪˈsepʃn/",
-          "pos": "n.",
-          "zh": "（婚礼后的）宴会，招待会",
-          "example": "Later that day, the couple held a private reception at the Grand Hyatt Hong Kong, where they did not give interviews to the media."
-        },
-        {
-          "word": "outfits",
-          "phonetic": "/ˈaʊtfɪts/",
-          "pos": "n.",
-          "zh": "（一套）服装，装束",
-          "example": "Wedding photos showing the couple in both Chinese-style and Western-style outfits were released and quickly became a hot topic on Chinese social media."
-        }
-      ]
     }
   ]
 }

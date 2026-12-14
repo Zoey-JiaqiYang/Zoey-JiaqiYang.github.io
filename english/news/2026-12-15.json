@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T01:57:28+11:00",
+  "items": [
+    {
+      "category": "china",
+      "title_en": "Strong earthquake hits Gansu, killing at least 60 people",
+      "title_zh": "甘肃白银市会宁县发生5.8级地震，至少60人遇难",
+      "search_zh": "甘肃 白银 会宁县 地震 5.8级 中国地震台网 美国地质调查局 5.4级 宁夏 救援 帐篷 火炉 棉大衣",
+      "summary_en": "A strong earthquake struck Huining county in Baiyin city, in China's northwestern Gansu province, at 5:13am local time on Monday, December 14, 2026. China's earthquake agency measured it at magnitude 5.8, while the US Geological Survey put it at 5.4. At least 60 people have died and more than 100 have been injured, including a few people in the neighbouring Ningxia region, and the toll may still rise. Rescuers are searching collapsed buildings in freezing temperatures, and authorities are sending winter tents, stoves and heavy coats to people in the area.",
+      "summary_zh": "2026年12月14日星期一当地时间凌晨5点13分，中国西北部甘肃省白银市会宁县发生强烈地震。中国的地震机构测定这次地震为5.8级，而美国地质调查局测定为5.4级。目前至少60人遇难、100多人受伤，其中包括邻近的宁夏地区的几个人，伤亡人数可能还会上升。救援人员正在严寒中搜寻倒塌的房屋，有关部门正在向当地群众运送冬季帐篷、火炉和厚棉大衣。",
+      "why_zh": "这是近期中国国内的重大新闻，了解它能帮你看懂新闻里描述自然灾害的常用英文。“struck（袭击、发生）”常用来说地震、风暴来袭，“freezing（极冷的、冰冻的）”在描述天气和救援环境时非常常见。",
+      "image": "",
+      "image_credit": "",
+      "source": "AP (via CBS News, Yahoo, KSN); Al Jazeera; IOL; Fox News; CBC",
+      "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/",
+      "vocab": [
+        {
+          "word": "struck",
+          "phonetic": "/strʌk/",
+          "pos": "v.",
+          "zh": "（灾害）袭击，突然发生（strike的过去式）",
+          "example": "A strong earthquake struck Huining county in Baiyin city, in China's northwestern Gansu province, at 5:13am local time on Monday, December 14, 2026."
+        },
+        {
+          "word": "freezing",
+          "phonetic": "/ˈfriːzɪŋ/",
+          "pos": "adj.",
+          "zh": "极冷的，冰冻的",
+          "example": "Rescuers are searching collapsed buildings in freezing temperatures, and authorities are sending winter tents, stoves and heavy coats to people in the area."
+        }
+      ],
+      "explain": {
+        "one_liner": "甘肃会宁县清晨发生强烈地震，已有至少60人遇难，救援人员正在严寒中救人。",
+        "facts": [
+          {
+            "icon": "📍",
+            "name": "甘肃省白银市会宁县",
+            "text": "震中所在地，甘肃位于中国西北部。"
+          },
+          {
+            "icon": "⏰",
+            "name": "发生时间",
+            "text": "2026年12月14日星期一，当地时间凌晨5点13分。"
+          },
+          {
+            "icon": "📏",
+            "name": "震级",
+            "text": "震级是表示地震大小的数字。中国地震机构测定为5.8级，美国地质调查局测定为5.4级。"
+          },
+          {
+            "icon": "🕯️",
+            "name": "伤亡",
+            "text": "至少60人遇难、100多人受伤，邻近的宁夏也有几人，数字可能还会上升。"
+          },
+          {
+            "icon": "❄️",
+            "name": "严寒中救援",
+            "text": "天气很冷，救援人员在倒塌的房屋中搜寻，冬天让救援和受灾群众的生活都更困难。"
+          },
+          {
+            "icon": "⛺",
+            "name": "救灾物资",
+            "text": "有关部门运送冬季帐篷、火炉和厚棉大衣。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "地震",
+            "b": "会宁县",
+            "type": "bad",
+            "label": "造成房屋倒塌和人员伤亡"
+          },
+          {
+            "a": "严寒天气",
+            "b": "救援工作",
+            "type": "cause",
+            "label": "让救援更困难"
+          },
+          {
+            "a": "有关部门",
+            "b": "受灾群众",
+            "type": "good",
+            "label": "送去帐篷、火炉和棉大衣"
+          },
+          {
+            "a": "中国地震机构",
+            "b": "美国地质调查局",
+            "type": "neutral",
+            "label": "测出的震级不同：5.8级和5.4级"
+          }
+        ],
+        "points": [
+          "12月14日清晨，甘肃白银市会宁县发生强烈地震。",
+          "中国地震机构测定为5.8级，美国地质调查局测定为5.4级。",
+          "至少60人遇难、100多人受伤，包括邻近宁夏的几个人。",
+          "救援在严寒中进行，帐篷、火炉和棉大衣正在送往灾区。"
+        ],
+        "relevance": "发生重大灾害时，品牌的沟通要格外谨慎。做营销的你要留意：面向华人社区的社交媒体内容，在这段时间最好暂停太欢乐的促销或玩笑式文案，语气保持克制和关怀；如果品牌参与捐助，也应低调、真诚，不要借灾害做宣传。",
+        "phrase": {
+          "en": "the toll may still rise",
+          "zh": "伤亡人数可能还会上升"
+        }
+      }
+    },
+    {
+      "category": "australia",
+      "title_en": "Sea fog surprises Sydney beachgoers during the heatwave",
+      "title_zh": "热浪中的怪景：海雾突然涌上悉尼海滩，游客吃了一惊",
+      "search_zh": "悉尼 海雾 海滩 热浪 周日下午 暖湿空气 冷海水",
+      "summary_en": "An eerie sea fog rolled onto Sydney's beaches on Sunday afternoon, catching many beachgoers by surprise in the middle of a heatwave. Temperatures in the city climbed above 30 degrees, and it was even hotter in Sydney's western suburbs. Weather experts explained that the fog formed when warm, humid air moved over cooler ocean water near the coast. The unusual scene came as eastern Australia sweltered through its second severe heatwave in about two weeks.",
+      "summary_zh": "周日下午，一场有点诡异的海雾涌上了悉尼的海滩，正值热浪期间，许多去海滩的人都吃了一惊。当时市内气温升到30度以上，悉尼西区还要更热。天气专家解释说，这场雾是暖湿空气从靠近海岸的较冷海水上方经过时形成的。这一罕见景象出现时，澳大利亚东部正经历大约两周内的第二轮严重热浪。",
+      "why_zh": "天气是澳洲人最爱聊的话题，夏天的热浪和怪天气更是聊天开场白。“eerie（诡异的）”很适合形容奇怪的景象，“swelter（热得难受）”是澳洲新闻描述热浪的高频词。",
+      "image": "",
+      "image_credit": "",
+      "source": "The New Daily; Weatherzone; N Globe News; News Minimalist",
+      "url": "https://www.thenewdaily.com.au/news/weather/2026/12/14/heatwave-fog",
+      "vocab": [
+        {
+          "word": "eerie",
+          "phonetic": "/ˈɪəri/",
+          "pos": "adj.",
+          "zh": "诡异的，阴森怪异的",
+          "example": "An eerie sea fog rolled onto Sydney's beaches on Sunday afternoon, catching many beachgoers by surprise in the middle of a heatwave."
+        },
+        {
+          "word": "sweltered",
+          "phonetic": "/ˈsweltəd/",
+          "pos": "v.",
+          "zh": "（在高温中）热得难受，酷热难耐",
+          "example": "The unusual scene came as eastern Australia sweltered through its second severe heatwave in about two weeks."
+        }
+      ],
+      "explain": {
+        "one_liner": "大热天里，悉尼海滩突然被一层海雾盖住，原因是暖湿空气碰上了较冷的海水。",
+        "facts": [
+          {
+            "icon": "🌫️",
+            "name": "海雾",
+            "text": "周日下午涌上悉尼的海滩，让很多人吃了一惊。"
+          },
+          {
+            "icon": "🌡️",
+            "name": "气温",
+            "text": "市内超过30度，悉尼西区更热。"
+          },
+          {
+            "icon": "🌊",
+            "name": "成因",
+            "text": "暖湿空气经过靠近海岸的较冷海水上方，就形成了雾。"
+          },
+          {
+            "icon": "🔥",
+            "name": "热浪",
+            "text": "澳洲东部大约两周内经历第二轮严重热浪。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "暖湿空气",
+            "b": "较冷海水",
+            "type": "cause",
+            "label": "相遇后形成海雾"
+          },
+          {
+            "a": "海雾",
+            "b": "海滩游客",
+            "type": "neutral",
+            "label": "让大家吃了一惊"
+          },
+          {
+            "a": "热浪",
+            "b": "悉尼西区",
+            "type": "bad",
+            "label": "那里更热"
+          }
+        ],
+        "points": [
+          "周日下午，海雾突然涌上悉尼海滩。",
+          "当时气温超过30度，西区更热。",
+          "雾是暖湿空气遇到较冷海水形成的。",
+          "这是澳洲东部约两周内第二轮严重热浪。"
+        ],
+        "relevance": "热浪和怪天气会直接影响人们的出行和消费：大家可能更想去海边、买冷饮、开空调，也可能改成待在室内。做营销的你可以借天气话题做及时内容（比如“热浪必备清单”），但要注意语气轻松、提醒大家注意防暑安全。",
+        "phrase": {
+          "en": "catch someone by surprise",
+          "zh": "让某人措手不及、吃了一惊"
+        }
+      }
+    },
+    {
+      "category": "markets",
+      "title_en": "Pop Mart to open its first US global flagship on New York's Fifth Avenue",
+      "title_zh": "泡泡玛特将在纽约第五大道开美国首家全球旗舰店，12月18日开业",
+      "search_zh": "泡泡玛特 纽约 第五大道 美国首家全球旗舰店 12月18日 7000平方英尺 Labubu 时代广场 SoHo",
+      "summary_en": "Chinese toy company Pop Mart, famous for its Labubu characters, has announced that it will open its first US global flagship store on New York's Fifth Avenue on December 18, 2026. The store will cover about 7,000 square feet across two levels, with special areas for popular characters and exclusive products for the opening. The company says it now has more than 100 retail locations in the United States. Pop Mart also plans to open more flagship stores in New York, in Times Square and SoHo, in 2027.",
+      "summary_zh": "以Labubu等角色闻名的中国潮玩公司泡泡玛特宣布，将于2026年12月18日在纽约第五大道开设其在美国的首家全球旗舰店。这家店面积约7000平方英尺，分为两层，设有热门角色专区，开业时还会推出独家商品。公司表示，目前它在美国已有超过100个零售点。泡泡玛特还计划在2027年于纽约的时代广场和SoHo再开旗舰店。",
+      "why_zh": "中国品牌出海、在全球最贵的商业街开旗舰店，是品牌营销的经典案例。“flagship（旗舰店）”和“exclusive（独家的、限定的）”都是零售和营销里的必会词。",
+      "image": "",
+      "image_credit": "",
+      "source": "Business Wire (via Morningstar/Yahoo Finance); Inside Retail US; Collectibles News; Retail TechInnovation Hub; Bleeding Cool",
+      "url": "https://www.businesswire.com/news/home/20261211011938/en/POP-MART-to-Open-First-U.S.-Global-Flagship-on-Fifth-Avenue-in-New-York-City",
+      "vocab": [
+        {
+          "word": "flagship",
+          "phonetic": "/ˈflæɡʃɪp/",
+          "pos": "n.",
+          "zh": "旗舰（店）；最重要的门店",
+          "example": "Chinese toy company Pop Mart, famous for its Labubu characters, has announced that it will open its first US global flagship store on New York's Fifth Avenue on December 18, 2026."
+        },
+        {
+          "word": "exclusive",
+          "phonetic": "/ɪkˈskluːsɪv/",
+          "pos": "adj.",
+          "zh": "独家的，限定的",
+          "example": "The store will cover about 7,000 square feet across two levels, with special areas for popular characters and exclusive products for the opening."
+        }
+      ],
+      "explain": {
+        "one_liner": "泡泡玛特要在纽约最有名的购物街开美国第一家全球旗舰店，还计划明年再开更多。",
+        "facts": [
+          {
+            "icon": "🧸",
+            "name": "泡泡玛特（Pop Mart）",
+            "text": "中国潮玩公司，以Labubu等角色闻名。"
+          },
+          {
+            "icon": "🗽",
+            "name": "第五大道旗舰店",
+            "text": "美国首家全球旗舰店，计划2026年12月18日开业。"
+          },
+          {
+            "icon": "📐",
+            "name": "约7000平方英尺",
+            "text": "两层楼，有热门角色专区，开业有独家商品。"
+          },
+          {
+            "icon": "🏬",
+            "name": "超过100个零售点",
+            "text": "公司说它在美国已有100多个零售点。"
+          },
+          {
+            "icon": "📅",
+            "name": "2027年计划",
+            "text": "打算在纽约时代广场和SoHo再开旗舰店。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "泡泡玛特",
+            "b": "纽约第五大道",
+            "type": "good",
+            "label": "开设美国首家全球旗舰店"
+          },
+          {
+            "a": "独家商品",
+            "b": "粉丝",
+            "type": "cause",
+            "label": "吸引大家开业时来店"
+          },
+          {
+            "a": "美国100多个零售点",
+            "b": "更多旗舰店",
+            "type": "neutral",
+            "label": "继续扩张"
+          }
+        ],
+        "points": [
+          "泡泡玛特将于12月18日在纽约第五大道开美国首家全球旗舰店。",
+          "店面约7000平方英尺，两层，有角色专区和独家商品。",
+          "公司在美国已有100多个零售点。",
+          "2027年还计划在时代广场和SoHo开旗舰店。"
+        ],
+        "relevance": "这是中国品牌用“角色IP + 旗舰店体验 + 限定商品”打开海外市场的好例子。做营销的你可以学习它怎样用开业活动和独家商品制造话题；泡泡玛特在澳洲也很受欢迎，你身边的消费者很可能就是它的粉丝。",
+        "phrase": {
+          "en": "open a flagship store",
+          "zh": "开旗舰店"
+        }
+      }
+    }
+  ]
+}
