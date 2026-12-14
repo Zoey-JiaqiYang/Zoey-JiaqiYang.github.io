@@ -11752,5 +11752,214 @@
         ]
       }
     ]
+  },
+  {
+    "id": "hobbies-2",
+    "added": "2026-12-15",
+    "name": "休闲娱乐",
+    "icon": "🎳",
+    "prompt": "这个怎么说？",
+    "items": [
+      {
+        "emoji": "🃏",
+        "w": "play cards",
+        "ph": "/ˌpleɪ ˈkɑːdz/",
+        "pos": "phr.",
+        "zh": "打牌",
+        "ex": "We always play cards at Christmas.",
+        "tip": "deal 发牌；shuffle 洗牌",
+        "accept": [
+          "play cards",
+          "cards",
+          "card game"
+        ],
+        "near": [
+          "mahjong"
+        ]
+      },
+      {
+        "emoji": "🀄",
+        "w": "mahjong",
+        "ph": "/mɑːˈdʒɒŋ/",
+        "pos": "n.",
+        "zh": "麻将",
+        "ex": "My aunties play mahjong every Sunday.",
+        "tip": "英文直接用 mahjong",
+        "accept": [
+          "mahjong",
+          "mah-jong"
+        ],
+        "near": [
+          "play cards"
+        ]
+      },
+      {
+        "emoji": "🎰",
+        "w": "pokies",
+        "ph": "/ˈpəʊkiz/",
+        "pos": "n.",
+        "zh": "老虎机（澳洲口语）",
+        "ex": "He lost fifty bucks on the pokies.",
+        "tip": "澳洲说 pokies，美国说 slot machines",
+        "accept": [
+          "pokies",
+          "poker machines",
+          "slot machine",
+          "slots"
+        ],
+        "near": [
+          "pool"
+        ]
+      },
+      {
+        "emoji": "🎱",
+        "w": "pool",
+        "ph": "/puːl/",
+        "pos": "n.",
+        "zh": "台球（美式）",
+        "ex": "Fancy a game of pool at the pub?",
+        "tip": "snooker 斯诺克；也叫 billiards",
+        "accept": [
+          "pool",
+          "billiards",
+          "snooker"
+        ],
+        "near": [
+          "pokies"
+        ]
+      },
+      {
+        "emoji": "🪃",
+        "w": "boomerang",
+        "ph": "/ˈbuːməræŋ/",
+        "pos": "n.",
+        "zh": "回旋镖",
+        "ex": "The boomerang came straight back to him.",
+        "tip": "来自澳洲原住民文化",
+        "accept": [
+          "boomerang",
+          "boomerangs"
+        ],
+        "near": [
+          "archery"
+        ]
+      },
+      {
+        "emoji": "🛼",
+        "w": "roller skates",
+        "ph": "/ˈrəʊlə skeɪts/",
+        "pos": "n.",
+        "zh": "旱冰鞋",
+        "ex": "She bought vintage roller skates.",
+        "tip": "rollerblades 直排轮",
+        "accept": [
+          "roller skates",
+          "roller skating",
+          "rollerblades"
+        ],
+        "near": [
+          "slide"
+        ]
+      },
+      {
+        "emoji": "🪂",
+        "w": "skydiving",
+        "ph": "/ˈskaɪdaɪvɪŋ/",
+        "pos": "n.",
+        "zh": "跳伞",
+        "ex": "I went skydiving over Wollongong!",
+        "tip": "tandem skydive 双人跳伞",
+        "accept": [
+          "skydiving",
+          "skydive",
+          "parachute"
+        ],
+        "near": [
+          "archery"
+        ]
+      },
+      {
+        "emoji": "🏹",
+        "w": "archery",
+        "ph": "/ˈɑːtʃəri/",
+        "pos": "n.",
+        "zh": "射箭",
+        "ex": "We tried archery on the school camp.",
+        "tip": "bow and arrow 弓箭",
+        "accept": [
+          "archery",
+          "bow and arrow"
+        ],
+        "near": [
+          "boomerang"
+        ]
+      },
+      {
+        "emoji": "🎪",
+        "w": "circus",
+        "ph": "/ˈsɜːkəs/",
+        "pos": "n.",
+        "zh": "马戏团",
+        "ex": "The circus is in town for the summer holidays.",
+        "tip": "比喻：一团乱 It's a circus in here!",
+        "accept": [
+          "circus",
+          "big top"
+        ],
+        "near": [
+          "theatre"
+        ]
+      },
+      {
+        "emoji": "🎭",
+        "w": "theatre",
+        "ph": "/ˈθɪətə/",
+        "pos": "n.",
+        "zh": "戏剧，剧院",
+        "ex": "We're seeing a show at the Sydney Theatre Company.",
+        "tip": "美式拼写 theater",
+        "accept": [
+          "theatre",
+          "theater",
+          "play"
+        ],
+        "near": [
+          "circus"
+        ]
+      },
+      {
+        "emoji": "🛝",
+        "w": "slide",
+        "ph": "/slaɪd/",
+        "pos": "n.",
+        "zh": "滑梯",
+        "ex": "The kids raced down the slide.",
+        "tip": "PPT 的一页也叫 slide",
+        "accept": [
+          "slide",
+          "playground slide"
+        ],
+        "near": [
+          "roller skates"
+        ]
+      },
+      {
+        "emoji": "🪘",
+        "w": "bongos",
+        "ph": "/ˈbɒŋɡəʊz/",
+        "pos": "n.",
+        "zh": "手鼓",
+        "ex": "Someone was playing bongos at the beach.",
+        "tip": "drum circle 鼓圈",
+        "accept": [
+          "bongos",
+          "hand drum",
+          "drum"
+        ],
+        "near": [
+          "pokies"
+        ]
+      }
+    ]
   }
 ]
