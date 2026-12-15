@@ -11961,5 +11961,211 @@
         ]
       }
     ]
+  },
+  {
+    "id": "sky-weather-3",
+    "added": "2026-12-16",
+    "name": "天空与天气",
+    "icon": "⛅",
+    "prompt": "这个怎么说？",
+    "items": [
+      {
+        "emoji": "🌈",
+        "w": "rainbow",
+        "ph": "/ˈreɪnbəʊ/",
+        "pos": "n.",
+        "zh": "彩虹",
+        "ex": "Look — there's a double rainbow over the harbour!",
+        "tip": "double rainbow 双彩虹",
+        "accept": [
+          "rainbow",
+          "double rainbow"
+        ],
+        "near": [
+          "moonlight"
+        ]
+      },
+      {
+        "emoji": "☃️",
+        "w": "snowman",
+        "ph": "/ˈsnəʊmæn/",
+        "pos": "n.",
+        "zh": "雪人",
+        "ex": "We built a snowman at Perisher.",
+        "tip": "build a snowman 堆雪人",
+        "accept": [
+          "snowman",
+          "snowmen"
+        ],
+        "near": [
+          "sleet"
+        ]
+      },
+      {
+        "emoji": "🌨️",
+        "w": "sleet",
+        "ph": "/sliːt/",
+        "pos": "n.",
+        "zh": "雨夹雪",
+        "ex": "It was sleeting when we got to the snowfields.",
+        "tip": "hail 冰雹；sleet 雨夹雪",
+        "accept": [
+          "sleet",
+          "snow shower",
+          "hail"
+        ],
+        "near": [
+          "snowman"
+        ]
+      },
+      {
+        "emoji": "💨",
+        "w": "breeze",
+        "ph": "/briːz/",
+        "pos": "n.",
+        "zh": "微风",
+        "ex": "A cool sea breeze came in after lunch.",
+        "tip": "It's a breeze = 太简单了",
+        "accept": [
+          "breeze",
+          "light breeze",
+          "sea breeze"
+        ],
+        "near": [
+          "misty"
+        ]
+      },
+      {
+        "emoji": "🌗",
+        "w": "half moon",
+        "ph": "/ˌhɑːf ˈmuːn/",
+        "pos": "n.",
+        "zh": "半月",
+        "ex": "There was a half moon over the beach tonight.",
+        "tip": "quarter moon 也指半月（上/下弦月）",
+        "accept": [
+          "half moon",
+          "quarter moon"
+        ],
+        "near": [
+          "new moon"
+        ]
+      },
+      {
+        "emoji": "🌒",
+        "w": "waxing moon",
+        "ph": "/ˌwæksɪŋ ˈmuːn/",
+        "pos": "n.",
+        "zh": "渐盈的月亮",
+        "ex": "The waxing moon gets bigger every night.",
+        "tip": "wax 变大，wane 变小",
+        "accept": [
+          "waxing moon",
+          "waxing"
+        ],
+        "near": [
+          "waning moon"
+        ]
+      },
+      {
+        "emoji": "🌖",
+        "w": "waning moon",
+        "ph": "/ˌweɪnɪŋ ˈmuːn/",
+        "pos": "n.",
+        "zh": "渐亏的月亮",
+        "ex": "Interest in the trend is on the wane.",
+        "tip": "on the wane = 逐渐衰退（营销常用）",
+        "accept": [
+          "waning moon",
+          "waning",
+          "on the wane"
+        ],
+        "near": [
+          "waxing moon"
+        ]
+      },
+      {
+        "emoji": "🌜",
+        "w": "moonlight",
+        "ph": "/ˈmuːnlaɪt/",
+        "pos": "n.",
+        "zh": "月光",
+        "ex": "We walked along the beach by moonlight.",
+        "tip": "moonlighting = 下班后兼职",
+        "accept": [
+          "moonlight",
+          "moonlit"
+        ],
+        "near": [
+          "rainbow"
+        ]
+      },
+      {
+        "emoji": "🌚",
+        "w": "new moon",
+        "ph": "/ˌnjuː ˈmuːn/",
+        "pos": "n.",
+        "zh": "新月（朔月）",
+        "ex": "Stargazing is best around the new moon.",
+        "tip": "新月时天最暗，适合看星星",
+        "accept": [
+          "new moon",
+          "dark moon"
+        ],
+        "near": [
+          "half moon"
+        ]
+      },
+      {
+        "emoji": "🌥️",
+        "w": "mostly cloudy",
+        "ph": "/ˌməʊstli ˈklaʊdi/",
+        "pos": "adj.",
+        "zh": "多云为主",
+        "ex": "The forecast says mostly cloudy with a chance of showers.",
+        "tip": "天气预报常用语",
+        "accept": [
+          "mostly cloudy",
+          "cloudy"
+        ],
+        "near": [
+          "misty"
+        ]
+      },
+      {
+        "emoji": "🌁",
+        "w": "misty",
+        "ph": "/ˈmɪsti/",
+        "pos": "adj.",
+        "zh": "雾蒙蒙的",
+        "ex": "It was misty in the Blue Mountains this morning.",
+        "tip": "mist 薄雾；fog 浓雾",
+        "accept": [
+          "misty",
+          "foggy",
+          "mist"
+        ],
+        "near": [
+          "breeze"
+        ]
+      },
+      {
+        "emoji": "⛱️",
+        "w": "shade",
+        "ph": "/ʃeɪd/",
+        "pos": "n.",
+        "zh": "阴凉处",
+        "ex": "Stay in the shade between 11 and 3.",
+        "tip": "澳洲防晒口号：Seek shade",
+        "accept": [
+          "shade",
+          "beach umbrella",
+          "in the shade"
+        ],
+        "near": [
+          "mostly cloudy"
+        ]
+      }
+    ]
   }
 ]
