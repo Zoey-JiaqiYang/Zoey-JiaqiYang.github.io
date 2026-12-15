@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T01:54:21+11:00",
+  "items": [
+    {
+      "category": "australia",
+      "title_en": "Six Australians hospitalised after IV 'wellness' infusions",
+      "title_zh": "6名澳洲人打完“养生”静脉点滴后住院，药管局展开调查",
+      "search_zh": "澳洲 静脉点滴 养生 输液 住院 TGA 药品管理局 谷胱甘肽 新州 维州",
+      "summary_en": "At least six people in New South Wales and Victoria have been hospitalised after receiving IV \"wellness\" infusions, and Australia's medicines regulator, the Therapeutic Goods Administration (TGA), is investigating. The TGA said the people became severely ill, and preliminary reports suggest the infusions contained glutathione that has not been approved for this use. The regulator is working with state and territory health departments and has warned that more cases could emerge. Anyone who develops symptoms such as fever, chills, pain or dizziness after an infusion is advised to seek urgent medical care.",
+      "summary_zh": "新南威尔士州和维多利亚州至少有6人在接受静脉“养生”点滴后住院，澳大利亚药品监管机构——治疗用品管理局（TGA）正在调查此事。TGA表示，这些人病得很重，初步报告显示，这些点滴中含有未获批准用于这种用途的谷胱甘肽。该机构正在与各州和领地的卫生部门合作，并警告说可能还会出现更多病例。如果有人在打点滴后出现发烧、发冷、疼痛或头晕等症状，建议立即就医。",
+      "why_zh": "“养生点滴”“美白针”在澳洲和华人圈都很流行，这条新闻和日常生活关系很近。“preliminary（初步的）”和“emerge（出现、浮现）”是新闻里描述调查进展时最常用的词。",
+      "image": "",
+      "image_credit": "",
+      "source": "ABC News; IBTimes Singapore; Archyde; OzArab Media; News Dive",
+      "url": "https://www.abc.net.au/news/2026-12-15/australians-in-hospital-after-iv-wellness-infusions/107504118",
+      "vocab": [
+        {
+          "word": "preliminary",
+          "phonetic": "/prɪˈlɪmɪnəri/",
+          "pos": "adj.",
+          "zh": "初步的，预备的",
+          "example": "The TGA said the people became severely ill, and preliminary reports suggest the infusions contained glutathione that has not been approved for this use."
+        },
+        {
+          "word": "emerge",
+          "phonetic": "/ɪˈmɜːdʒ/",
+          "pos": "v.",
+          "zh": "出现，浮现（指新情况被发现）",
+          "example": "The regulator is working with state and territory health departments and has warned that more cases could emerge."
+        }
+      ],
+      "explain": {
+        "one_liner": "几个人去打“养生点滴”后病得住进医院，澳洲药品监管机构正在查原因。",
+        "facts": [
+          {
+            "icon": "🏥",
+            "name": "至少6人住院",
+            "text": "他们在新州和维州接受了静脉“养生”点滴，之后病得很重。"
+          },
+          {
+            "icon": "🔍",
+            "name": "TGA（治疗用品管理局）",
+            "text": "澳洲管药品和医疗用品的机构，正在调查这件事。"
+          },
+          {
+            "icon": "🧪",
+            "name": "谷胱甘肽",
+            "text": "初步报告显示，点滴里含有未获批准用于这种用途的谷胱甘肽。"
+          },
+          {
+            "icon": "🤝",
+            "name": "联合调查",
+            "text": "TGA正在和各州、领地的卫生部门合作，可能还会发现更多病例。"
+          },
+          {
+            "icon": "⚠️",
+            "name": "出现症状要就医",
+            "text": "打完点滴后如果发烧、发冷、疼痛或头晕，应立即就医。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "养生点滴",
+            "b": "6名患者",
+            "type": "bad",
+            "label": "打完后病重住院"
+          },
+          {
+            "a": "TGA",
+            "b": "州和领地卫生部门",
+            "type": "good",
+            "label": "一起调查"
+          },
+          {
+            "a": "未获批准的谷胱甘肽",
+            "b": "病情",
+            "type": "cause",
+            "label": "初步怀疑与此有关"
+          }
+        ],
+        "points": [
+          "新州和维州至少6人打完“养生”点滴后住院。",
+          "TGA正在调查，初步报告显示点滴里有未获批准用于这种用途的谷胱甘肽。",
+          "TGA和各州、领地卫生部门合作，并提醒可能还有更多病例。",
+          "打完点滴后出现发烧、发冷、疼痛或头晕，要马上就医。"
+        ],
+        "relevance": "健康养生是很火的营销赛道，但这类新闻提醒大家：宣传医疗或保健服务时一定要谨慎，不能夸大效果，还要遵守澳洲对医疗类广告的规定。做营销的你如果接触美容、养生类客户，这条新闻就是很好的风险提醒。",
+        "phrase": {
+          "en": "seek urgent medical care",
+          "zh": "立即就医"
+        }
+      }
+    },
+    {
+      "category": "china",
+      "title_en": "Calligraphy-writing Shiba Inu becomes China's 'most cultured dog'",
+      "title_zh": "南京柴犬“火柴”叼毛笔写字走红，被网友称为“全网最有文化的狗”",
+      "search_zh": "南京 柴犬 火柴 叼毛笔 写字 最有文化的狗 训练两年",
+      "summary_en": "A five-year-old Shiba Inu named Huochai from Nanjing, in eastern China, has become an online star for writing Chinese characters with a brush held in his mouth. Internet users have nicknamed him \"the most cultured dog online\", and his videos have been widely shared. His owner, Mr Sun, said he trained the dog for about two years with short daily sessions, using treats as rewards. Some viewers suspected the videos were made with AI, but the owner denies this and admits that the dog does not actually understand the characters he writes.",
+      "summary_zh": "中国东部南京一只名叫“火柴”的五岁柴犬，因为用嘴叼着毛笔写汉字，成了网络明星。网友给它起了个外号叫“全网最有文化的狗”，它的视频被大量转发。它的主人孙先生说，他用大约两年时间、每天短时间练习来训练这只狗，并用零食作为奖励。有些网友怀疑这些视频是用AI做的，但主人否认了，并承认狗狗其实并不理解自己写的字。",
+      "why_zh": "萌宠视频是全世界都爱看的内容，这条新闻轻松有趣。“cultured（有文化的、有修养的）”和“suspected（怀疑）”都是日常和新闻中很实用的词。",
+      "image": "",
+      "image_credit": "",
+      "source": "South China Morning Post; N Globe News; Dexerto; Sina (南京零距离); FTV News",
+      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377867/most-cultured-dog-online-chinese-shiba-inu-goes-viral-writing-calligraphy",
+      "vocab": [
+        {
+          "word": "cultured",
+          "phonetic": "/ˈkʌltʃəd/",
+          "pos": "adj.",
+          "zh": "有文化的，有教养的",
+          "example": "Internet users have nicknamed him \"the most cultured dog online\", and his videos have been widely shared."
+        },
+        {
+          "word": "suspected",
+          "phonetic": "/səˈspektɪd/",
+          "pos": "v.",
+          "zh": "怀疑（suspect的过去式）",
+          "example": "Some viewers suspected the videos were made with AI, but the owner denies this and admits that the dog does not actually understand the characters he writes."
+        }
+      ],
+      "explain": {
+        "one_liner": "南京一只柴犬学会了叼着毛笔写字，成了网红，但它其实不懂字的意思。",
+        "facts": [
+          {
+            "icon": "🐕",
+            "name": "火柴",
+            "text": "南京一只五岁的柴犬。"
+          },
+          {
+            "icon": "🖌️",
+            "name": "叼毛笔写字",
+            "text": "用嘴叼着毛笔写汉字，视频被大量转发。"
+          },
+          {
+            "icon": "📚",
+            "name": "“全网最有文化的狗”",
+            "text": "网友给它起的外号。"
+          },
+          {
+            "icon": "🦴",
+            "name": "训练方法",
+            "text": "主人孙先生训练了大约两年，每天短时间练习，用零食做奖励。"
+          },
+          {
+            "icon": "🤖",
+            "name": "AI质疑",
+            "text": "有人怀疑视频是AI做的，主人否认。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "孙先生",
+            "b": "火柴",
+            "type": "good",
+            "label": "两年耐心训练"
+          },
+          {
+            "a": "零食奖励",
+            "b": "写字动作",
+            "type": "cause",
+            "label": "让狗狗学会控笔"
+          },
+          {
+            "a": "部分网友",
+            "b": "视频",
+            "type": "neutral",
+            "label": "怀疑是AI制作"
+          }
+        ],
+        "points": [
+          "南京五岁柴犬“火柴”会叼毛笔写汉字。",
+          "网友叫它“全网最有文化的狗”，视频被大量转发。",
+          "主人训练了约两年，每天练一小会儿，用零食奖励。",
+          "主人否认视频是AI做的，也承认狗狗不懂字的意思。"
+        ],
+        "relevance": "萌宠加上中国传统文化，是天然容易爆的内容组合。做营销的你可以从中学到：真实、有反差感的小故事最能打动人；同时，现在网友很容易怀疑内容是AI做的，品牌做宠物或创意内容时，展示幕后过程能增加可信度。",
+        "phrase": {
+          "en": "become an online star",
+          "zh": "成为网红"
+        }
+      }
+    },
+    {
+      "category": "entertainment",
+      "title_en": "Faye Wong surprise-releases her first new record in 23 years",
+      "title_zh": "王菲时隔23年无预告发布新唱片《是名王菲》",
+      "search_zh": "王菲 是名王菲 新专辑 23年 张亚东 无预告",
+      "summary_en": "Chinese pop star Faye Wong surprised fans on Tuesday, December 15, 2026, by releasing her first new studio record in 23 years without any advance promotion. The record, called \"Shi Ming Wang Fei\" (是名王菲), appeared on major music platforms and includes six new songs and two short instrumental pieces. It reunites her with long-time collaborator Zhang Yadong, who led the production. Her previous studio album, \"To Love\", came out in 2003, and the surprise release quickly became a hot topic on Chinese social media.",
+      "summary_zh": "2026年12月15日星期二，华语天后王菲在没有任何提前宣传的情况下，发布了她23年来的第一张全新录音室唱片，给了歌迷一个惊喜。这张名为《是名王菲》的唱片登上了各大音乐平台，收录六首新歌和两段简短的纯音乐。这张唱片让她与长期合作伙伴张亚东再次携手，由张亚东主导制作。她上一张录音室专辑《将爱》发行于2003年，这次突然发片很快成为中国社交媒体上的热门话题。",
+      "why_zh": "王菲“空降”新歌是今天娱乐圈最大的话题，和朋友聊天一定用得上。“promotion（宣传、推广）”是营销人的核心词，“collaborator（合作者）”在娱乐和职场中都很常用。",
+      "image": "",
+      "image_credit": "",
+      "source": "Guangming Online (光明网); ifeng (凤凰网); RADII; Dimsum Daily; Sina Entertainment",
+      "url": "https://m.gmw.cn/2026-12/15/content_1304595255.htm",
+      "vocab": [
+        {
+          "word": "promotion",
+          "phonetic": "/prəˈməʊʃn/",
+          "pos": "n.",
+          "zh": "宣传，推广",
+          "example": "Chinese pop star Faye Wong surprised fans on Tuesday, December 15, 2026, by releasing her first new studio record in 23 years without any advance promotion."
+        },
+        {
+          "word": "collaborator",
+          "phonetic": "/kəˈlæbəreɪtə(r)/",
+          "pos": "n.",
+          "zh": "合作者，合作伙伴",
+          "example": "It reunites her with long-time collaborator Zhang Yadong, who led the production."
+        }
+      ]
+    }
+  ]
+}
