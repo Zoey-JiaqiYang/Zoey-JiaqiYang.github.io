@@ -1,215 +1,163 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T01:54:21+11:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T01:54:34+11:00",
   "items": [
     {
-      "category": "australia",
-      "title_en": "Six Australians hospitalised after IV 'wellness' infusions",
-      "title_zh": "6名澳洲人打完“养生”静脉点滴后住院，药管局展开调查",
-      "search_zh": "澳洲 静脉点滴 养生 输液 住院 TGA 药品管理局 谷胱甘肽 新州 维州",
-      "summary_en": "At least six people in New South Wales and Victoria have been hospitalised after receiving IV \"wellness\" infusions, and Australia's medicines regulator, the Therapeutic Goods Administration (TGA), is investigating. The TGA said the people became severely ill, and preliminary reports suggest the infusions contained glutathione that has not been approved for this use. The regulator is working with state and territory health departments and has warned that more cases could emerge. Anyone who develops symptoms such as fever, chills, pain or dizziness after an infusion is advised to seek urgent medical care.",
-      "summary_zh": "新南威尔士州和维多利亚州至少有6人在接受静脉“养生”点滴后住院，澳大利亚药品监管机构——治疗用品管理局（TGA）正在调查此事。TGA表示，这些人病得很重，初步报告显示，这些点滴中含有未获批准用于这种用途的谷胱甘肽。该机构正在与各州和领地的卫生部门合作，并警告说可能还会出现更多病例。如果有人在打点滴后出现发烧、发冷、疼痛或头晕等症状，建议立即就医。",
-      "why_zh": "“养生点滴”“美白针”在澳洲和华人圈都很流行，这条新闻和日常生活关系很近。“preliminary（初步的）”和“emerge（出现、浮现）”是新闻里描述调查进展时最常用的词。",
+      "category": "markets",
+      "title_en": "Woolworths keeps online shopping offline until the new year after cyber attacks",
+      "title_zh": "遭网络攻击后，Woolworths网上购物要到新年才能恢复",
+      "search_zh": "Woolworths 网络攻击 网上购物 新年 恢复 Big W DoorDash 1.8亿澳元",
+      "summary_en": "Woolworths has told the Australian Securities Exchange that its online shopping services will not return until the new year, after a series of cyber attacks this month. The supermarket giant switched off online shopping and its Everyday Rewards services on 8 December 2026 after detecting a further cyber incident, which also affected Big W online shopping. Its stores remain open, but some are facing gaps on their shelves, and the company has estimated the hit to sales at about A$180 million. In the meantime, customers can order a range of Woolworths and Big W products through the delivery app DoorDash.",
+      "summary_zh": "Woolworths已告知澳大利亚证券交易所，在本月遭受一系列网络攻击后，其网上购物服务要到新年才会恢复。这家超市巨头在2026年12月8日发现又一起网络安全事件后，关闭了网上购物和Everyday Rewards会员服务，Big W的网上购物也受到影响。它的实体店仍在营业，但有些门店货架出现缺货，公司估计销售额因此损失约1.8亿澳元。在此期间，顾客可以通过外卖配送平台DoorDash订购部分Woolworths和Big W的商品。",
+      "why_zh": "Woolworths是澳洲人每天都会去的超市，这件事直接影响你的日常购物。“detect（发现、察觉）”和“estimate（估计）”是商业和新闻里非常高频的动词。",
       "image": "",
       "image_credit": "",
-      "source": "ABC News; IBTimes Singapore; Archyde; OzArab Media; News Dive",
-      "url": "https://www.abc.net.au/news/2026-12-15/australians-in-hospital-after-iv-wellness-infusions/107504118",
+      "source": "ABC News; France 24; Forbes Australia; Inside Retail; The Nightly",
+      "url": "https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788",
       "vocab": [
         {
-          "word": "preliminary",
-          "phonetic": "/prɪˈlɪmɪnəri/",
-          "pos": "adj.",
-          "zh": "初步的，预备的",
-          "example": "The TGA said the people became severely ill, and preliminary reports suggest the infusions contained glutathione that has not been approved for this use."
+          "word": "detecting",
+          "phonetic": "/dɪˈtektɪŋ/",
+          "pos": "v.",
+          "zh": "发现，察觉（detect的现在分词）",
+          "example": "The supermarket giant switched off online shopping and its Everyday Rewards services on 8 December 2026 after detecting a further cyber incident, which also affected Big W online shopping."
         },
         {
-          "word": "emerge",
-          "phonetic": "/ɪˈmɜːdʒ/",
+          "word": "estimated",
+          "phonetic": "/ˈestɪmeɪtɪd/",
           "pos": "v.",
-          "zh": "出现，浮现（指新情况被发现）",
-          "example": "The regulator is working with state and territory health departments and has warned that more cases could emerge."
+          "zh": "估计，估算（estimate的过去分词）",
+          "example": "Its stores remain open, but some are facing gaps on their shelves, and the company has estimated the hit to sales at about A$180 million."
         }
       ],
       "explain": {
-        "one_liner": "几个人去打“养生点滴”后病得住进医院，澳洲药品监管机构正在查原因。",
+        "one_liner": "Woolworths被黑客攻击后关掉了网上商城，要到新年才能重新开放，损失不小。",
         "facts": [
-          {
-            "icon": "🏥",
-            "name": "至少6人住院",
-            "text": "他们在新州和维州接受了静脉“养生”点滴，之后病得很重。"
-          },
-          {
-            "icon": "🔍",
-            "name": "TGA（治疗用品管理局）",
-            "text": "澳洲管药品和医疗用品的机构，正在调查这件事。"
-          },
-          {
-            "icon": "🧪",
-            "name": "谷胱甘肽",
-            "text": "初步报告显示，点滴里含有未获批准用于这种用途的谷胱甘肽。"
-          },
-          {
-            "icon": "🤝",
-            "name": "联合调查",
-            "text": "TGA正在和各州、领地的卫生部门合作，可能还会发现更多病例。"
-          },
-          {
-            "icon": "⚠️",
-            "name": "出现症状要就医",
-            "text": "打完点滴后如果发烧、发冷、疼痛或头晕，应立即就医。"
-          }
+          {"icon": "🛒", "name": "Woolworths", "text": "澳洲最大的连锁超市之一，旗下还有百货店Big W。"},
+          {"icon": "💻", "name": "网络攻击", "text": "本月遭遇一系列网络攻击，12月8日又发现新的安全事件。"},
+          {"icon": "⏸️", "name": "网购暂停", "text": "网上购物和Everyday Rewards会员服务被关闭，要到新年才恢复。"},
+          {"icon": "🏬", "name": "实体店照常营业", "text": "门店都开着，但有些货架出现缺货。"},
+          {"icon": "💰", "name": "约1.8亿澳元", "text": "公司估计的销售额损失。"},
+          {"icon": "🛵", "name": "DoorDash", "text": "外卖配送平台，顾客暂时可以在上面买部分Woolworths和Big W商品。"}
         ],
         "relations": [
-          {
-            "a": "养生点滴",
-            "b": "6名患者",
-            "type": "bad",
-            "label": "打完后病重住院"
-          },
-          {
-            "a": "TGA",
-            "b": "州和领地卫生部门",
-            "type": "good",
-            "label": "一起调查"
-          },
-          {
-            "a": "未获批准的谷胱甘肽",
-            "b": "病情",
-            "type": "cause",
-            "label": "初步怀疑与此有关"
-          }
+          {"a": "网络攻击", "b": "网上商城", "type": "cause", "label": "导致网购被关闭"},
+          {"a": "网购暂停", "b": "销售额", "type": "bad", "label": "损失约1.8亿澳元"},
+          {"a": "Woolworths", "b": "DoorDash", "type": "good", "label": "临时合作送货"}
         ],
         "points": [
-          "新州和维州至少6人打完“养生”点滴后住院。",
-          "TGA正在调查，初步报告显示点滴里有未获批准用于这种用途的谷胱甘肽。",
-          "TGA和各州、领地卫生部门合作，并提醒可能还有更多病例。",
-          "打完点滴后出现发烧、发冷、疼痛或头晕，要马上就医。"
+          "Woolworths的网上购物要到新年才会恢复。",
+          "12月8日发现新的网络安全事件后，网购和会员服务被关闭，Big W网购也受影响。",
+          "实体店照常营业，但有的货架缺货；公司估计销售损失约1.8亿澳元。",
+          "顾客暂时可以通过DoorDash购买部分商品。"
         ],
-        "relevance": "健康养生是很火的营销赛道，但这类新闻提醒大家：宣传医疗或保健服务时一定要谨慎，不能夸大效果，还要遵守澳洲对医疗类广告的规定。做营销的你如果接触美容、养生类客户，这条新闻就是很好的风险提醒。",
-        "phrase": {
-          "en": "seek urgent medical care",
-          "zh": "立即就医"
-        }
+        "relevance": "对做营销的人来说，这是一个关于“数字渠道风险”和“危机沟通”的真实案例：当网站、App和会员系统突然停掉，品牌要靠线下门店和第三方平台（比如DoorDash）留住顾客。圣诞节前正是零售旺季，竞争对手也可能趁机抢客，值得关注各家超市接下来的营销动作。",
+        "phrase": {"en": "in the meantime", "zh": "在此期间；与此同时"}
       }
     },
     {
       "category": "china",
-      "title_en": "Calligraphy-writing Shiba Inu becomes China's 'most cultured dog'",
-      "title_zh": "南京柴犬“火柴”叼毛笔写字走红，被网友称为“全网最有文化的狗”",
-      "search_zh": "南京 柴犬 火柴 叼毛笔 写字 最有文化的狗 训练两年",
-      "summary_en": "A five-year-old Shiba Inu named Huochai from Nanjing, in eastern China, has become an online star for writing Chinese characters with a brush held in his mouth. Internet users have nicknamed him \"the most cultured dog online\", and his videos have been widely shared. His owner, Mr Sun, said he trained the dog for about two years with short daily sessions, using treats as rewards. Some viewers suspected the videos were made with AI, but the owner denies this and admits that the dog does not actually understand the characters he writes.",
-      "summary_zh": "中国东部南京一只名叫“火柴”的五岁柴犬，因为用嘴叼着毛笔写汉字，成了网络明星。网友给它起了个外号叫“全网最有文化的狗”，它的视频被大量转发。它的主人孙先生说，他用大约两年时间、每天短时间练习来训练这只狗，并用零食作为奖励。有些网友怀疑这些视频是用AI做的，但主人否认了，并承认狗狗其实并不理解自己写的字。",
-      "why_zh": "萌宠视频是全世界都爱看的内容，这条新闻轻松有趣。“cultured（有文化的、有修养的）”和“suspected（怀疑）”都是日常和新闻中很实用的词。",
+      "title_en": "Blizzards and freezing rain bring travel chaos to central and eastern China",
+      "title_zh": "暴雪和冻雨袭击华中华东，800多个航班取消",
+      "search_zh": "华中 华东 暴雪 冻雨 航班取消 武汉天河机场 高铁停运 停课 第二轮雨雪",
+      "summary_en": "Blizzards and freezing rain have brought travel to a near standstill across parts of central and eastern China this week. More than 830 flights were cancelled on Tuesday, December 15, 2026, including 320 at Wuhan's Tianhe airport, according to reports. Some high-speed rail services were suspended, and schools, tourist sites and some highways were closed in several provinces. Forecasters have warned that a second wave of snow and ice is expected to arrive from Thursday.",
+      "summary_zh": "本周，暴雪和冻雨让中国华中和华东部分地区的交通几乎陷入停顿。据报道，2026年12月15日星期二，有超过830个航班被取消，其中武汉天河机场就有320个。部分高铁服务暂停运行，几个省份的学校、旅游景点和部分高速公路也被关闭。气象部门警告说，第二轮雨雪冰冻天气预计将从星期四开始到来。",
+      "why_zh": "冬天回国或在国内出行的人都很关心天气对交通的影响。“standstill（停顿、停滞）”和“suspended（暂停）”是描述交通、服务中断时最常用的词。",
       "image": "",
       "image_credit": "",
-      "source": "South China Morning Post; N Globe News; Dexerto; Sina (南京零距离); FTV News",
-      "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377867/most-cultured-dog-online-chinese-shiba-inu-goes-viral-writing-calligraphy",
+      "source": "Reuters (via US News / Daily Maverick); South China Morning Post; Seoul Economic Daily; DeepArrival; Chiang Rai Times",
+      "url": "https://www.scmp.com/news/china/politics/article/3378101/freezing-blizzards-shut-down-central-china-830-plus-flights-cancelled-storm",
       "vocab": [
         {
-          "word": "cultured",
-          "phonetic": "/ˈkʌltʃəd/",
-          "pos": "adj.",
-          "zh": "有文化的，有教养的",
-          "example": "Internet users have nicknamed him \"the most cultured dog online\", and his videos have been widely shared."
+          "word": "standstill",
+          "phonetic": "/ˈstændstɪl/",
+          "pos": "n.",
+          "zh": "停顿，停滞",
+          "example": "Blizzards and freezing rain have brought travel to a near standstill across parts of central and eastern China this week."
         },
         {
-          "word": "suspected",
-          "phonetic": "/səˈspektɪd/",
+          "word": "suspended",
+          "phonetic": "/səˈspendɪd/",
           "pos": "v.",
-          "zh": "怀疑（suspect的过去式）",
-          "example": "Some viewers suspected the videos were made with AI, but the owner denies this and admits that the dog does not actually understand the characters he writes."
+          "zh": "暂停（suspend的过去分词）",
+          "example": "Some high-speed rail services were suspended, and schools, tourist sites and some highways were closed in several provinces."
         }
       ],
       "explain": {
-        "one_liner": "南京一只柴犬学会了叼着毛笔写字，成了网红，但它其实不懂字的意思。",
+        "one_liner": "华中和华东下大雪、冻雨，飞机、高铁、学校都受影响，周四还有第二轮。",
         "facts": [
-          {
-            "icon": "🐕",
-            "name": "火柴",
-            "text": "南京一只五岁的柴犬。"
-          },
-          {
-            "icon": "🖌️",
-            "name": "叼毛笔写字",
-            "text": "用嘴叼着毛笔写汉字，视频被大量转发。"
-          },
-          {
-            "icon": "📚",
-            "name": "“全网最有文化的狗”",
-            "text": "网友给它起的外号。"
-          },
-          {
-            "icon": "🦴",
-            "name": "训练方法",
-            "text": "主人孙先生训练了大约两年，每天短时间练习，用零食做奖励。"
-          },
-          {
-            "icon": "🤖",
-            "name": "AI质疑",
-            "text": "有人怀疑视频是AI做的，主人否认。"
-          }
+          {"icon": "❄️", "name": "暴雪和冻雨", "text": "本周袭击中国华中和华东部分地区，交通几乎停顿。"},
+          {"icon": "✈️", "name": "830多个航班取消", "text": "12月15日的数字，其中武汉天河机场有320个。"},
+          {"icon": "🚄", "name": "高铁", "text": "部分高铁服务暂停运行。"},
+          {"icon": "🏫", "name": "关闭", "text": "几个省份的学校、旅游景点和部分高速公路关闭。"},
+          {"icon": "🌨️", "name": "第二轮雨雪", "text": "预计从星期四开始。"}
         ],
         "relations": [
-          {
-            "a": "孙先生",
-            "b": "火柴",
-            "type": "good",
-            "label": "两年耐心训练"
-          },
-          {
-            "a": "零食奖励",
-            "b": "写字动作",
-            "type": "cause",
-            "label": "让狗狗学会控笔"
-          },
-          {
-            "a": "部分网友",
-            "b": "视频",
-            "type": "neutral",
-            "label": "怀疑是AI制作"
-          }
+          {"a": "暴雪冻雨", "b": "航班和高铁", "type": "cause", "label": "导致大量取消和停运"},
+          {"a": "恶劣天气", "b": "学校和景点", "type": "bad", "label": "被迫关闭"},
+          {"a": "气象部门", "b": "公众", "type": "neutral", "label": "预警第二轮雨雪"}
         ],
         "points": [
-          "南京五岁柴犬“火柴”会叼毛笔写汉字。",
-          "网友叫它“全网最有文化的狗”，视频被大量转发。",
-          "主人训练了约两年，每天练一小会儿，用零食奖励。",
-          "主人否认视频是AI做的，也承认狗狗不懂字的意思。"
+          "暴雪和冻雨让华中华东部分地区交通几乎停顿。",
+          "12月15日超过830个航班取消，武汉天河机场占320个。",
+          "部分高铁暂停，一些学校、景点和高速公路关闭。",
+          "第二轮雨雪冰冻预计从周四开始。"
         ],
-        "relevance": "萌宠加上中国传统文化，是天然容易爆的内容组合。做营销的你可以从中学到：真实、有反差感的小故事最能打动人；同时，现在网友很容易怀疑内容是AI做的，品牌做宠物或创意内容时，展示幕后过程能增加可信度。",
-        "phrase": {
-          "en": "become an online star",
-          "zh": "成为网红"
-        }
+        "relevance": "很多在澳洲的华人会在年底回国过节，极端天气会直接影响行程安排。对做营销的人来说，天气会突然改变消费和出行需求，比如旅行、航空、保险和外卖类品牌常常需要及时调整宣传和客服信息。",
+        "phrase": {"en": "bring something to a standstill", "zh": "使某事陷入停顿"}
       }
     },
     {
-      "category": "entertainment",
-      "title_en": "Faye Wong surprise-releases her first new record in 23 years",
-      "title_zh": "王菲时隔23年无预告发布新唱片《是名王菲》",
-      "search_zh": "王菲 是名王菲 新专辑 23年 张亚东 无预告",
-      "summary_en": "Chinese pop star Faye Wong surprised fans on Tuesday, December 15, 2026, by releasing her first new studio record in 23 years without any advance promotion. The record, called \"Shi Ming Wang Fei\" (是名王菲), appeared on major music platforms and includes six new songs and two short instrumental pieces. It reunites her with long-time collaborator Zhang Yadong, who led the production. Her previous studio album, \"To Love\", came out in 2003, and the surprise release quickly became a hot topic on Chinese social media.",
-      "summary_zh": "2026年12月15日星期二，华语天后王菲在没有任何提前宣传的情况下，发布了她23年来的第一张全新录音室唱片，给了歌迷一个惊喜。这张名为《是名王菲》的唱片登上了各大音乐平台，收录六首新歌和两段简短的纯音乐。这张唱片让她与长期合作伙伴张亚东再次携手，由张亚东主导制作。她上一张录音室专辑《将爱》发行于2003年，这次突然发片很快成为中国社交媒体上的热门话题。",
-      "why_zh": "王菲“空降”新歌是今天娱乐圈最大的话题，和朋友聊天一定用得上。“promotion（宣传、推广）”是营销人的核心词，“collaborator（合作者）”在娱乐和职场中都很常用。",
+      "category": "world",
+      "title_en": "Tiny shrew is the first new US land mammal in more than 80 years",
+      "title_zh": "科学家发现新品种鼩鼱，为美国80多年来首个新陆地哺乳动物",
+      "search_zh": "美国 新物种 鼩鼱 科罗拉多 圣胡安山 80多年 首个新陆地哺乳动物 科罗拉多大学博尔德分校",
+      "summary_en": "Scientists at the University of Colorado Boulder have described a new species of shrew, the first new land mammal found in the United States in more than 80 years based on newly collected specimens. The tiny animal lives high in the San Juan Mountains of Colorado, and its scientific name, Sorex miipuvuchi, comes from the Ute word for \"tiny\". Only nine individuals have been found, at two sites, despite more than 125,000 trap nights. Researchers say the shrew may need conservation attention because of its very small range, and they plan further surveys to map where it lives.",
+      "summary_zh": "科罗拉多大学博尔德分校的科学家描述了一种新的鼩鼱，这是80多年来美国根据新采集的标本发现的第一种新陆地哺乳动物。这种小动物生活在科罗拉多州圣胡安山脉的高处，它的学名Sorex miipuvuchi来自尤特语中表示“小小的”的词。尽管研究人员设置陷阱累计超过12.5万个“陷阱夜”，也只在两个地点找到了九只。研究人员表示，由于它的分布范围非常小，这种鼩鼱可能需要保护，他们计划进一步调查，弄清它到底生活在哪些地方。",
+      "why_zh": "“现代还能发现新哺乳动物”本身就是很有意思的冷知识。“specimens（标本、样本）”和“conservation（保护）”是科学和环保新闻中的常见词。",
       "image": "",
       "image_credit": "",
-      "source": "Guangming Online (光明网); ifeng (凤凰网); RADII; Dimsum Daily; Sina Entertainment",
-      "url": "https://m.gmw.cn/2026-12/15/content_1304595255.htm",
+      "source": "Gizmodo; New Atlas; Interesting Engineering; Newswise (CU Boulder); Axios Boulder; IFLScience",
+      "url": "https://newatlas.com/biology/first-us-land-mammal",
       "vocab": [
         {
-          "word": "promotion",
-          "phonetic": "/prəˈməʊʃn/",
+          "word": "specimens",
+          "phonetic": "/ˈspesɪmənz/",
           "pos": "n.",
-          "zh": "宣传，推广",
-          "example": "Chinese pop star Faye Wong surprised fans on Tuesday, December 15, 2026, by releasing her first new studio record in 23 years without any advance promotion."
+          "zh": "标本，样本（specimen的复数）",
+          "example": "Scientists at the University of Colorado Boulder have described a new species of shrew, the first new land mammal found in the United States in more than 80 years based on newly collected specimens."
         },
         {
-          "word": "collaborator",
-          "phonetic": "/kəˈlæbəreɪtə(r)/",
+          "word": "conservation",
+          "phonetic": "/ˌkɒnsəˈveɪʃn/",
           "pos": "n.",
-          "zh": "合作者，合作伙伴",
-          "example": "It reunites her with long-time collaborator Zhang Yadong, who led the production."
+          "zh": "（对自然环境、动植物的）保护",
+          "example": "Researchers say the shrew may need conservation attention because of its very small range, and they plan further surveys to map where it lives."
         }
-      ]
+      ],
+      "explain": {
+        "one_liner": "美国科学家在科罗拉多山里发现了一种新的小鼩鼱，是80多年来美国第一种新陆地哺乳动物。",
+        "facts": [
+          {"icon": "🐭", "name": "鼩鼱", "text": "一种很小的哺乳动物，长得像老鼠，但不是老鼠。"},
+          {"icon": "🎓", "name": "科罗拉多大学博尔德分校", "text": "描述这个新物种的科学家来自这所大学。"},
+          {"icon": "⛰️", "name": "圣胡安山脉", "text": "位于科罗拉多州，这种鼩鼱生活在山的高处。"},
+          {"icon": "🔤", "name": "Sorex miipuvuchi", "text": "它的学名，来自尤特语里“小小的”这个词。"},
+          {"icon": "🔢", "name": "只找到九只", "text": "在两个地点，累计超过12.5万个“陷阱夜”。"}
+        ],
+        "relations": [
+          {"a": "科学家", "b": "新鼩鼱", "type": "good", "label": "根据新标本描述新物种"},
+          {"a": "分布范围很小", "b": "保护需要", "type": "cause", "label": "可能需要特别保护"},
+          {"a": "研究人员", "b": "圣胡安山脉", "type": "neutral", "label": "计划进一步调查"}
+        ],
+        "points": [
+          "这是80多年来美国根据新采集标本发现的第一种新陆地哺乳动物。",
+          "它生活在科罗拉多州圣胡安山脉的高处，学名来自尤特语的“小小的”。",
+          "虽然设了大量陷阱，只在两个地点找到九只。",
+          "因为分布范围很小，它可能需要保护，科学家会继续调查。"
+        ],
+        "relevance": "“80多年来第一次”这样的数字和“小小的”这种可爱的名字，让一条科学新闻也能在全球传播。做营销的人可以学习这种讲故事的方式：一个清楚的“第一次”加上一个容易记住的名字，就能让专业内容变得有吸引力。",
+        "phrase": {"en": "the first in more than 80 years", "zh": "80多年来的第一次"}
+      }
     }
   ]
 }

@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T01:54:34+11:00",
+  "items": [
+    {
+      "category": "markets",
+      "title_en": "Woolworths keeps online shopping offline until the new year after cyber attacks",
+      "title_zh": "遭网络攻击后，Woolworths网上购物要到新年才能恢复",
+      "search_zh": "Woolworths 网络攻击 网上购物 新年 恢复 Big W DoorDash 1.8亿澳元",
+      "summary_en": "Woolworths has told the Australian Securities Exchange that its online shopping services will not return until the new year, after a series of cyber attacks this month. The supermarket giant switched off online shopping and its Everyday Rewards services on 8 December 2026 after detecting a further cyber incident, which also affected Big W online shopping. Its stores remain open, but some are facing gaps on their shelves, and the company has estimated the hit to sales at about A$180 million. In the meantime, customers can order a range of Woolworths and Big W products through the delivery app DoorDash.",
+      "summary_zh": "Woolworths已告知澳大利亚证券交易所，在本月遭受一系列网络攻击后，其网上购物服务要到新年才会恢复。这家超市巨头在2026年12月8日发现又一起网络安全事件后，关闭了网上购物和Everyday Rewards会员服务，Big W的网上购物也受到影响。它的实体店仍在营业，但有些门店货架出现缺货，公司估计销售额因此损失约1.8亿澳元。在此期间，顾客可以通过外卖配送平台DoorDash订购部分Woolworths和Big W的商品。",
+      "why_zh": "Woolworths是澳洲人每天都会去的超市，这件事直接影响你的日常购物。“detect（发现、察觉）”和“estimate（估计）”是商业和新闻里非常高频的动词。",
+      "image": "",
+      "image_credit": "",
+      "source": "ABC News; France 24; Forbes Australia; Inside Retail; The Nightly",
+      "url": "https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788",
+      "vocab": [
+        {
+          "word": "detecting",
+          "phonetic": "/dɪˈtektɪŋ/",
+          "pos": "v.",
+          "zh": "发现，察觉（detect的现在分词）",
+          "example": "The supermarket giant switched off online shopping and its Everyday Rewards services on 8 December 2026 after detecting a further cyber incident, which also affected Big W online shopping."
+        },
+        {
+          "word": "estimated",
+          "phonetic": "/ˈestɪmeɪtɪd/",
+          "pos": "v.",
+          "zh": "估计，估算（estimate的过去分词）",
+          "example": "Its stores remain open, but some are facing gaps on their shelves, and the company has estimated the hit to sales at about A$180 million."
+        }
+      ],
+      "explain": {
+        "one_liner": "Woolworths被黑客攻击后关掉了网上商城，要到新年才能重新开放，损失不小。",
+        "facts": [
+          {"icon": "🛒", "name": "Woolworths", "text": "澳洲最大的连锁超市之一，旗下还有百货店Big W。"},
+          {"icon": "💻", "name": "网络攻击", "text": "本月遭遇一系列网络攻击，12月8日又发现新的安全事件。"},
+          {"icon": "⏸️", "name": "网购暂停", "text": "网上购物和Everyday Rewards会员服务被关闭，要到新年才恢复。"},
+          {"icon": "🏬", "name": "实体店照常营业", "text": "门店都开着，但有些货架出现缺货。"},
+          {"icon": "💰", "name": "约1.8亿澳元", "text": "公司估计的销售额损失。"},
+          {"icon": "🛵", "name": "DoorDash", "text": "外卖配送平台，顾客暂时可以在上面买部分Woolworths和Big W商品。"}
+        ],
+        "relations": [
+          {"a": "网络攻击", "b": "网上商城", "type": "cause", "label": "导致网购被关闭"},
+          {"a": "网购暂停", "b": "销售额", "type": "bad", "label": "损失约1.8亿澳元"},
+          {"a": "Woolworths", "b": "DoorDash", "type": "good", "label": "临时合作送货"}
+        ],
+        "points": [
+          "Woolworths的网上购物要到新年才会恢复。",
+          "12月8日发现新的网络安全事件后，网购和会员服务被关闭，Big W网购也受影响。",
+          "实体店照常营业，但有的货架缺货；公司估计销售损失约1.8亿澳元。",
+          "顾客暂时可以通过DoorDash购买部分商品。"
+        ],
+        "relevance": "对做营销的人来说，这是一个关于“数字渠道风险”和“危机沟通”的真实案例：当网站、App和会员系统突然停掉，品牌要靠线下门店和第三方平台（比如DoorDash）留住顾客。圣诞节前正是零售旺季，竞争对手也可能趁机抢客，值得关注各家超市接下来的营销动作。",
+        "phrase": {"en": "in the meantime", "zh": "在此期间；与此同时"}
+      }
+    },
+    {
+      "category": "china",
+      "title_en": "Blizzards and freezing rain bring travel chaos to central and eastern China",
+      "title_zh": "暴雪和冻雨袭击华中华东，800多个航班取消",
+      "search_zh": "华中 华东 暴雪 冻雨 航班取消 武汉天河机场 高铁停运 停课 第二轮雨雪",
+      "summary_en": "Blizzards and freezing rain have brought travel to a near standstill across parts of central and eastern China this week. More than 830 flights were cancelled on Tuesday, December 15, 2026, including 320 at Wuhan's Tianhe airport, according to reports. Some high-speed rail services were suspended, and schools, tourist sites and some highways were closed in several provinces. Forecasters have warned that a second wave of snow and ice is expected to arrive from Thursday.",
+      "summary_zh": "本周，暴雪和冻雨让中国华中和华东部分地区的交通几乎陷入停顿。据报道，2026年12月15日星期二，有超过830个航班被取消，其中武汉天河机场就有320个。部分高铁服务暂停运行，几个省份的学校、旅游景点和部分高速公路也被关闭。气象部门警告说，第二轮雨雪冰冻天气预计将从星期四开始到来。",
+      "why_zh": "冬天回国或在国内出行的人都很关心天气对交通的影响。“standstill（停顿、停滞）”和“suspended（暂停）”是描述交通、服务中断时最常用的词。",
+      "image": "",
+      "image_credit": "",
+      "source": "Reuters (via US News / Daily Maverick); South China Morning Post; Seoul Economic Daily; DeepArrival; Chiang Rai Times",
+      "url": "https://www.scmp.com/news/china/politics/article/3378101/freezing-blizzards-shut-down-central-china-830-plus-flights-cancelled-storm",
+      "vocab": [
+        {
+          "word": "standstill",
+          "phonetic": "/ˈstændstɪl/",
+          "pos": "n.",
+          "zh": "停顿，停滞",
+          "example": "Blizzards and freezing rain have brought travel to a near standstill across parts of central and eastern China this week."
+        },
+        {
+          "word": "suspended",
+          "phonetic": "/səˈspendɪd/",
+          "pos": "v.",
+          "zh": "暂停（suspend的过去分词）",
+          "example": "Some high-speed rail services were suspended, and schools, tourist sites and some highways were closed in several provinces."
+        }
+      ],
+      "explain": {
+        "one_liner": "华中和华东下大雪、冻雨，飞机、高铁、学校都受影响，周四还有第二轮。",
+        "facts": [
+          {"icon": "❄️", "name": "暴雪和冻雨", "text": "本周袭击中国华中和华东部分地区，交通几乎停顿。"},
+          {"icon": "✈️", "name": "830多个航班取消", "text": "12月15日的数字，其中武汉天河机场有320个。"},
+          {"icon": "🚄", "name": "高铁", "text": "部分高铁服务暂停运行。"},
+          {"icon": "🏫", "name": "关闭", "text": "几个省份的学校、旅游景点和部分高速公路关闭。"},
+          {"icon": "🌨️", "name": "第二轮雨雪", "text": "预计从星期四开始。"}
+        ],
+        "relations": [
+          {"a": "暴雪冻雨", "b": "航班和高铁", "type": "cause", "label": "导致大量取消和停运"},
+          {"a": "恶劣天气", "b": "学校和景点", "type": "bad", "label": "被迫关闭"},
+          {"a": "气象部门", "b": "公众", "type": "neutral", "label": "预警第二轮雨雪"}
+        ],
+        "points": [
+          "暴雪和冻雨让华中华东部分地区交通几乎停顿。",
+          "12月15日超过830个航班取消，武汉天河机场占320个。",
+          "部分高铁暂停，一些学校、景点和高速公路关闭。",
+          "第二轮雨雪冰冻预计从周四开始。"
+        ],
+        "relevance": "很多在澳洲的华人会在年底回国过节，极端天气会直接影响行程安排。对做营销的人来说，天气会突然改变消费和出行需求，比如旅行、航空、保险和外卖类品牌常常需要及时调整宣传和客服信息。",
+        "phrase": {"en": "bring something to a standstill", "zh": "使某事陷入停顿"}
+      }
+    },
+    {
+      "category": "world",
+      "title_en": "Tiny shrew is the first new US land mammal in more than 80 years",
+      "title_zh": "科学家发现新品种鼩鼱，为美国80多年来首个新陆地哺乳动物",
+      "search_zh": "美国 新物种 鼩鼱 科罗拉多 圣胡安山 80多年 首个新陆地哺乳动物 科罗拉多大学博尔德分校",
+      "summary_en": "Scientists at the University of Colorado Boulder have described a new species of shrew, the first new land mammal found in the United States in more than 80 years based on newly collected specimens. The tiny animal lives high in the San Juan Mountains of Colorado, and its scientific name, Sorex miipuvuchi, comes from the Ute word for \"tiny\". Only nine individuals have been found, at two sites, despite more than 125,000 trap nights. Researchers say the shrew may need conservation attention because of its very small range, and they plan further surveys to map where it lives.",
+      "summary_zh": "科罗拉多大学博尔德分校的科学家描述了一种新的鼩鼱，这是80多年来美国根据新采集的标本发现的第一种新陆地哺乳动物。这种小动物生活在科罗拉多州圣胡安山脉的高处，它的学名Sorex miipuvuchi来自尤特语中表示“小小的”的词。尽管研究人员设置陷阱累计超过12.5万个“陷阱夜”，也只在两个地点找到了九只。研究人员表示，由于它的分布范围非常小，这种鼩鼱可能需要保护，他们计划进一步调查，弄清它到底生活在哪些地方。",
+      "why_zh": "“现代还能发现新哺乳动物”本身就是很有意思的冷知识。“specimens（标本、样本）”和“conservation（保护）”是科学和环保新闻中的常见词。",
+      "image": "",
+      "image_credit": "",
+      "source": "Gizmodo; New Atlas; Interesting Engineering; Newswise (CU Boulder); Axios Boulder; IFLScience",
+      "url": "https://newatlas.com/biology/first-us-land-mammal",
+      "vocab": [
+        {
+          "word": "specimens",
+          "phonetic": "/ˈspesɪmənz/",
+          "pos": "n.",
+          "zh": "标本，样本（specimen的复数）",
+          "example": "Scientists at the University of Colorado Boulder have described a new species of shrew, the first new land mammal found in the United States in more than 80 years based on newly collected specimens."
+        },
+        {
+          "word": "conservation",
+          "phonetic": "/ˌkɒnsəˈveɪʃn/",
+          "pos": "n.",
+          "zh": "（对自然环境、动植物的）保护",
+          "example": "Researchers say the shrew may need conservation attention because of its very small range, and they plan further surveys to map where it lives."
+        }
+      ],
+      "explain": {
+        "one_liner": "美国科学家在科罗拉多山里发现了一种新的小鼩鼱，是80多年来美国第一种新陆地哺乳动物。",
+        "facts": [
+          {"icon": "🐭", "name": "鼩鼱", "text": "一种很小的哺乳动物，长得像老鼠，但不是老鼠。"},
+          {"icon": "🎓", "name": "科罗拉多大学博尔德分校", "text": "描述这个新物种的科学家来自这所大学。"},
+          {"icon": "⛰️", "name": "圣胡安山脉", "text": "位于科罗拉多州，这种鼩鼱生活在山的高处。"},
+          {"icon": "🔤", "name": "Sorex miipuvuchi", "text": "它的学名，来自尤特语里“小小的”这个词。"},
+          {"icon": "🔢", "name": "只找到九只", "text": "在两个地点，累计超过12.5万个“陷阱夜”。"}
+        ],
+        "relations": [
+          {"a": "科学家", "b": "新鼩鼱", "type": "good", "label": "根据新标本描述新物种"},
+          {"a": "分布范围很小", "b": "保护需要", "type": "cause", "label": "可能需要特别保护"},
+          {"a": "研究人员", "b": "圣胡安山脉", "type": "neutral", "label": "计划进一步调查"}
+        ],
+        "points": [
+          "这是80多年来美国根据新采集标本发现的第一种新陆地哺乳动物。",
+          "它生活在科罗拉多州圣胡安山脉的高处，学名来自尤特语的“小小的”。",
+          "虽然设了大量陷阱，只在两个地点找到九只。",
+          "因为分布范围很小，它可能需要保护，科学家会继续调查。"
+        ],
+        "relevance": "“80多年来第一次”这样的数字和“小小的”这种可爱的名字，让一条科学新闻也能在全球传播。做营销的人可以学习这种讲故事的方式：一个清楚的“第一次”加上一个容易记住的名字，就能让专业内容变得有吸引力。",
+        "phrase": {"en": "the first in more than 80 years", "zh": "80多年来的第一次"}
+      }
+    }
+  ]
+}
