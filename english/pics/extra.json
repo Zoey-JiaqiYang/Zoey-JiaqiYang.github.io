@@ -12167,5 +12167,208 @@
         ]
       }
     ]
+  },
+  {
+    "id": "fairy-tale",
+    "added": "2026-12-17",
+    "name": "童话与角色",
+    "icon": "🏰",
+    "prompt": "这个角色怎么说？",
+    "items": [
+      {
+        "emoji": "🧙",
+        "w": "wizard",
+        "ph": "/ˈwɪzəd/",
+        "pos": "n.",
+        "zh": "巫师；高手",
+        "ex": "She's a real wizard with Excel.",
+        "tip": "be a wizard at sth = 某方面很厉害",
+        "accept": [
+          "wizard",
+          "magician",
+          "sorcerer"
+        ],
+        "near": [
+          "genie"
+        ]
+      },
+      {
+        "emoji": "🧚",
+        "w": "fairy",
+        "ph": "/ˈfeəri/",
+        "pos": "n.",
+        "zh": "仙女，小精灵",
+        "ex": "Their wedding was like a fairy tale.",
+        "tip": "fairy tale 童话；fairy lights 彩灯串",
+        "accept": [
+          "fairy",
+          "fairy tale"
+        ],
+        "near": [
+          "elf"
+        ]
+      },
+      {
+        "emoji": "🧛",
+        "w": "vampire",
+        "ph": "/ˈvæmpaɪə/",
+        "pos": "n.",
+        "zh": "吸血鬼",
+        "ex": "Standby power is a real energy vampire.",
+        "tip": "energy vampire 偷电器/消耗精力的人",
+        "accept": [
+          "vampire",
+          "vampires"
+        ],
+        "near": [
+          "zombie"
+        ]
+      },
+      {
+        "emoji": "🧜",
+        "w": "mermaid",
+        "ph": "/ˈmɜːmeɪd/",
+        "pos": "n.",
+        "zh": "美人鱼",
+        "ex": "The Little Mermaid is a classic fairy tale.",
+        "tip": "merman 男人鱼",
+        "accept": [
+          "mermaid",
+          "merman"
+        ],
+        "near": [
+          "fairy"
+        ]
+      },
+      {
+        "emoji": "🧞",
+        "w": "genie",
+        "ph": "/ˈdʒiːni/",
+        "pos": "n.",
+        "zh": "（神灯里的）精灵",
+        "ex": "You can't put the genie back in the bottle.",
+        "tip": "比喻：事情已经发生无法挽回",
+        "accept": [
+          "genie",
+          "genie in a bottle"
+        ],
+        "near": [
+          "wizard"
+        ]
+      },
+      {
+        "emoji": "🧟",
+        "w": "zombie",
+        "ph": "/ˈzɒmbi/",
+        "pos": "n.",
+        "zh": "僵尸；行尸走肉般的人",
+        "ex": "I'm a total zombie before my morning coffee.",
+        "tip": "比喻：没精神",
+        "accept": [
+          "zombie",
+          "zombies"
+        ],
+        "near": [
+          "vampire"
+        ]
+      },
+      {
+        "emoji": "🦸",
+        "w": "superhero",
+        "ph": "/ˈsuːpəhɪərəʊ/",
+        "pos": "n.",
+        "zh": "超级英雄",
+        "ex": "The nurses were the real superheroes.",
+        "tip": "superpower 超能力",
+        "accept": [
+          "superhero",
+          "hero"
+        ],
+        "near": [
+          "villain"
+        ]
+      },
+      {
+        "emoji": "🦹",
+        "w": "villain",
+        "ph": "/ˈvɪlən/",
+        "pos": "n.",
+        "zh": "反派，坏人",
+        "ex": "In this story, the landlord is the villain.",
+        "tip": "villain era（网络梗）= 开始不再讨好别人",
+        "accept": [
+          "villain",
+          "baddie",
+          "bad guy"
+        ],
+        "near": [
+          "superhero"
+        ]
+      },
+      {
+        "emoji": "🥷",
+        "w": "ninja",
+        "ph": "/ˈnɪndʒə/",
+        "pos": "n.",
+        "zh": "忍者；高手",
+        "ex": "He's a ninja at fixing bugs.",
+        "tip": "Excel ninja / marketing ninja 招聘广告常见",
+        "accept": [
+          "ninja",
+          "ninjas"
+        ],
+        "near": [
+          "wizard"
+        ]
+      },
+      {
+        "emoji": "🤡",
+        "w": "clown",
+        "ph": "/klaʊn/",
+        "pos": "n./v.",
+        "zh": "小丑；耍宝",
+        "ex": "Stop clowning around and help me.",
+        "tip": "clown around 胡闹",
+        "accept": [
+          "clown",
+          "clowning"
+        ],
+        "near": [
+          "ninja"
+        ]
+      },
+      {
+        "emoji": "🧝",
+        "w": "elf",
+        "ph": "/elf/",
+        "pos": "n.",
+        "zh": "精灵；圣诞老人的小帮手",
+        "ex": "Santa's elves make the toys.",
+        "tip": "复数 elves",
+        "accept": [
+          "elf",
+          "elves"
+        ],
+        "near": [
+          "fairy"
+        ]
+      },
+      {
+        "emoji": "👸",
+        "w": "princess",
+        "ph": "/prɪnˈses/",
+        "pos": "n.",
+        "zh": "公主",
+        "ex": "She was treated like a princess on her birthday.",
+        "tip": "princess treatment 被宠",
+        "accept": [
+          "princess",
+          "queen"
+        ],
+        "near": [
+          "mermaid"
+        ]
+      }
+    ]
   }
 ]
