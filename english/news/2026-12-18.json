@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T01:56:56+11:00",
+  "items": [
+    {
+      "category": "australia",
+      "title_en": "Australia's unemployment rate dips to 4.8% as part-time jobs rise",
+      "title_zh": "澳大利亚11月失业率小幅降至4.8%，兼职岗位增加",
+      "search_zh": "澳大利亚 11月 失业率 4.8% 兼职 全职 澳大利亚统计局",
+      "summary_en": "Australia's unemployment rate fell slightly to 4.8% in November 2026, down from 4.9% in October, according to the Australian Bureau of Statistics. The result was better than many economists had expected, as they had forecast the rate to stay at 4.9%. Around 18,000 more people were employed, but the mix changed: full-time jobs fell by about 42,000 while part-time jobs rose by about 60,000. Some analysts warned that the job market remains under pressure, because the growth came from part-time rather than full-time work.",
+      "summary_zh": "根据澳大利亚统计局的数据，2026年11月澳大利亚失业率从10月的4.9%小幅下降到4.8%。这个结果好于许多经济学家的预期，他们原本预测失业率会保持在4.9%。就业人数增加了大约1.8万人，但结构发生了变化：全职岗位减少了约4.2万个，兼职岗位则增加了约6万个。一些分析人士提醒，就业市场仍然承受压力，因为增长来自兼职而不是全职工作。",
+      "why_zh": "失业率直接关系到找工作、加薪和整体消费气氛，在澳洲工作的人都值得了解。“slightly（稍微）”和“forecast（预测）”是经济新闻里最常见的词。",
+      "image": "",
+      "image_credit": "",
+      "source": "ABC News; Australian Bureau of Statistics; Capital Brief; Savings.com.au; Proactive Investors; Trading Economics",
+      "url": "https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572",
+      "vocab": [
+        {
+          "word": "slightly",
+          "phonetic": "/ˈslaɪtli/",
+          "pos": "adv.",
+          "zh": "稍微，略微",
+          "example": "Australia's unemployment rate fell slightly to 4.8% in November 2026, down from 4.9% in October, according to the Australian Bureau of Statistics."
+        },
+        {
+          "word": "forecast",
+          "phonetic": "/ˈfɔːkɑːst/",
+          "pos": "v.",
+          "zh": "预测，预报（过去式与原形相同）",
+          "example": "The result was better than many economists had expected, as they had forecast the rate to stay at 4.9%."
+        }
+      ],
+      "explain": {
+        "one_liner": "澳洲11月失业率从4.9%降到4.8%，比预期好，但新增的主要是兼职工作。",
+        "facts": [
+          {
+            "icon": "📉",
+            "name": "失业率4.8%",
+            "text": "2026年11月的数字，10月是4.9%。"
+          },
+          {
+            "icon": "🏛️",
+            "name": "澳大利亚统计局（ABS）",
+            "text": "负责公布就业数据的官方机构。"
+          },
+          {
+            "icon": "🔮",
+            "name": "经济学家预期",
+            "text": "很多人原本以为失业率会保持在4.9%。"
+          },
+          {
+            "icon": "👥",
+            "name": "就业人数",
+            "text": "大约增加了1.8万人。"
+          },
+          {
+            "icon": "⚖️",
+            "name": "全职 vs 兼职",
+            "text": "全职减少约4.2万个，兼职增加约6万个。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "兼职岗位增加",
+            "b": "失业率",
+            "type": "cause",
+            "label": "带动失业率小幅下降"
+          },
+          {
+            "a": "全职岗位减少",
+            "b": "就业市场",
+            "type": "bad",
+            "label": "显示仍有压力"
+          },
+          {
+            "a": "实际数据",
+            "b": "经济学家预期",
+            "type": "good",
+            "label": "好于预期"
+          }
+        ],
+        "points": [
+          "11月失业率从4.9%小幅降到4.8%。",
+          "结果好于经济学家“保持4.9%”的预测。",
+          "就业人数增加约1.8万，但全职减少、兼职增加。",
+          "分析人士认为就业市场仍有压力。"
+        ],
+        "relevance": "就业情况会影响大家的收入和消费信心。做营销的人可以留意：如果更多人做兼职、收入不稳定，消费者可能更看重性价比和优惠活动，品牌在圣诞和新年促销时也要考虑这种心态。",
+        "phrase": {
+          "en": "better than expected",
+          "zh": "好于预期"
+        }
+      }
+    },
+    {
+      "category": "china",
+      "title_en": "Harbin Ice-Snow World opens with a record-sized park and a Disney Frozen zone",
+      "title_zh": "第28届哈尔滨冰雪大世界开园，首次携手迪士尼打造《冰雪奇缘》主题区",
+      "search_zh": "哈尔滨冰雪大世界 开园 第二十八届 冰雪奇缘 迪士尼 125万平方米",
+      "summary_en": "The 28th Harbin Ice-Snow World, one of China's best-known winter theme parks, opened to visitors on Wednesday, 16 December 2026. This season the park has grown to a record 1.25 million square metres and uses about 400,000 cubic metres of ice and snow. One of the biggest highlights is a new zone inspired by Disney's Frozen, the park's first collaboration with Disney, where Elsa, Anna and Olaf appear as ice sculptures. The park is a key draw for Harbin's winter tourism season, which brings visitors from across China and overseas.",
+      "summary_zh": "第28届哈尔滨冰雪大世界是中国最有名的冬季主题乐园之一，于2026年12月16日星期三开园迎客。本季园区面积扩大到创纪录的125万平方米，用冰用雪量约40万立方米。最大的看点之一是一个以迪士尼《冰雪奇缘》为灵感的新主题区，这是园区第一次与迪士尼合作，艾莎、安娜和雪宝都以冰雕的形式出现。冰雪大世界是哈尔滨冬季旅游季的重要招牌，吸引来自全国各地和海外的游客。",
+      "why_zh": "冰雪大世界是很多人冬天回国旅行的热门目的地，和迪士尼的联名也很有话题性。“highlights（亮点）”和“collaboration（合作）”是旅游和品牌新闻里的高频词。",
+      "image": "",
+      "image_credit": "",
+      "source": "Xinhua; China.org.cn; China Daily; The Paper; Tencent News; KKday; WDWinfo",
+      "url": "https://english.news.cn/20261217/d3734ca7fbec4fba9717b17ed82c19dd/c.html",
+      "vocab": [
+        {
+          "word": "highlights",
+          "phonetic": "/ˈhaɪlaɪts/",
+          "pos": "n.",
+          "zh": "亮点，最精彩的部分（highlight的复数）",
+          "example": "One of the biggest highlights is a new zone inspired by Disney's Frozen, the park's first collaboration with Disney, where Elsa, Anna and Olaf appear as ice sculptures."
+        },
+        {
+          "word": "record",
+          "phonetic": "/ˈrekɔːd/",
+          "pos": "adj.",
+          "zh": "创纪录的",
+          "example": "This season the park has grown to a record 1.25 million square metres and uses about 400,000 cubic metres of ice and snow."
+        }
+      ],
+      "explain": {
+        "one_liner": "哈尔滨冰雪大世界12月16日开园，园区更大了，还第一次和迪士尼合作做了《冰雪奇缘》主题区。",
+        "facts": [
+          {
+            "icon": "❄️",
+            "name": "哈尔滨冰雪大世界",
+            "text": "中国最有名的冬季主题乐园之一，今年是第28届。"
+          },
+          {
+            "icon": "📅",
+            "name": "开园日期",
+            "text": "2026年12月16日（星期三）。"
+          },
+          {
+            "icon": "📏",
+            "name": "125万平方米",
+            "text": "创纪录的园区面积，用冰用雪约40万立方米。"
+          },
+          {
+            "icon": "👸",
+            "name": "《冰雪奇缘》主题区",
+            "text": "园区第一次与迪士尼合作，艾莎、安娜和雪宝变成了冰雕。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "冰雪大世界",
+            "b": "迪士尼",
+            "type": "good",
+            "label": "首次合作打造主题区"
+          },
+          {
+            "a": "园区扩大",
+            "b": "游客体验",
+            "type": "cause",
+            "label": "更多可玩的空间"
+          }
+        ],
+        "points": [
+          "第28届冰雪大世界于12月16日开园。",
+          "园区扩大到创纪录的125万平方米。",
+          "新的《冰雪奇缘》主题区是园区和迪士尼的第一次合作。"
+        ],
+        "relevance": "这是一个典型的“地方旅游 + 国际IP”联名案例：用大家熟悉的艾莎和雪宝给冰雪旅游带来新鲜感和社交媒体话题。做营销的人可以学习它如何用联名和“创纪录”的数字来吸引游客。",
+        "phrase": {
+          "en": "inspired by",
+          "zh": "以……为灵感"
+        }
+      }
+    },
+    {
+      "category": "world",
+      "title_en": "Banksy confirms new mural of a smiling balloon crashing into pylons in Wales",
+      "title_zh": "班克西确认威尔士新壁画出自他手：笑脸热气球撞上电塔",
+      "search_zh": "班克西 Banksy 威尔士 纽波特 新壁画 热气球 电塔 The office party",
+      "summary_en": "The street artist Banksy has confirmed that a new mural on the side of a shop in Newport, Wales, is his work. He settled the question on Wednesday, 16 December 2026, by posting a photo of the piece on Instagram with the caption \"The office party\". The mural shows a yellow hot-air balloon with a smiley face crashing into two electricity pylons. It appeared on the wall of a mobile phone and vape shop in November, and people had been wondering for weeks whether it was a genuine Banksy.",
+      "summary_zh": "街头艺术家班克西确认，威尔士纽波特一家商店外墙上的新壁画是他的作品。2026年12月16日星期三，他在Instagram上发布了这幅作品的照片，配文“The office party（办公室派对）”，为这个问题画上了句号。壁画画的是一个带笑脸的黄色热气球撞上了两座电塔。它在11月出现在一家手机和电子烟商店的墙上，几个星期以来，人们一直在猜它到底是不是班克西的真迹。",
+      "why_zh": "班克西是全球最神秘、最有话题度的艺术家之一，每次“认领”作品都会引起关注。“settle（解决、了结）”和“genuine（真正的）”是生活中很实用的词。",
+      "image": "",
+      "image_credit": "",
+      "source": "The Irish Times; AOL; Yahoo News; Philstar; Particle; Arts & Voices",
+      "url": "https://www.irishtimes.com/world/uk/2026/12/17/banksy-confirms-new-mural-on-newport-vape-shop-is-his-work/",
+      "vocab": [
+        {
+          "word": "settled",
+          "phonetic": "/ˈsetld/",
+          "pos": "v.",
+          "zh": "解决，了结（settle的过去式）",
+          "example": "He settled the question on Wednesday, 16 December 2026, by posting a photo of the piece on Instagram with the caption \"The office party\"."
+        },
+        {
+          "word": "genuine",
+          "phonetic": "/ˈdʒenjuɪn/",
+          "pos": "adj.",
+          "zh": "真正的，非伪造的",
+          "example": "It appeared on the wall of a mobile phone and vape shop in November, and people had been wondering for weeks whether it was a genuine Banksy."
+        }
+      ],
+      "explain": {
+        "one_liner": "英国威尔士一家小店墙上出现的壁画，终于被班克西本人在Instagram上“认领”了。",
+        "facts": [
+          {
+            "icon": "🎨",
+            "name": "班克西（Banksy）",
+            "text": "非常有名的街头艺术家，作品常常突然出现在街头。"
+          },
+          {
+            "icon": "📍",
+            "name": "纽波特，威尔士",
+            "text": "壁画所在的城市，画在一家手机和电子烟商店的外墙上。"
+          },
+          {
+            "icon": "🎈",
+            "name": "壁画内容",
+            "text": "一个带笑脸的黄色热气球撞上两座电塔。"
+          },
+          {
+            "icon": "📱",
+            "name": "Instagram确认",
+            "text": "2026年12月16日发布照片，配文“The office party”。"
+          },
+          {
+            "icon": "🗓️",
+            "name": "11月出现",
+            "text": "壁画11月出现后，大家猜了好几个星期。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "班克西",
+            "b": "Instagram",
+            "type": "neutral",
+            "label": "通过发帖确认作品"
+          },
+          {
+            "a": "确认消息",
+            "b": "外界猜测",
+            "type": "cause",
+            "label": "结束了“是不是真迹”的疑问"
+          },
+          {
+            "a": "壁画",
+            "b": "小商店",
+            "type": "good",
+            "label": "让这家店受到关注"
+          }
+        ],
+        "points": [
+          "班克西确认威尔士纽波特的新壁画是他画的。",
+          "他12月16日在Instagram上发照片，配文“The office party”。",
+          "画面是一个笑脸黄色热气球撞上两座电塔。",
+          "壁画11月就出现了，大家一直在猜是不是真迹。"
+        ],
+        "relevance": "班克西几乎不露面，却能靠“先神秘出现、再在社交媒体上确认”制造持续的话题。这对做营销的人是很好的启发：悬念、时机和一句简短有趣的配文，往往比大张旗鼓的宣传更能引发讨论。",
+        "phrase": {
+          "en": "settle the question",
+          "zh": "解决（某个）问题；给疑问画上句号"
+        }
+      }
+    }
+  ]
+}
