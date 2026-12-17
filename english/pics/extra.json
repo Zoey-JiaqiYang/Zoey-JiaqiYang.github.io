@@ -12370,5 +12370,213 @@
         ]
       }
     ]
+  },
+  {
+    "id": "people-actions",
+    "added": "2026-12-18",
+    "name": "人物动作",
+    "icon": "🏃",
+    "prompt": "这个动作怎么说？",
+    "items": [
+      {
+        "emoji": "🚶",
+        "w": "stroll",
+        "ph": "/strəʊl/",
+        "pos": "v./n.",
+        "zh": "散步，溜达",
+        "ex": "Let's go for a stroll along the foreshore.",
+        "tip": "foreshore 澳洲指海边步道/滩",
+        "accept": [
+          "stroll",
+          "go for a walk",
+          "wander"
+        ],
+        "near": [
+          "queue"
+        ]
+      },
+      {
+        "emoji": "🧍",
+        "w": "queue",
+        "ph": "/kjuː/",
+        "pos": "n./v.",
+        "zh": "排队",
+        "ex": "There was a massive queue for the Boxing Day sales.",
+        "tip": "澳洲/英国说 queue，美国说 line",
+        "accept": [
+          "queue",
+          "line up",
+          "stand in line"
+        ],
+        "near": [
+          "stroll"
+        ]
+      },
+      {
+        "emoji": "🤾",
+        "w": "throw",
+        "ph": "/θrəʊ/",
+        "pos": "v.",
+        "zh": "扔，投掷",
+        "ex": "Throw me the keys!",
+        "tip": "chuck 澳洲口语“扔”",
+        "accept": [
+          "throw",
+          "chuck",
+          "toss"
+        ],
+        "near": [
+          "swing"
+        ]
+      },
+      {
+        "emoji": "🤽",
+        "w": "splash around",
+        "ph": "/ˌsplæʃ əˈraʊnd/",
+        "pos": "phr.",
+        "zh": "戏水",
+        "ex": "The kids splashed around in the pool all afternoon.",
+        "tip": "splash out 花大钱（另一个意思）",
+        "accept": [
+          "splash around",
+          "splash"
+        ],
+        "near": [
+          "throw"
+        ]
+      },
+      {
+        "emoji": "🏌️",
+        "w": "swing",
+        "ph": "/swɪŋ/",
+        "pos": "n./v.",
+        "zh": "挥杆；摇摆",
+        "ex": "He's working on his golf swing.",
+        "tip": "in full swing = 正如火如荼",
+        "accept": [
+          "swing",
+          "golf swing"
+        ],
+        "near": [
+          "throw"
+        ]
+      },
+      {
+        "emoji": "🤺",
+        "w": "fencing",
+        "ph": "/ˈfensɪŋ/",
+        "pos": "n.",
+        "zh": "击剑",
+        "ex": "She took up fencing at uni.",
+        "tip": "fence 也指篱笆",
+        "accept": [
+          "fencing",
+          "fence"
+        ],
+        "near": [
+          "juggle"
+        ]
+      },
+      {
+        "emoji": "🤹",
+        "w": "juggle",
+        "ph": "/ˈdʒʌɡl/",
+        "pos": "v.",
+        "zh": "抛接杂耍；同时兼顾",
+        "ex": "I'm juggling three projects this week.",
+        "tip": "比喻：同时处理多件事",
+        "accept": [
+          "juggle",
+          "juggling",
+          "multitask"
+        ],
+        "near": [
+          "fencing"
+        ]
+      },
+      {
+        "emoji": "🙎",
+        "w": "pout",
+        "ph": "/paʊt/",
+        "pos": "v./n.",
+        "zh": "撅嘴",
+        "ex": "She pouted for the selfie.",
+        "tip": "duck face 嘟嘴自拍",
+        "accept": [
+          "pout",
+          "sulk"
+        ],
+        "near": [
+          "frown"
+        ]
+      },
+      {
+        "emoji": "🙍",
+        "w": "frown",
+        "ph": "/fraʊn/",
+        "pos": "v./n.",
+        "zh": "皱眉",
+        "ex": "The manager frowned at the numbers.",
+        "tip": "frown upon sth = 不赞成",
+        "accept": [
+          "frown",
+          "scowl"
+        ],
+        "near": [
+          "pout"
+        ]
+      },
+      {
+        "emoji": "🧑‍🤝‍🧑",
+        "w": "hold hands",
+        "ph": "/ˌhəʊld ˈhændz/",
+        "pos": "phr.",
+        "zh": "手牵手",
+        "ex": "The couple held hands on the beach.",
+        "tip": "hand in hand 手牵手",
+        "accept": [
+          "hold hands",
+          "hand in hand"
+        ],
+        "near": [
+          "besties"
+        ]
+      },
+      {
+        "emoji": "🕺",
+        "w": "bust a move",
+        "ph": "/ˌbʌst ə ˈmuːv/",
+        "pos": "phr.",
+        "zh": "秀舞步，跳起来",
+        "ex": "Dad busted a move at the Christmas party.",
+        "tip": "口语，带点搞笑",
+        "accept": [
+          "bust a move",
+          "dance",
+          "boogie"
+        ],
+        "near": [
+          "besties"
+        ]
+      },
+      {
+        "emoji": "👯",
+        "w": "besties",
+        "ph": "/ˈbestiz/",
+        "pos": "n.",
+        "zh": "闺蜜，最好的朋友",
+        "ex": "We've been besties since primary school.",
+        "tip": "BFF = best friends forever",
+        "accept": [
+          "besties",
+          "best friends",
+          "BFF",
+          "bestie"
+        ],
+        "near": [
+          "hold hands"
+        ]
+      }
+    ]
   }
 ]
