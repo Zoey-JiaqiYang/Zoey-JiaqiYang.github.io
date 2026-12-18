@@ -12578,5 +12578,212 @@
         ]
       }
     ]
+  },
+  {
+    "id": "money-talk-2",
+    "added": "2026-12-19",
+    "name": "钱与工作",
+    "icon": "💼",
+    "prompt": "这个怎么说？",
+    "items": [
+      {
+        "emoji": "💲",
+        "w": "markup",
+        "ph": "/ˈmɑːkʌp/",
+        "pos": "n.",
+        "zh": "加价，利润加成",
+        "ex": "The markup on bottled water at the airport is crazy.",
+        "tip": "mark up 动词：加价；markdown 降价",
+        "accept": [
+          "markup",
+          "mark-up"
+        ],
+        "near": [
+          "pricey"
+        ]
+      },
+      {
+        "emoji": "💹",
+        "w": "share market",
+        "ph": "/ˈʃeə ˌmɑːkɪt/",
+        "pos": "n.",
+        "zh": "股市",
+        "ex": "The share market had a rough week.",
+        "tip": "澳洲说 share market，美国常说 stock market",
+        "accept": [
+          "share market",
+          "stock market",
+          "shares"
+        ],
+        "near": [
+          "break even"
+        ]
+      },
+      {
+        "emoji": "💴",
+        "w": "yen",
+        "ph": "/jen/",
+        "pos": "n.",
+        "zh": "日元",
+        "ex": "The weak yen makes Japan a cheap holiday.",
+        "tip": "单复数同形：100 yen",
+        "accept": [
+          "yen",
+          "Japanese yen"
+        ],
+        "near": [
+          "euro"
+        ]
+      },
+      {
+        "emoji": "💶",
+        "w": "euro",
+        "ph": "/ˈjʊərəʊ/",
+        "pos": "n.",
+        "zh": "欧元",
+        "ex": "Coffee in Paris cost me five euros.",
+        "tip": "读 /ˈjʊərəʊ/，不是“欧罗”",
+        "accept": [
+          "euro",
+          "euros"
+        ],
+        "near": [
+          "yen"
+        ]
+      },
+      {
+        "emoji": "💷",
+        "w": "quid",
+        "ph": "/kwɪd/",
+        "pos": "n.",
+        "zh": "英镑（英式口语）",
+        "ex": "It only cost me ten quid in London.",
+        "tip": "quid 单复数同形；pound 正式说法",
+        "accept": [
+          "quid",
+          "pound",
+          "pounds",
+          "sterling"
+        ],
+        "near": [
+          "euro"
+        ]
+      },
+      {
+        "emoji": "🫰",
+        "w": "pricey",
+        "ph": "/ˈpraɪsi/",
+        "pos": "adj.",
+        "zh": "贵的",
+        "ex": "That restaurant is a bit pricey for a weeknight.",
+        "tip": "= expensive；steep 也表示价格高",
+        "accept": [
+          "pricey",
+          "expensive",
+          "steep"
+        ],
+        "near": [
+          "markup"
+        ]
+      },
+      {
+        "emoji": "⚖️",
+        "w": "break even",
+        "ph": "/ˌbreɪk ˈiːvən/",
+        "pos": "phr.",
+        "zh": "收支平衡，不赚不亏",
+        "ex": "The pop-up store should break even by March.",
+        "tip": "break-even point 盈亏平衡点",
+        "accept": [
+          "break even",
+          "breakeven"
+        ],
+        "near": [
+          "balance the books"
+        ]
+      },
+      {
+        "emoji": "📒",
+        "w": "budget",
+        "ph": "/ˈbʌdʒɪt/",
+        "pos": "n./v.",
+        "zh": "预算",
+        "ex": "We need to budget for Christmas presents.",
+        "tip": "on a tight budget 预算紧",
+        "accept": [
+          "budget",
+          "budgeting"
+        ],
+        "near": [
+          "balance the books"
+        ]
+      },
+      {
+        "emoji": "📕",
+        "w": "balance the books",
+        "ph": "/ˌbæləns ðə ˈbʊks/",
+        "pos": "phr.",
+        "zh": "收支平衡；平账",
+        "ex": "The council is struggling to balance the books.",
+        "tip": "the books = 账本",
+        "accept": [
+          "balance the books",
+          "balance the budget"
+        ],
+        "near": [
+          "budget"
+        ]
+      },
+      {
+        "emoji": "🏅",
+        "w": "bonus",
+        "ph": "/ˈbəʊnəs/",
+        "pos": "n.",
+        "zh": "奖金；额外的好处",
+        "ex": "Everyone got a small bonus before Christmas.",
+        "tip": "an added bonus = 额外的好处",
+        "accept": [
+          "bonus",
+          "bonuses"
+        ],
+        "near": [
+          "perk"
+        ]
+      },
+      {
+        "emoji": "🎖️",
+        "w": "perk",
+        "ph": "/pɜːk/",
+        "pos": "n.",
+        "zh": "（工作）福利",
+        "ex": "Free coffee is one of the perks of the job.",
+        "tip": "fringe benefits 也指附加福利",
+        "accept": [
+          "perk",
+          "perks",
+          "benefit"
+        ],
+        "near": [
+          "bonus"
+        ]
+      },
+      {
+        "emoji": "💠",
+        "w": "value for money",
+        "ph": "/ˌvæljuː fə ˈmʌni/",
+        "pos": "phr.",
+        "zh": "性价比高",
+        "ex": "This bundle is great value for money.",
+        "tip": "good value 也行；VFM 是缩写",
+        "accept": [
+          "value for money",
+          "good value",
+          "bang for your buck"
+        ],
+        "near": [
+          "pricey"
+        ]
+      }
+    ]
   }
 ]
