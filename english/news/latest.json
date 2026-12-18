@@ -1,262 +1,263 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T01:56:56+11:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T01:55:32+11:00",
   "items": [
     {
-      "category": "australia",
-      "title_en": "Australia's unemployment rate dips to 4.8% as part-time jobs rise",
-      "title_zh": "澳大利亚11月失业率小幅降至4.8%，兼职岗位增加",
-      "search_zh": "澳大利亚 11月 失业率 4.8% 兼职 全职 澳大利亚统计局",
-      "summary_en": "Australia's unemployment rate fell slightly to 4.8% in November 2026, down from 4.9% in October, according to the Australian Bureau of Statistics. The result was better than many economists had expected, as they had forecast the rate to stay at 4.9%. Around 18,000 more people were employed, but the mix changed: full-time jobs fell by about 42,000 while part-time jobs rose by about 60,000. Some analysts warned that the job market remains under pressure, because the growth came from part-time rather than full-time work.",
-      "summary_zh": "根据澳大利亚统计局的数据，2026年11月澳大利亚失业率从10月的4.9%小幅下降到4.8%。这个结果好于许多经济学家的预期，他们原本预测失业率会保持在4.9%。就业人数增加了大约1.8万人，但结构发生了变化：全职岗位减少了约4.2万个，兼职岗位则增加了约6万个。一些分析人士提醒，就业市场仍然承受压力，因为增长来自兼职而不是全职工作。",
-      "why_zh": "失业率直接关系到找工作、加薪和整体消费气氛，在澳洲工作的人都值得了解。“slightly（稍微）”和“forecast（预测）”是经济新闻里最常见的词。",
+      "category": "markets",
+      "title_en": "Coles urges shoppers to buy Christmas groceries early and adds extra stock",
+      "title_zh": "Coles呼吁提早采购圣诞食品，并加大鸡肉、火腿等备货",
+      "search_zh": "Coles 圣诞 提早购物 12月21日 加大备货 鸡肉 火腿 Woolworths 网络攻击",
+      "summary_en": "Coles has asked Australians to finish their Christmas grocery shopping early, ideally by Monday, 21 December, and to buy only what they need. The supermarket says it cannot guarantee normal stock levels in the final days before Christmas, as it prepares for more shoppers while rival Woolworths deals with the fallout from a cyber attack. To cope with the extra demand, Coles is sending up to 30% more milk, bread and fresh produce to its stores, along with about one million extra kilograms of chicken and around 40 tonnes of additional Christmas ham. The company also warned that stock availability may vary between stores and said it is reviewing product levels every day.",
+      "summary_zh": "Coles呼吁澳大利亚人提早完成圣诞食品采购，最好在12月21日星期一之前买完，并且只买自己需要的东西。这家超市表示，在圣诞节前的最后几天无法保证正常的库存水平，因为竞争对手Woolworths正在应对网络攻击带来的后续影响，Coles也在为更多顾客的到来做准备。为了应对额外的需求，Coles正在向门店多供应最多30%的牛奶、面包和新鲜农产品，还额外增加约100万公斤鸡肉和约40吨圣诞火腿。公司还提醒，不同门店的货品供应情况可能有所不同，并表示每天都在检查商品库存。",
+      "why_zh": "圣诞前的超市采购跟每个在澳洲生活的人都有关，这也是一个品牌在危机中如何跟顾客沟通的真实案例。“guarantee（保证）”和“availability（可获得性、供应情况）”是商业新闻里的常用词。",
       "image": "",
       "image_credit": "",
-      "source": "ABC News; Australian Bureau of Statistics; Capital Brief; Savings.com.au; Proactive Investors; Trading Economics",
-      "url": "https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572",
+      "source": "ABC News; Yahoo News Australia; news.com.au; Grafa; Archyde",
+      "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924",
       "vocab": [
         {
-          "word": "slightly",
-          "phonetic": "/ˈslaɪtli/",
-          "pos": "adv.",
-          "zh": "稍微，略微",
-          "example": "Australia's unemployment rate fell slightly to 4.8% in November 2026, down from 4.9% in October, according to the Australian Bureau of Statistics."
+          "word": "guarantee",
+          "phonetic": "/ˌɡærənˈtiː/",
+          "pos": "v.",
+          "zh": "保证，担保",
+          "example": "The supermarket says it cannot guarantee normal stock levels in the final days before Christmas, as it prepares for more shoppers while rival Woolworths deals with the fallout from a cyber attack."
         },
         {
-          "word": "forecast",
-          "phonetic": "/ˈfɔːkɑːst/",
-          "pos": "v.",
-          "zh": "预测，预报（过去式与原形相同）",
-          "example": "The result was better than many economists had expected, as they had forecast the rate to stay at 4.9%."
+          "word": "availability",
+          "phonetic": "/əˌveɪləˈbɪləti/",
+          "pos": "n.",
+          "zh": "可获得性；（货品的）供应情况",
+          "example": "The company also warned that stock availability may vary between stores and said it is reviewing product levels every day."
         }
       ],
       "explain": {
-        "one_liner": "澳洲11月失业率从4.9%降到4.8%，比预期好，但新增的主要是兼职工作。",
+        "one_liner": "圣诞前，Coles请大家早点买菜、按需购买，同时往门店多送了很多货。",
         "facts": [
           {
-            "icon": "📉",
-            "name": "失业率4.8%",
-            "text": "2026年11月的数字，10月是4.9%。"
+            "icon": "🛒",
+            "name": "Coles",
+            "text": "澳洲两大连锁超市之一。"
           },
           {
-            "icon": "🏛️",
-            "name": "澳大利亚统计局（ABS）",
-            "text": "负责公布就业数据的官方机构。"
+            "icon": "📅",
+            "name": "12月21日（周一）",
+            "text": "Coles建议大家最好在这天之前买完圣诞食品。"
           },
           {
-            "icon": "🔮",
-            "name": "经济学家预期",
-            "text": "很多人原本以为失业率会保持在4.9%。"
+            "icon": "🥛",
+            "name": "多送最多30%",
+            "text": "牛奶、面包和新鲜农产品的供应量。"
           },
           {
-            "icon": "👥",
-            "name": "就业人数",
-            "text": "大约增加了1.8万人。"
+            "icon": "🍗",
+            "name": "鸡肉和火腿",
+            "text": "额外约100万公斤鸡肉、约40吨圣诞火腿。"
           },
           {
-            "icon": "⚖️",
-            "name": "全职 vs 兼职",
-            "text": "全职减少约4.2万个，兼职增加约6万个。"
+            "icon": "🔒",
+            "name": "Woolworths",
+            "text": "竞争对手，正在应对网络攻击的后续影响。"
           }
         ],
         "relations": [
           {
-            "a": "兼职岗位增加",
-            "b": "失业率",
+            "a": "Woolworths网络攻击",
+            "b": "Coles",
             "type": "cause",
-            "label": "带动失业率小幅下降"
+            "label": "预计会有更多顾客"
           },
           {
-            "a": "全职岗位减少",
-            "b": "就业市场",
-            "type": "bad",
-            "label": "显示仍有压力"
+            "a": "Coles",
+            "b": "顾客",
+            "type": "neutral",
+            "label": "呼吁提早、按需购物"
           },
           {
-            "a": "实际数据",
-            "b": "经济学家预期",
+            "a": "额外备货",
+            "b": "圣诞供应",
             "type": "good",
-            "label": "好于预期"
+            "label": "缓解缺货压力"
           }
         ],
         "points": [
-          "11月失业率从4.9%小幅降到4.8%。",
-          "结果好于经济学家“保持4.9%”的预测。",
-          "就业人数增加约1.8万，但全职减少、兼职增加。",
-          "分析人士认为就业市场仍有压力。"
+          "Coles建议在12月21日周一前买完圣诞食品，只买需要的。",
+          "临近圣诞的几天，Coles无法保证正常库存。",
+          "牛奶、面包、新鲜农产品多送最多30%，还加了鸡肉和火腿。",
+          "不同门店情况可能不同，Coles每天检查库存。"
         ],
-        "relevance": "就业情况会影响大家的收入和消费信心。做营销的人可以留意：如果更多人做兼职、收入不稳定，消费者可能更看重性价比和优惠活动，品牌在圣诞和新年促销时也要考虑这种心态。",
+        "relevance": "这是一个很好的危机沟通案例：Coles没有趁机大做促销，而是坦白说“无法保证”，并给出清楚的日期和建议。做营销的人可以学习如何在供应紧张时管理顾客期望，同时把“多备货”的行动讲清楚，赢得信任。",
         "phrase": {
-          "en": "better than expected",
-          "zh": "好于预期"
+          "en": "buy only what you need",
+          "zh": "按需购买，只买需要的"
         }
       }
     },
     {
       "category": "china",
-      "title_en": "Harbin Ice-Snow World opens with a record-sized park and a Disney Frozen zone",
-      "title_zh": "第28届哈尔滨冰雪大世界开园，首次携手迪士尼打造《冰雪奇缘》主题区",
-      "search_zh": "哈尔滨冰雪大世界 开园 第二十八届 冰雪奇缘 迪士尼 125万平方米",
-      "summary_en": "The 28th Harbin Ice-Snow World, one of China's best-known winter theme parks, opened to visitors on Wednesday, 16 December 2026. This season the park has grown to a record 1.25 million square metres and uses about 400,000 cubic metres of ice and snow. One of the biggest highlights is a new zone inspired by Disney's Frozen, the park's first collaboration with Disney, where Elsa, Anna and Olaf appear as ice sculptures. The park is a key draw for Harbin's winter tourism season, which brings visitors from across China and overseas.",
-      "summary_zh": "第28届哈尔滨冰雪大世界是中国最有名的冬季主题乐园之一，于2026年12月16日星期三开园迎客。本季园区面积扩大到创纪录的125万平方米，用冰用雪量约40万立方米。最大的看点之一是一个以迪士尼《冰雪奇缘》为灵感的新主题区，这是园区第一次与迪士尼合作，艾莎、安娜和雪宝都以冰雕的形式出现。冰雪大世界是哈尔滨冬季旅游季的重要招牌，吸引来自全国各地和海外的游客。",
-      "why_zh": "冰雪大世界是很多人冬天回国旅行的热门目的地，和迪士尼的联名也很有话题性。“highlights（亮点）”和“collaboration（合作）”是旅游和品牌新闻里的高频词。",
+      "title_en": "China drafts new rules for carrying power banks on flights",
+      "title_zh": "民航局就旅客携带充电宝乘机新规征求意见：每人最多两个，机上禁用",
+      "search_zh": "民航局 充电宝 乘机 征求意见稿 最多两个 100Wh 160Wh 机上禁用 国际航班",
+      "summary_en": "China's Civil Aviation Administration (CAAC) has released draft rules on carrying power banks on flights, and the public can comment on them until 24 December 2026. Under the draft, passengers could carry no more than two power banks, only in their hand luggage, and would not be allowed to use them during the flight. Power banks rated at 100Wh or less would not need airline approval, those between 100Wh and 160Wh would need approval, and anything above 160Wh would be banned. The rules would also cover international flights departing from China, but the CAAC says the start date has not been decided and passengers will be given a reasonable transition period.",
+      "summary_zh": "中国民航局发布了关于旅客携带充电宝乘机的规定征求意见稿，公众可以在2026年12月24日之前提出意见。根据征求意见稿，每位旅客最多可以携带两个充电宝，只能放在手提行李中，并且在飞行期间不得使用。额定能量不超过100Wh的充电宝无需航空公司批准，100Wh到160Wh之间的需要经过批准，超过160Wh的则禁止携带。新规还将适用于从中国出发的国际航班，但民航局表示施行日期尚未确定，并会给旅客预留合理的过渡期。",
+      "why_zh": "很多在澳洲的华人经常从中国坐飞机往返，充电宝规定直接影响出行。“draft（草案）”和“transition（过渡）”在政策新闻里很常见。",
       "image": "",
       "image_credit": "",
-      "source": "Xinhua; China.org.cn; China Daily; The Paper; Tencent News; KKday; WDWinfo",
-      "url": "https://english.news.cn/20261217/d3734ca7fbec4fba9717b17ed82c19dd/c.html",
+      "source": "Xinhua; The Paper; National Business Daily; NetEase; Sina; The Standard (Hong Kong)",
+      "url": "https://www.news.cn/politics/20261217/d5f50958cccb4ba5acd5aa433e7ac458/c.html",
       "vocab": [
         {
-          "word": "highlights",
-          "phonetic": "/ˈhaɪlaɪts/",
-          "pos": "n.",
-          "zh": "亮点，最精彩的部分（highlight的复数）",
-          "example": "One of the biggest highlights is a new zone inspired by Disney's Frozen, the park's first collaboration with Disney, where Elsa, Anna and Olaf appear as ice sculptures."
+          "word": "draft",
+          "phonetic": "/drɑːft/",
+          "pos": "adj.",
+          "zh": "草案的，草拟的（也可作名词“草案”）",
+          "example": "China's Civil Aviation Administration (CAAC) has released draft rules on carrying power banks on flights, and the public can comment on them until 24 December 2026."
         },
         {
-          "word": "record",
-          "phonetic": "/ˈrekɔːd/",
-          "pos": "adj.",
-          "zh": "创纪录的",
-          "example": "This season the park has grown to a record 1.25 million square metres and uses about 400,000 cubic metres of ice and snow."
+          "word": "transition",
+          "phonetic": "/trænˈzɪʃn/",
+          "pos": "n.",
+          "zh": "过渡，转变",
+          "example": "The rules would also cover international flights departing from China, but the CAAC says the start date has not been decided and passengers will be given a reasonable transition period."
         }
       ],
       "explain": {
-        "one_liner": "哈尔滨冰雪大世界12月16日开园，园区更大了，还第一次和迪士尼合作做了《冰雪奇缘》主题区。",
+        "one_liner": "民航局拟定了带充电宝坐飞机的新规，现在还在征求意见，没有正式实施。",
         "facts": [
           {
-            "icon": "❄️",
-            "name": "哈尔滨冰雪大世界",
-            "text": "中国最有名的冬季主题乐园之一，今年是第28届。"
+            "icon": "✈️",
+            "name": "中国民航局（CAAC）",
+            "text": "负责管理中国民航的政府部门。"
           },
           {
-            "icon": "📅",
-            "name": "开园日期",
-            "text": "2026年12月16日（星期三）。"
+            "icon": "📝",
+            "name": "征求意见稿",
+            "text": "公众可在2026年12月24日前提意见。"
           },
           {
-            "icon": "📏",
-            "name": "125万平方米",
-            "text": "创纪录的园区面积，用冰用雪约40万立方米。"
+            "icon": "🔋",
+            "name": "最多两个",
+            "text": "只能放手提行李，飞行中不得使用。"
           },
           {
-            "icon": "👸",
-            "name": "《冰雪奇缘》主题区",
-            "text": "园区第一次与迪士尼合作，艾莎、安娜和雪宝变成了冰雕。"
+            "icon": "⚡",
+            "name": "100Wh / 160Wh",
+            "text": "100Wh以下无需批准，100–160Wh需批准，超过160Wh禁止携带。"
+          },
+          {
+            "icon": "🌏",
+            "name": "国际航班",
+            "text": "新规也将适用于从中国出发的国际航班。"
           }
         ],
         "relations": [
           {
-            "a": "冰雪大世界",
-            "b": "迪士尼",
-            "type": "good",
-            "label": "首次合作打造主题区"
+            "a": "民航局",
+            "b": "旅客",
+            "type": "neutral",
+            "label": "公开征求意见"
           },
           {
-            "a": "园区扩大",
-            "b": "游客体验",
+            "a": "新规",
+            "b": "国际航班",
             "type": "cause",
-            "label": "更多可玩的空间"
+            "label": "适用范围扩大"
+          },
+          {
+            "a": "过渡期",
+            "b": "旅客",
+            "type": "good",
+            "label": "留出适应时间"
           }
         ],
         "points": [
-          "第28届冰雪大世界于12月16日开园。",
-          "园区扩大到创纪录的125万平方米。",
-          "新的《冰雪奇缘》主题区是园区和迪士尼的第一次合作。"
+          "这是征求意见稿，还不是正式规定。",
+          "每人最多带两个充电宝，只能放手提行李，机上不能用。",
+          "按100Wh和160Wh分级管理。",
+          "施行日期未定，会预留合理过渡期。"
         ],
-        "relevance": "这是一个典型的“地方旅游 + 国际IP”联名案例：用大家熟悉的艾莎和雪宝给冰雪旅游带来新鲜感和社交媒体话题。做营销的人可以学习它如何用联名和“创纪录”的数字来吸引游客。",
+        "relevance": "从澳洲回国或从中国出发的航班都可能受影响。做营销的人可以留意：出行规则变化会带来新的消费需求（比如合规充电宝），航空公司、旅行社和电子品牌也需要及时、清楚地向顾客说明规则。",
         "phrase": {
-          "en": "inspired by",
-          "zh": "以……为灵感"
+          "en": "no more than",
+          "zh": "不超过，最多"
         }
       }
     },
     {
       "category": "world",
-      "title_en": "Banksy confirms new mural of a smiling balloon crashing into pylons in Wales",
-      "title_zh": "班克西确认威尔士新壁画出自他手：笑脸热气球撞上电塔",
-      "search_zh": "班克西 Banksy 威尔士 纽波特 新壁画 热气球 电塔 The office party",
-      "summary_en": "The street artist Banksy has confirmed that a new mural on the side of a shop in Newport, Wales, is his work. He settled the question on Wednesday, 16 December 2026, by posting a photo of the piece on Instagram with the caption \"The office party\". The mural shows a yellow hot-air balloon with a smiley face crashing into two electricity pylons. It appeared on the wall of a mobile phone and vape shop in November, and people had been wondering for weeks whether it was a genuine Banksy.",
-      "summary_zh": "街头艺术家班克西确认，威尔士纽波特一家商店外墙上的新壁画是他的作品。2026年12月16日星期三，他在Instagram上发布了这幅作品的照片，配文“The office party（办公室派对）”，为这个问题画上了句号。壁画画的是一个带笑脸的黄色热气球撞上了两座电塔。它在11月出现在一家手机和电子烟商店的墙上，几个星期以来，人们一直在猜它到底是不是班克西的真迹。",
-      "why_zh": "班克西是全球最神秘、最有话题度的艺术家之一，每次“认领”作品都会引起关注。“settle（解决、了结）”和“genuine（真正的）”是生活中很实用的词。",
+      "title_en": "Seattle professor breaks her own record with 12,209 rubber ducks",
+      "title_zh": "西雅图教授刷新自己的吉尼斯纪录：收藏12,209只橡皮鸭",
+      "search_zh": "橡皮鸭 收藏 吉尼斯世界纪录 12209只 西雅图 华盛顿大学 Charlotte Lee",
+      "summary_en": "Charlotte Lee, a professor at the University of Washington in Seattle, has broken her own Guinness World Record for the largest collection of rubber ducks. Guinness World Records confirmed on 16 December 2026 that her collection has now grown to 12,209 ducks. She started collecting in 1996 just to add some colour to her bathroom, and at first she planned to stop after seven ducks. Today she keeps thousands of them in numbered boxes in her attic and garage.",
+      "summary_zh": "西雅图华盛顿大学的教授夏洛特·李（Charlotte Lee）打破了自己保持的“最大橡皮鸭收藏”吉尼斯世界纪录。吉尼斯世界纪录于2026年12月16日确认，她的收藏现在已经增加到12,209只橡皮鸭。她从1996年开始收藏，最初只是想给浴室添点色彩，当时还打算收集到七只就停手。如今她把成千上万只鸭子装在编号的箱子里，放在阁楼和车库中。",
+      "why_zh": "轻松可爱的世界纪录故事，很适合学习描述爱好和收藏的英语。“collection（收藏）”和“attic（阁楼）”是生活中常用的词。",
       "image": "",
       "image_credit": "",
-      "source": "The Irish Times; AOL; Yahoo News; Philstar; Particle; Arts & Voices",
-      "url": "https://www.irishtimes.com/world/uk/2026/12/17/banksy-confirms-new-mural-on-newport-vape-shop-is-his-work/",
+      "source": "Guinness World Records; UPI; Yahoo; 3News; News Ghana",
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/american-collector-breaks-her-own-rubber-duck-record-with-12000-items-in-quack-stack",
       "vocab": [
         {
-          "word": "settled",
-          "phonetic": "/ˈsetld/",
-          "pos": "v.",
-          "zh": "解决，了结（settle的过去式）",
-          "example": "He settled the question on Wednesday, 16 December 2026, by posting a photo of the piece on Instagram with the caption \"The office party\"."
+          "word": "collection",
+          "phonetic": "/kəˈlekʃn/",
+          "pos": "n.",
+          "zh": "收藏，收藏品",
+          "example": "Charlotte Lee, a professor at the University of Washington in Seattle, has broken her own Guinness World Record for the largest collection of rubber ducks."
         },
         {
-          "word": "genuine",
-          "phonetic": "/ˈdʒenjuɪn/",
-          "pos": "adj.",
-          "zh": "真正的，非伪造的",
-          "example": "It appeared on the wall of a mobile phone and vape shop in November, and people had been wondering for weeks whether it was a genuine Banksy."
+          "word": "attic",
+          "phonetic": "/ˈætɪk/",
+          "pos": "n.",
+          "zh": "阁楼",
+          "example": "Today she keeps thousands of them in numbered boxes in her attic and garage."
         }
       ],
       "explain": {
-        "one_liner": "英国威尔士一家小店墙上出现的壁画，终于被班克西本人在Instagram上“认领”了。",
+        "one_liner": "一位爱收藏橡皮鸭的教授，用12,209只鸭子打破了自己的世界纪录。",
         "facts": [
           {
-            "icon": "🎨",
-            "name": "班克西（Banksy）",
-            "text": "非常有名的街头艺术家，作品常常突然出现在街头。"
+            "icon": "👩‍🏫",
+            "name": "Charlotte Lee",
+            "text": "西雅图华盛顿大学的教授。"
           },
           {
-            "icon": "📍",
-            "name": "纽波特，威尔士",
-            "text": "壁画所在的城市，画在一家手机和电子烟商店的外墙上。"
+            "icon": "🦆",
+            "name": "12,209只",
+            "text": "吉尼斯在2026年12月16日确认的最新数量。"
           },
           {
-            "icon": "🎈",
-            "name": "壁画内容",
-            "text": "一个带笑脸的黄色热气球撞上两座电塔。"
+            "icon": "🛁",
+            "name": "1996年开始",
+            "text": "最初只想给浴室添点色彩，打算收集七只就停。"
           },
           {
-            "icon": "📱",
-            "name": "Instagram确认",
-            "text": "2026年12月16日发布照片，配文“The office party”。"
-          },
-          {
-            "icon": "🗓️",
-            "name": "11月出现",
-            "text": "壁画11月出现后，大家猜了好几个星期。"
+            "icon": "📦",
+            "name": "编号箱子",
+            "text": "成千上万只鸭子放在阁楼和车库里。"
           }
         ],
         "relations": [
           {
-            "a": "班克西",
-            "b": "Instagram",
-            "type": "neutral",
-            "label": "通过发帖确认作品"
-          },
-          {
-            "a": "确认消息",
-            "b": "外界猜测",
-            "type": "cause",
-            "label": "结束了“是不是真迹”的疑问"
-          },
-          {
-            "a": "壁画",
-            "b": "小商店",
+            "a": "Charlotte Lee",
+            "b": "吉尼斯世界纪录",
             "type": "good",
-            "label": "让这家店受到关注"
+            "label": "打破自己的纪录"
+          },
+          {
+            "a": "装饰浴室的小想法",
+            "b": "巨大收藏",
+            "type": "cause",
+            "label": "一步步变成爱好"
           }
         ],
         "points": [
-          "班克西确认威尔士纽波特的新壁画是他画的。",
-          "他12月16日在Instagram上发照片，配文“The office party”。",
-          "画面是一个笑脸黄色热气球撞上两座电塔。",
-          "壁画11月就出现了，大家一直在猜是不是真迹。"
+          "她打破了自己的“最大橡皮鸭收藏”纪录。",
+          "收藏数量达到12,209只。",
+          "一开始只想买七只装饰浴室。",
+          "如今成千上万只鸭子装在编号箱子里。"
         ],
-        "relevance": "班克西几乎不露面，却能靠“先神秘出现、再在社交媒体上确认”制造持续的话题。这对做营销的人是很好的启发：悬念、时机和一句简短有趣的配文，往往比大张旗鼓的宣传更能引发讨论。",
+        "relevance": "“从七只变成一万多只”这样的反差故事特别容易在社交媒体上传播。做营销的人可以学习：一个有趣的数字加一个真实的个人故事，就是很好的内容素材；收藏文化也说明了限量款和系列产品的吸引力。",
         "phrase": {
-          "en": "settle the question",
-          "zh": "解决（某个）问题；给疑问画上句号"
+          "en": "break your own record",
+          "zh": "打破自己的纪录"
         }
       }
     }

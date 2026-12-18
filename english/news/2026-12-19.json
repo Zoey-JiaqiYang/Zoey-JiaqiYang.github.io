@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T01:55:32+11:00",
+  "items": [
+    {
+      "category": "markets",
+      "title_en": "Coles urges shoppers to buy Christmas groceries early and adds extra stock",
+      "title_zh": "Coles呼吁提早采购圣诞食品，并加大鸡肉、火腿等备货",
+      "search_zh": "Coles 圣诞 提早购物 12月21日 加大备货 鸡肉 火腿 Woolworths 网络攻击",
+      "summary_en": "Coles has asked Australians to finish their Christmas grocery shopping early, ideally by Monday, 21 December, and to buy only what they need. The supermarket says it cannot guarantee normal stock levels in the final days before Christmas, as it prepares for more shoppers while rival Woolworths deals with the fallout from a cyber attack. To cope with the extra demand, Coles is sending up to 30% more milk, bread and fresh produce to its stores, along with about one million extra kilograms of chicken and around 40 tonnes of additional Christmas ham. The company also warned that stock availability may vary between stores and said it is reviewing product levels every day.",
+      "summary_zh": "Coles呼吁澳大利亚人提早完成圣诞食品采购，最好在12月21日星期一之前买完，并且只买自己需要的东西。这家超市表示，在圣诞节前的最后几天无法保证正常的库存水平，因为竞争对手Woolworths正在应对网络攻击带来的后续影响，Coles也在为更多顾客的到来做准备。为了应对额外的需求，Coles正在向门店多供应最多30%的牛奶、面包和新鲜农产品，还额外增加约100万公斤鸡肉和约40吨圣诞火腿。公司还提醒，不同门店的货品供应情况可能有所不同，并表示每天都在检查商品库存。",
+      "why_zh": "圣诞前的超市采购跟每个在澳洲生活的人都有关，这也是一个品牌在危机中如何跟顾客沟通的真实案例。“guarantee（保证）”和“availability（可获得性、供应情况）”是商业新闻里的常用词。",
+      "image": "",
+      "image_credit": "",
+      "source": "ABC News; Yahoo News Australia; news.com.au; Grafa; Archyde",
+      "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924",
+      "vocab": [
+        {
+          "word": "guarantee",
+          "phonetic": "/ˌɡærənˈtiː/",
+          "pos": "v.",
+          "zh": "保证，担保",
+          "example": "The supermarket says it cannot guarantee normal stock levels in the final days before Christmas, as it prepares for more shoppers while rival Woolworths deals with the fallout from a cyber attack."
+        },
+        {
+          "word": "availability",
+          "phonetic": "/əˌveɪləˈbɪləti/",
+          "pos": "n.",
+          "zh": "可获得性；（货品的）供应情况",
+          "example": "The company also warned that stock availability may vary between stores and said it is reviewing product levels every day."
+        }
+      ],
+      "explain": {
+        "one_liner": "圣诞前，Coles请大家早点买菜、按需购买，同时往门店多送了很多货。",
+        "facts": [
+          {
+            "icon": "🛒",
+            "name": "Coles",
+            "text": "澳洲两大连锁超市之一。"
+          },
+          {
+            "icon": "📅",
+            "name": "12月21日（周一）",
+            "text": "Coles建议大家最好在这天之前买完圣诞食品。"
+          },
+          {
+            "icon": "🥛",
+            "name": "多送最多30%",
+            "text": "牛奶、面包和新鲜农产品的供应量。"
+          },
+          {
+            "icon": "🍗",
+            "name": "鸡肉和火腿",
+            "text": "额外约100万公斤鸡肉、约40吨圣诞火腿。"
+          },
+          {
+            "icon": "🔒",
+            "name": "Woolworths",
+            "text": "竞争对手，正在应对网络攻击的后续影响。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "Woolworths网络攻击",
+            "b": "Coles",
+            "type": "cause",
+            "label": "预计会有更多顾客"
+          },
+          {
+            "a": "Coles",
+            "b": "顾客",
+            "type": "neutral",
+            "label": "呼吁提早、按需购物"
+          },
+          {
+            "a": "额外备货",
+            "b": "圣诞供应",
+            "type": "good",
+            "label": "缓解缺货压力"
+          }
+        ],
+        "points": [
+          "Coles建议在12月21日周一前买完圣诞食品，只买需要的。",
+          "临近圣诞的几天，Coles无法保证正常库存。",
+          "牛奶、面包、新鲜农产品多送最多30%，还加了鸡肉和火腿。",
+          "不同门店情况可能不同，Coles每天检查库存。"
+        ],
+        "relevance": "这是一个很好的危机沟通案例：Coles没有趁机大做促销，而是坦白说“无法保证”，并给出清楚的日期和建议。做营销的人可以学习如何在供应紧张时管理顾客期望，同时把“多备货”的行动讲清楚，赢得信任。",
+        "phrase": {
+          "en": "buy only what you need",
+          "zh": "按需购买，只买需要的"
+        }
+      }
+    },
+    {
+      "category": "china",
+      "title_en": "China drafts new rules for carrying power banks on flights",
+      "title_zh": "民航局就旅客携带充电宝乘机新规征求意见：每人最多两个，机上禁用",
+      "search_zh": "民航局 充电宝 乘机 征求意见稿 最多两个 100Wh 160Wh 机上禁用 国际航班",
+      "summary_en": "China's Civil Aviation Administration (CAAC) has released draft rules on carrying power banks on flights, and the public can comment on them until 24 December 2026. Under the draft, passengers could carry no more than two power banks, only in their hand luggage, and would not be allowed to use them during the flight. Power banks rated at 100Wh or less would not need airline approval, those between 100Wh and 160Wh would need approval, and anything above 160Wh would be banned. The rules would also cover international flights departing from China, but the CAAC says the start date has not been decided and passengers will be given a reasonable transition period.",
+      "summary_zh": "中国民航局发布了关于旅客携带充电宝乘机的规定征求意见稿，公众可以在2026年12月24日之前提出意见。根据征求意见稿，每位旅客最多可以携带两个充电宝，只能放在手提行李中，并且在飞行期间不得使用。额定能量不超过100Wh的充电宝无需航空公司批准，100Wh到160Wh之间的需要经过批准，超过160Wh的则禁止携带。新规还将适用于从中国出发的国际航班，但民航局表示施行日期尚未确定，并会给旅客预留合理的过渡期。",
+      "why_zh": "很多在澳洲的华人经常从中国坐飞机往返，充电宝规定直接影响出行。“draft（草案）”和“transition（过渡）”在政策新闻里很常见。",
+      "image": "",
+      "image_credit": "",
+      "source": "Xinhua; The Paper; National Business Daily; NetEase; Sina; The Standard (Hong Kong)",
+      "url": "https://www.news.cn/politics/20261217/d5f50958cccb4ba5acd5aa433e7ac458/c.html",
+      "vocab": [
+        {
+          "word": "draft",
+          "phonetic": "/drɑːft/",
+          "pos": "adj.",
+          "zh": "草案的，草拟的（也可作名词“草案”）",
+          "example": "China's Civil Aviation Administration (CAAC) has released draft rules on carrying power banks on flights, and the public can comment on them until 24 December 2026."
+        },
+        {
+          "word": "transition",
+          "phonetic": "/trænˈzɪʃn/",
+          "pos": "n.",
+          "zh": "过渡，转变",
+          "example": "The rules would also cover international flights departing from China, but the CAAC says the start date has not been decided and passengers will be given a reasonable transition period."
+        }
+      ],
+      "explain": {
+        "one_liner": "民航局拟定了带充电宝坐飞机的新规，现在还在征求意见，没有正式实施。",
+        "facts": [
+          {
+            "icon": "✈️",
+            "name": "中国民航局（CAAC）",
+            "text": "负责管理中国民航的政府部门。"
+          },
+          {
+            "icon": "📝",
+            "name": "征求意见稿",
+            "text": "公众可在2026年12月24日前提意见。"
+          },
+          {
+            "icon": "🔋",
+            "name": "最多两个",
+            "text": "只能放手提行李，飞行中不得使用。"
+          },
+          {
+            "icon": "⚡",
+            "name": "100Wh / 160Wh",
+            "text": "100Wh以下无需批准，100–160Wh需批准，超过160Wh禁止携带。"
+          },
+          {
+            "icon": "🌏",
+            "name": "国际航班",
+            "text": "新规也将适用于从中国出发的国际航班。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "民航局",
+            "b": "旅客",
+            "type": "neutral",
+            "label": "公开征求意见"
+          },
+          {
+            "a": "新规",
+            "b": "国际航班",
+            "type": "cause",
+            "label": "适用范围扩大"
+          },
+          {
+            "a": "过渡期",
+            "b": "旅客",
+            "type": "good",
+            "label": "留出适应时间"
+          }
+        ],
+        "points": [
+          "这是征求意见稿，还不是正式规定。",
+          "每人最多带两个充电宝，只能放手提行李，机上不能用。",
+          "按100Wh和160Wh分级管理。",
+          "施行日期未定，会预留合理过渡期。"
+        ],
+        "relevance": "从澳洲回国或从中国出发的航班都可能受影响。做营销的人可以留意：出行规则变化会带来新的消费需求（比如合规充电宝），航空公司、旅行社和电子品牌也需要及时、清楚地向顾客说明规则。",
+        "phrase": {
+          "en": "no more than",
+          "zh": "不超过，最多"
+        }
+      }
+    },
+    {
+      "category": "world",
+      "title_en": "Seattle professor breaks her own record with 12,209 rubber ducks",
+      "title_zh": "西雅图教授刷新自己的吉尼斯纪录：收藏12,209只橡皮鸭",
+      "search_zh": "橡皮鸭 收藏 吉尼斯世界纪录 12209只 西雅图 华盛顿大学 Charlotte Lee",
+      "summary_en": "Charlotte Lee, a professor at the University of Washington in Seattle, has broken her own Guinness World Record for the largest collection of rubber ducks. Guinness World Records confirmed on 16 December 2026 that her collection has now grown to 12,209 ducks. She started collecting in 1996 just to add some colour to her bathroom, and at first she planned to stop after seven ducks. Today she keeps thousands of them in numbered boxes in her attic and garage.",
+      "summary_zh": "西雅图华盛顿大学的教授夏洛特·李（Charlotte Lee）打破了自己保持的“最大橡皮鸭收藏”吉尼斯世界纪录。吉尼斯世界纪录于2026年12月16日确认，她的收藏现在已经增加到12,209只橡皮鸭。她从1996年开始收藏，最初只是想给浴室添点色彩，当时还打算收集到七只就停手。如今她把成千上万只鸭子装在编号的箱子里，放在阁楼和车库中。",
+      "why_zh": "轻松可爱的世界纪录故事，很适合学习描述爱好和收藏的英语。“collection（收藏）”和“attic（阁楼）”是生活中常用的词。",
+      "image": "",
+      "image_credit": "",
+      "source": "Guinness World Records; UPI; Yahoo; 3News; News Ghana",
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/american-collector-breaks-her-own-rubber-duck-record-with-12000-items-in-quack-stack",
+      "vocab": [
+        {
+          "word": "collection",
+          "phonetic": "/kəˈlekʃn/",
+          "pos": "n.",
+          "zh": "收藏，收藏品",
+          "example": "Charlotte Lee, a professor at the University of Washington in Seattle, has broken her own Guinness World Record for the largest collection of rubber ducks."
+        },
+        {
+          "word": "attic",
+          "phonetic": "/ˈætɪk/",
+          "pos": "n.",
+          "zh": "阁楼",
+          "example": "Today she keeps thousands of them in numbered boxes in her attic and garage."
+        }
+      ],
+      "explain": {
+        "one_liner": "一位爱收藏橡皮鸭的教授，用12,209只鸭子打破了自己的世界纪录。",
+        "facts": [
+          {
+            "icon": "👩‍🏫",
+            "name": "Charlotte Lee",
+            "text": "西雅图华盛顿大学的教授。"
+          },
+          {
+            "icon": "🦆",
+            "name": "12,209只",
+            "text": "吉尼斯在2026年12月16日确认的最新数量。"
+          },
+          {
+            "icon": "🛁",
+            "name": "1996年开始",
+            "text": "最初只想给浴室添点色彩，打算收集七只就停。"
+          },
+          {
+            "icon": "📦",
+            "name": "编号箱子",
+            "text": "成千上万只鸭子放在阁楼和车库里。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "Charlotte Lee",
+            "b": "吉尼斯世界纪录",
+            "type": "good",
+            "label": "打破自己的纪录"
+          },
+          {
+            "a": "装饰浴室的小想法",
+            "b": "巨大收藏",
+            "type": "cause",
+            "label": "一步步变成爱好"
+          }
+        ],
+        "points": [
+          "她打破了自己的“最大橡皮鸭收藏”纪录。",
+          "收藏数量达到12,209只。",
+          "一开始只想买七只装饰浴室。",
+          "如今成千上万只鸭子装在编号箱子里。"
+        ],
+        "relevance": "“从七只变成一万多只”这样的反差故事特别容易在社交媒体上传播。做营销的人可以学习：一个有趣的数字加一个真实的个人故事，就是很好的内容素材；收藏文化也说明了限量款和系列产品的吸引力。",
+        "phrase": {
+          "en": "break your own record",
+          "zh": "打破自己的纪录"
+        }
+      }
+    }
+  ]
+}
