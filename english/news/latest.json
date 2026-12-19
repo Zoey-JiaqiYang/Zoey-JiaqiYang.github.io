@@ -1,265 +1,220 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T01:55:32+11:00",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T01:55:17+11:00",
   "items": [
     {
-      "category": "markets",
-      "title_en": "Coles urges shoppers to buy Christmas groceries early and adds extra stock",
-      "title_zh": "Coles呼吁提早采购圣诞食品，并加大鸡肉、火腿等备货",
-      "search_zh": "Coles 圣诞 提早购物 12月21日 加大备货 鸡肉 火腿 Woolworths 网络攻击",
-      "summary_en": "Coles has asked Australians to finish their Christmas grocery shopping early, ideally by Monday, 21 December, and to buy only what they need. The supermarket says it cannot guarantee normal stock levels in the final days before Christmas, as it prepares for more shoppers while rival Woolworths deals with the fallout from a cyber attack. To cope with the extra demand, Coles is sending up to 30% more milk, bread and fresh produce to its stores, along with about one million extra kilograms of chicken and around 40 tonnes of additional Christmas ham. The company also warned that stock availability may vary between stores and said it is reviewing product levels every day.",
-      "summary_zh": "Coles呼吁澳大利亚人提早完成圣诞食品采购，最好在12月21日星期一之前买完，并且只买自己需要的东西。这家超市表示，在圣诞节前的最后几天无法保证正常的库存水平，因为竞争对手Woolworths正在应对网络攻击带来的后续影响，Coles也在为更多顾客的到来做准备。为了应对额外的需求，Coles正在向门店多供应最多30%的牛奶、面包和新鲜农产品，还额外增加约100万公斤鸡肉和约40吨圣诞火腿。公司还提醒，不同门店的货品供应情况可能有所不同，并表示每天都在检查商品库存。",
-      "why_zh": "圣诞前的超市采购跟每个在澳洲生活的人都有关，这也是一个品牌在危机中如何跟顾客沟通的真实案例。“guarantee（保证）”和“availability（可获得性、供应情况）”是商业新闻里的常用词。",
+      "category": "australia",
+      "title_en": "Severe heatwave set to hit southern Australia before Christmas",
+      "title_zh": "圣诞前澳洲南部迎来“严重级”热浪，气温或比平均高16度",
+      "search_zh": "澳大利亚 热浪 圣诞节前 严重 气象局 高于平均16度 南澳 维州 冷锋 火灾风险",
+      "summary_en": "Australia's Bureau of Meteorology has rated a pre-Christmas heatwave as severe for parts of southern Western Australia, Victoria, Tasmania and south-east New South Wales. Forecasters say temperatures in southern Australia could climb as much as 16C above average, and some heat records may be at risk. South Australia and Victoria are expected to feel the worst of the heat on Monday and Tuesday, with strong northerly winds raising the fire danger. A cold front is forecast to end the heatwave before Christmas, although it may first bring showers or storms to much of the south.",
+      "summary_zh": "澳大利亚气象局把一场圣诞节前的热浪评为“严重”级别，影响西澳南部、维多利亚州、塔斯马尼亚州和新南威尔士州东南部的部分地区。预报员表示，澳大利亚南部的气温可能比平均水平高出多达16摄氏度，一些高温纪录可能被打破。预计南澳州和维州将在周一和周二迎来最热的天气，强劲的偏北风还会加大火灾风险。一股冷锋预计会在圣诞节前结束这轮热浪，不过它可能会先给南部大部分地区带来阵雨或雷暴。",
+      "why_zh": "热浪关系到每个在澳洲生活的人的出行、工作和圣诞安排。“severe（严重的）”和“cold front（冷锋）”是看澳洲天气预报时一定会遇到的词。",
       "image": "",
       "image_credit": "",
-      "source": "ABC News; Yahoo News Australia; news.com.au; Grafa; Archyde",
-      "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924",
+      "source": "ABC News; Archyde; News Dive; Particle",
+      "url": "https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050",
       "vocab": [
         {
-          "word": "guarantee",
-          "phonetic": "/ˌɡærənˈtiː/",
-          "pos": "v.",
-          "zh": "保证，担保",
-          "example": "The supermarket says it cannot guarantee normal stock levels in the final days before Christmas, as it prepares for more shoppers while rival Woolworths deals with the fallout from a cyber attack."
+          "word": "severe",
+          "phonetic": "/sɪˈvɪə(r)/",
+          "pos": "adj.",
+          "zh": "严重的，剧烈的",
+          "example": "Australia's Bureau of Meteorology has rated a pre-Christmas heatwave as severe for parts of southern Western Australia, Victoria, Tasmania and south-east New South Wales."
         },
         {
-          "word": "availability",
-          "phonetic": "/əˌveɪləˈbɪləti/",
+          "word": "cold front",
+          "phonetic": "/ˌkəʊld ˈfrʌnt/",
           "pos": "n.",
-          "zh": "可获得性；（货品的）供应情况",
-          "example": "The company also warned that stock availability may vary between stores and said it is reviewing product levels every day."
+          "zh": "冷锋",
+          "example": "A cold front is forecast to end the heatwave before Christmas, although it may first bring showers or storms to much of the south."
         }
       ],
       "explain": {
-        "one_liner": "圣诞前，Coles请大家早点买菜、按需购买，同时往门店多送了很多货。",
+        "one_liner": "圣诞前，澳洲南部要热上一阵子，冷锋来了才会降温。",
         "facts": [
           {
-            "icon": "🛒",
-            "name": "Coles",
-            "text": "澳洲两大连锁超市之一。"
+            "icon": "🌡️",
+            "name": "“严重”级热浪",
+            "text": "气象局对西澳南部、维州、塔州和新州东南部部分地区的评级。"
+          },
+          {
+            "icon": "🔥",
+            "name": "高出最多16度",
+            "text": "南部气温可能比平均水平高出多达16摄氏度。"
           },
           {
             "icon": "📅",
-            "name": "12月21日（周一）",
-            "text": "Coles建议大家最好在这天之前买完圣诞食品。"
+            "name": "周一和周二",
+            "text": "南澳和维州预计最热的两天。"
           },
           {
-            "icon": "🥛",
-            "name": "多送最多30%",
-            "text": "牛奶、面包和新鲜农产品的供应量。"
+            "icon": "💨",
+            "name": "偏北风",
+            "text": "强风会加大火灾风险。"
           },
           {
-            "icon": "🍗",
-            "name": "鸡肉和火腿",
-            "text": "额外约100万公斤鸡肉、约40吨圣诞火腿。"
-          },
-          {
-            "icon": "🔒",
-            "name": "Woolworths",
-            "text": "竞争对手，正在应对网络攻击的后续影响。"
+            "icon": "🌧️",
+            "name": "冷锋",
+            "text": "预计在圣诞前结束热浪，可能先带来阵雨或雷暴。"
           }
         ],
         "relations": [
           {
-            "a": "Woolworths网络攻击",
-            "b": "Coles",
+            "a": "热浪",
+            "b": "高温纪录",
             "type": "cause",
-            "label": "预计会有更多顾客"
+            "label": "可能被打破"
           },
           {
-            "a": "Coles",
-            "b": "顾客",
-            "type": "neutral",
-            "label": "呼吁提早、按需购物"
+            "a": "偏北风",
+            "b": "火灾风险",
+            "type": "bad",
+            "label": "让风险升高"
           },
           {
-            "a": "额外备货",
-            "b": "圣诞供应",
+            "a": "冷锋",
+            "b": "热浪",
             "type": "good",
-            "label": "缓解缺货压力"
+            "label": "在圣诞前结束高温"
           }
         ],
         "points": [
-          "Coles建议在12月21日周一前买完圣诞食品，只买需要的。",
-          "临近圣诞的几天，Coles无法保证正常库存。",
-          "牛奶、面包、新鲜农产品多送最多30%，还加了鸡肉和火腿。",
-          "不同门店情况可能不同，Coles每天检查库存。"
+          "气象局把这轮热浪评为“严重”级别。",
+          "南部气温可能比平均高出多达16度。",
+          "南澳和维州周一、周二最热，火灾风险升高。",
+          "冷锋预计在圣诞前降温，但可能先带来阵雨或雷暴。"
         ],
-        "relevance": "这是一个很好的危机沟通案例：Coles没有趁机大做促销，而是坦白说“无法保证”，并给出清楚的日期和建议。做营销的人可以学习如何在供应紧张时管理顾客期望，同时把“多备货”的行动讲清楚，赢得信任。",
+        "relevance": "天气直接影响圣诞前的消费：冷饮、空调、防晒、泳装和户外活动会更受欢迎，户外活动也可能要调整。做营销的人可以根据天气及时调整广告内容和投放时间，比如在高温日推“清凉”主题。",
         "phrase": {
-          "en": "buy only what you need",
-          "zh": "按需购买，只买需要的"
+          "en": "feel the worst of the heat",
+          "zh": "首当其冲地经历最热的天气"
         }
       }
     },
     {
       "category": "china",
-      "title_en": "China drafts new rules for carrying power banks on flights",
-      "title_zh": "民航局就旅客携带充电宝乘机新规征求意见：每人最多两个，机上禁用",
-      "search_zh": "民航局 充电宝 乘机 征求意见稿 最多两个 100Wh 160Wh 机上禁用 国际航班",
-      "summary_en": "China's Civil Aviation Administration (CAAC) has released draft rules on carrying power banks on flights, and the public can comment on them until 24 December 2026. Under the draft, passengers could carry no more than two power banks, only in their hand luggage, and would not be allowed to use them during the flight. Power banks rated at 100Wh or less would not need airline approval, those between 100Wh and 160Wh would need approval, and anything above 160Wh would be banned. The rules would also cover international flights departing from China, but the CAAC says the start date has not been decided and passengers will be given a reasonable transition period.",
-      "summary_zh": "中国民航局发布了关于旅客携带充电宝乘机的规定征求意见稿，公众可以在2026年12月24日之前提出意见。根据征求意见稿，每位旅客最多可以携带两个充电宝，只能放在手提行李中，并且在飞行期间不得使用。额定能量不超过100Wh的充电宝无需航空公司批准，100Wh到160Wh之间的需要经过批准，超过160Wh的则禁止携带。新规还将适用于从中国出发的国际航班，但民航局表示施行日期尚未确定，并会给旅客预留合理的过渡期。",
-      "why_zh": "很多在澳洲的华人经常从中国坐飞机往返，充电宝规定直接影响出行。“draft（草案）”和“transition（过渡）”在政策新闻里很常见。",
+      "title_en": "Superconductor works close to 0°C in record-setting experiments",
+      "title_zh": "超导转变温度刷新纪录：镧钪氢材料在约零下3℃出现超导",
+      "search_zh": "超导 转变温度 纪录 吉林大学 镧钪氢 自然 三篇论文 零下3℃ 270K 高压",
+      "summary_en": "Scientists have set a new temperature record for superconductivity, seeing a material start to carry electricity with no resistance at about 270 kelvin, or roughly minus 3 degrees Celsius. The results were published at the same time in three papers in the journal Nature: two came from separate teams at China's Jilin University, and one from a team that included Germany's Max Planck Institute. The material is made of lanthanum, scandium and hydrogen, and it beats the previous record for this kind of hydrogen-rich superconductor. However, it only works under enormous pressure of about two million times normal air pressure, so it cannot be used in everyday technology yet.",
+      "summary_zh": "科学家刷新了超导的温度纪录，观察到一种材料在大约270开尔文（约零下3摄氏度）时开始零电阻导电。这些成果以三篇论文的形式同时发表在《自然》杂志上：其中两篇来自中国吉林大学的两个独立团队，另一篇来自一个包括德国马普研究所在内的团队。这种材料由镧、钪和氢组成，打破了此前这类富氢超导材料的纪录。不过，它只有在约为正常大气压200万倍的超高压力下才能工作，所以目前还不能用于日常技术。",
+      "why_zh": "这是中国科研团队参与的一项重大科学突破，用很简单的方式就能理解。“resistance（电阻、阻力）”和“enormous（巨大的）”是科技和日常英语都常用的词。",
       "image": "",
       "image_credit": "",
-      "source": "Xinhua; The Paper; National Business Daily; NetEase; Sina; The Standard (Hong Kong)",
-      "url": "https://www.news.cn/politics/20261217/d5f50958cccb4ba5acd5aa433e7ac458/c.html",
+      "source": "Nature; Xinhua; Science News; Gizmodo; CGTN; Huxiu",
+      "url": "https://www.nature.com/articles/d41586-026-04102-y",
       "vocab": [
         {
-          "word": "draft",
-          "phonetic": "/drɑːft/",
-          "pos": "adj.",
-          "zh": "草案的，草拟的（也可作名词“草案”）",
-          "example": "China's Civil Aviation Administration (CAAC) has released draft rules on carrying power banks on flights, and the public can comment on them until 24 December 2026."
+          "word": "resistance",
+          "phonetic": "/rɪˈzɪstəns/",
+          "pos": "n.",
+          "zh": "电阻；阻力",
+          "example": "Scientists have set a new temperature record for superconductivity, seeing a material start to carry electricity with no resistance at about 270 kelvin, or roughly minus 3 degrees Celsius."
         },
         {
-          "word": "transition",
-          "phonetic": "/trænˈzɪʃn/",
-          "pos": "n.",
-          "zh": "过渡，转变",
-          "example": "The rules would also cover international flights departing from China, but the CAAC says the start date has not been decided and passengers will be given a reasonable transition period."
+          "word": "enormous",
+          "phonetic": "/ɪˈnɔːməs/",
+          "pos": "adj.",
+          "zh": "巨大的，极大的",
+          "example": "However, it only works under enormous pressure of about two million times normal air pressure, so it cannot be used in everyday technology yet."
         }
       ],
       "explain": {
-        "one_liner": "民航局拟定了带充电宝坐飞机的新规，现在还在征求意见，没有正式实施。",
+        "one_liner": "科学家让一种材料在接近0℃的温度下实现超导，但需要超高压力。",
         "facts": [
           {
-            "icon": "✈️",
-            "name": "中国民航局（CAAC）",
-            "text": "负责管理中国民航的政府部门。"
-          },
-          {
-            "icon": "📝",
-            "name": "征求意见稿",
-            "text": "公众可在2026年12月24日前提意见。"
-          },
-          {
-            "icon": "🔋",
-            "name": "最多两个",
-            "text": "只能放手提行李，飞行中不得使用。"
-          },
-          {
             "icon": "⚡",
-            "name": "100Wh / 160Wh",
-            "text": "100Wh以下无需批准，100–160Wh需批准，超过160Wh禁止携带。"
+            "name": "超导",
+            "text": "电流通过时没有电阻。"
           },
           {
-            "icon": "🌏",
-            "name": "国际航班",
-            "text": "新规也将适用于从中国出发的国际航班。"
+            "icon": "🌡️",
+            "name": "约270K",
+            "text": "大约零下3摄氏度，开始出现超导。"
+          },
+          {
+            "icon": "📰",
+            "name": "《自然》三篇论文",
+            "text": "同时发表，两篇来自吉林大学的独立团队。"
+          },
+          {
+            "icon": "🇩🇪",
+            "name": "马普研究所",
+            "text": "第三篇论文的团队里有德国马普研究所。"
+          },
+          {
+            "icon": "🧪",
+            "name": "镧、钪、氢",
+            "text": "组成这种材料的三种元素。"
+          },
+          {
+            "icon": "🗜️",
+            "name": "约200万倍大气压",
+            "text": "材料需要的超高压力，目前还不能日常使用。"
           }
         ],
         "relations": [
           {
-            "a": "民航局",
-            "b": "旅客",
-            "type": "neutral",
-            "label": "公开征求意见"
-          },
-          {
-            "a": "新规",
-            "b": "国际航班",
-            "type": "cause",
-            "label": "适用范围扩大"
-          },
-          {
-            "a": "过渡期",
-            "b": "旅客",
+            "a": "吉林大学团队",
+            "b": "超导纪录",
             "type": "good",
-            "label": "留出适应时间"
+            "label": "刷新纪录"
+          },
+          {
+            "a": "马普研究所团队",
+            "b": "吉林大学团队",
+            "type": "neutral",
+            "label": "同期发表相同方向成果"
+          },
+          {
+            "a": "超高压力",
+            "b": "日常应用",
+            "type": "bad",
+            "label": "暂时无法实现"
           }
         ],
         "points": [
-          "这是征求意见稿，还不是正式规定。",
-          "每人最多带两个充电宝，只能放手提行李，机上不能用。",
-          "按100Wh和160Wh分级管理。",
-          "施行日期未定，会预留合理过渡期。"
+          "材料在约零下3℃开始出现超导。",
+          "三篇论文同时发表在《自然》上。",
+          "这种镧钪氢材料打破了此前同类材料的纪录。",
+          "需要约200万倍大气压，还不能用于日常技术。"
         ],
-        "relevance": "从澳洲回国或从中国出发的航班都可能受影响。做营销的人可以留意：出行规则变化会带来新的消费需求（比如合规充电宝），航空公司、旅行社和电子品牌也需要及时、清楚地向顾客说明规则。",
+        "relevance": "“突破”“纪录”这类科技新闻很容易被品牌拿来做宣传，但这条新闻提醒我们要看清限制条件（比如需要超高压力）。做营销的人在写科技相关文案时，要准确、不夸大，这样才能赢得信任。",
         "phrase": {
-          "en": "no more than",
-          "zh": "不超过，最多"
+          "en": "set a new record",
+          "zh": "创造新纪录"
         }
       }
     },
     {
-      "category": "world",
-      "title_en": "Seattle professor breaks her own record with 12,209 rubber ducks",
-      "title_zh": "西雅图教授刷新自己的吉尼斯纪录：收藏12,209只橡皮鸭",
-      "search_zh": "橡皮鸭 收藏 吉尼斯世界纪录 12209只 西雅图 华盛顿大学 Charlotte Lee",
-      "summary_en": "Charlotte Lee, a professor at the University of Washington in Seattle, has broken her own Guinness World Record for the largest collection of rubber ducks. Guinness World Records confirmed on 16 December 2026 that her collection has now grown to 12,209 ducks. She started collecting in 1996 just to add some colour to her bathroom, and at first she planned to stop after seven ducks. Today she keeps thousands of them in numbered boxes in her attic and garage.",
-      "summary_zh": "西雅图华盛顿大学的教授夏洛特·李（Charlotte Lee）打破了自己保持的“最大橡皮鸭收藏”吉尼斯世界纪录。吉尼斯世界纪录于2026年12月16日确认，她的收藏现在已经增加到12,209只橡皮鸭。她从1996年开始收藏，最初只是想给浴室添点色彩，当时还打算收集到七只就停手。如今她把成千上万只鸭子装在编号的箱子里，放在阁楼和车库中。",
-      "why_zh": "轻松可爱的世界纪录故事，很适合学习描述爱好和收藏的英语。“collection（收藏）”和“attic（阁楼）”是生活中常用的词。",
+      "category": "entertainment",
+      "title_en": "Hunan TV reveals first New Year's Eve concert line-up",
+      "title_zh": "湖南卫视跨年首波阵容官宣：邓超、黄晓明、华晨宇等17组加盟",
+      "search_zh": "湖南卫视跨年第一波阵容 邓超 黄晓明 华晨宇 大张伟 17组 广州南沙",
+      "summary_en": "Hunan TV has announced the first group of performers for its 2026–2027 New Year's Eve concert, and the news quickly became a trending topic on Weibo. The first list of 17 acts includes actors Deng Chao and Huang Xiaoming, as well as singers Hua Chenyu and Da Zhangwei. The concert will take place on 31 December in Nansha, Guangzhou, and will be broadcast live on Hunan TV and Mango TV. Because this is only the first group, more performers are expected to be announced later.",
+      "summary_zh": "湖南卫视公布了2026–2027跨年演唱会的首批演出嘉宾，这一消息很快登上了微博热搜。首波名单共有17组艺人，其中包括演员邓超和黄晓明，以及歌手华晨宇和大张伟。演唱会将于12月31日在广州南沙举行，并在湖南卫视和芒果TV同步直播。由于这只是第一批名单，预计之后还会公布更多嘉宾。",
+      "why_zh": "跨年晚会是国内年底最热门的娱乐话题之一，很适合和朋友聊天。“trending（热门的、上热搜的）”和“broadcast（直播、播出）”是社交媒体和营销里常用的词。",
       "image": "",
       "image_credit": "",
-      "source": "Guinness World Records; UPI; Yahoo; 3News; News Ghana",
-      "url": "https://www.guinnessworldrecords.com/news/2026/12/american-collector-breaks-her-own-rubber-duck-record-with-12000-items-in-quack-stack",
+      "source": "Sina; Sohu; Guangzhou Daily (Dayoo); Tencent News",
+      "url": "https://www.sohu.com/a/1116763593_121117449",
       "vocab": [
         {
-          "word": "collection",
-          "phonetic": "/kəˈlekʃn/",
-          "pos": "n.",
-          "zh": "收藏，收藏品",
-          "example": "Charlotte Lee, a professor at the University of Washington in Seattle, has broken her own Guinness World Record for the largest collection of rubber ducks."
+          "word": "trending",
+          "phonetic": "/ˈtrendɪŋ/",
+          "pos": "adj.",
+          "zh": "热门的，正在流行的",
+          "example": "Hunan TV has announced the first group of performers for its 2026–2027 New Year's Eve concert, and the news quickly became a trending topic on Weibo."
         },
         {
-          "word": "attic",
-          "phonetic": "/ˈætɪk/",
-          "pos": "n.",
-          "zh": "阁楼",
-          "example": "Today she keeps thousands of them in numbered boxes in her attic and garage."
+          "word": "broadcast",
+          "phonetic": "/ˈbrɔːdkɑːst/",
+          "pos": "v.",
+          "zh": "播出，直播",
+          "example": "The concert will take place on 31 December in Nansha, Guangzhou, and will be broadcast live on Hunan TV and Mango TV."
         }
-      ],
-      "explain": {
-        "one_liner": "一位爱收藏橡皮鸭的教授，用12,209只鸭子打破了自己的世界纪录。",
-        "facts": [
-          {
-            "icon": "👩‍🏫",
-            "name": "Charlotte Lee",
-            "text": "西雅图华盛顿大学的教授。"
-          },
-          {
-            "icon": "🦆",
-            "name": "12,209只",
-            "text": "吉尼斯在2026年12月16日确认的最新数量。"
-          },
-          {
-            "icon": "🛁",
-            "name": "1996年开始",
-            "text": "最初只想给浴室添点色彩，打算收集七只就停。"
-          },
-          {
-            "icon": "📦",
-            "name": "编号箱子",
-            "text": "成千上万只鸭子放在阁楼和车库里。"
-          }
-        ],
-        "relations": [
-          {
-            "a": "Charlotte Lee",
-            "b": "吉尼斯世界纪录",
-            "type": "good",
-            "label": "打破自己的纪录"
-          },
-          {
-            "a": "装饰浴室的小想法",
-            "b": "巨大收藏",
-            "type": "cause",
-            "label": "一步步变成爱好"
-          }
-        ],
-        "points": [
-          "她打破了自己的“最大橡皮鸭收藏”纪录。",
-          "收藏数量达到12,209只。",
-          "一开始只想买七只装饰浴室。",
-          "如今成千上万只鸭子装在编号箱子里。"
-        ],
-        "relevance": "“从七只变成一万多只”这样的反差故事特别容易在社交媒体上传播。做营销的人可以学习：一个有趣的数字加一个真实的个人故事，就是很好的内容素材；收藏文化也说明了限量款和系列产品的吸引力。",
-        "phrase": {
-          "en": "break your own record",
-          "zh": "打破自己的纪录"
-        }
-      }
+      ]
     }
   ]
 }
