@@ -12785,5 +12785,210 @@
         ]
       }
     ]
+  },
+  {
+    "id": "nationalities",
+    "added": "2026-12-20",
+    "name": "国家与国籍",
+    "icon": "🌍",
+    "prompt": "这个国家的人/东西怎么说？",
+    "items": [
+      {
+        "emoji": "🇦🇺",
+        "w": "Aussie",
+        "ph": "/ˈɒzi/",
+        "pos": "n./adj.",
+        "zh": "澳洲人；澳洲的",
+        "ex": "She's a true-blue Aussie.",
+        "tip": "读 /ˈɒzi/（OZ-ee），不是 /ˈɔːsi/",
+        "accept": [
+          "Aussie",
+          "Australian"
+        ],
+        "near": [
+          "Kiwi"
+        ]
+      },
+      {
+        "emoji": "🇳🇿",
+        "w": "Kiwi",
+        "ph": "/ˈkiːwi/",
+        "pos": "n./adj.",
+        "zh": "新西兰人（口语）",
+        "ex": "Our new manager is a Kiwi from Auckland.",
+        "tip": "Kiwi 也指奇异鸟；水果是 kiwifruit",
+        "accept": [
+          "Kiwi",
+          "New Zealander"
+        ],
+        "near": [
+          "Aussie"
+        ]
+      },
+      {
+        "emoji": "🇬🇧",
+        "w": "Brit",
+        "ph": "/brɪt/",
+        "pos": "n.",
+        "zh": "英国人（口语）",
+        "ex": "Lots of Brits move to Perth for the sunshine.",
+        "tip": "澳洲人戏称英国人 Pom（略带调侃）",
+        "accept": [
+          "Brit",
+          "British",
+          "Pom",
+          "Pommy"
+        ],
+        "near": [
+          "Yank"
+        ]
+      },
+      {
+        "emoji": "🇺🇸",
+        "w": "Yank",
+        "ph": "/jæŋk/",
+        "pos": "n.",
+        "zh": "美国佬（口语）",
+        "ex": "The Yanks call it a sidewalk; we say footpath.",
+        "tip": "非正式，偶尔带调侃；正式说 American",
+        "accept": [
+          "Yank",
+          "American",
+          "Yankee"
+        ],
+        "near": [
+          "Brit"
+        ]
+      },
+      {
+        "emoji": "🇯🇵",
+        "w": "Japanese",
+        "ph": "/ˌdʒæpəˈniːz/",
+        "pos": "adj./n.",
+        "zh": "日本的；日本人/日语",
+        "ex": "Japanese snacks are huge in Sydney right now.",
+        "tip": "重音在最后：Japa-NESE",
+        "accept": [
+          "Japanese",
+          "Japan"
+        ],
+        "near": [
+          "Korean"
+        ]
+      },
+      {
+        "emoji": "🇰🇷",
+        "w": "Korean",
+        "ph": "/kəˈriːən/",
+        "pos": "adj./n.",
+        "zh": "韩国的；韩国人/韩语",
+        "ex": "Korean BBQ is my go-to Friday dinner.",
+        "tip": "K-pop / K-drama / K-beauty",
+        "accept": [
+          "Korean",
+          "Korea"
+        ],
+        "near": [
+          "Japanese"
+        ]
+      },
+      {
+        "emoji": "🇮🇳",
+        "w": "Indian",
+        "ph": "/ˈɪndiən/",
+        "pos": "adj./n.",
+        "zh": "印度的；印度人",
+        "ex": "There's a great Indian restaurant in Harris Park.",
+        "tip": "Harris Park 是悉尼的“小印度”",
+        "accept": [
+          "Indian",
+          "India"
+        ],
+        "near": [
+          "Filipino"
+        ]
+      },
+      {
+        "emoji": "🇻🇳",
+        "w": "Vietnamese",
+        "ph": "/ˌvjetnəˈmiːz/",
+        "pos": "adj./n.",
+        "zh": "越南的；越南人/越南语",
+        "ex": "Cabramatta is famous for Vietnamese food.",
+        "tip": "pho 读 /fɜː/",
+        "accept": [
+          "Vietnamese",
+          "Vietnam"
+        ],
+        "near": [
+          "Filipino"
+        ]
+      },
+      {
+        "emoji": "🇬🇷",
+        "w": "Greek",
+        "ph": "/ɡriːk/",
+        "pos": "adj./n.",
+        "zh": "希腊的；希腊人/希腊语",
+        "ex": "Melbourne has one of the biggest Greek communities in the world.",
+        "tip": "It's all Greek to me = 完全看不懂",
+        "accept": [
+          "Greek",
+          "Greece"
+        ],
+        "near": [
+          "Italian"
+        ]
+      },
+      {
+        "emoji": "🇮🇹",
+        "w": "Italian",
+        "ph": "/ɪˈtæliən/",
+        "pos": "adj./n.",
+        "zh": "意大利的；意大利人",
+        "ex": "Let's grab Italian in Leichhardt.",
+        "tip": "Leichhardt 是悉尼的意大利区；读 i-TAL-ian",
+        "accept": [
+          "Italian",
+          "Italy"
+        ],
+        "near": [
+          "Greek"
+        ]
+      },
+      {
+        "emoji": "🇱🇧",
+        "w": "Lebanese",
+        "ph": "/ˌlebəˈniːz/",
+        "pos": "adj./n.",
+        "zh": "黎巴嫩的；黎巴嫩人",
+        "ex": "Lebanese bakeries in Lakemba are open late.",
+        "tip": "澳洲口语 Lebo（较随意）",
+        "accept": [
+          "Lebanese",
+          "Lebanon"
+        ],
+        "near": [
+          "Greek"
+        ]
+      },
+      {
+        "emoji": "🇵🇭",
+        "w": "Filipino",
+        "ph": "/ˌfɪlɪˈpiːnəʊ/",
+        "pos": "adj./n.",
+        "zh": "菲律宾的；菲律宾人",
+        "ex": "Our Filipino colleague brought lechon to the party.",
+        "tip": "形容词也可 Philippine",
+        "accept": [
+          "Filipino",
+          "Philippines",
+          "Filipina"
+        ],
+        "near": [
+          "Vietnamese"
+        ]
+      }
+    ]
   }
 ]
