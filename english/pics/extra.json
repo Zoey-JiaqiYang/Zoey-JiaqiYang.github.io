@@ -12990,5 +12990,208 @@
         ]
       }
     ]
+  },
+  {
+    "id": "nationalities-2",
+    "added": "2026-12-21",
+    "name": "国家与国籍 2",
+    "icon": "🗺️",
+    "prompt": "这个国家的人/东西怎么说？",
+    "items": [
+      {
+        "emoji": "🇫🇷",
+        "w": "French",
+        "ph": "/frentʃ/",
+        "pos": "adj./n.",
+        "zh": "法国的；法语",
+        "ex": "Let's grab a French pastry for brekkie.",
+        "tip": "French toast 法式吐司；French fries 薯条",
+        "accept": [
+          "French",
+          "France"
+        ],
+        "near": [
+          "German"
+        ]
+      },
+      {
+        "emoji": "🇩🇪",
+        "w": "German",
+        "ph": "/ˈdʒɜːmən/",
+        "pos": "adj./n.",
+        "zh": "德国的；德语",
+        "ex": "German cars are popular in Australia.",
+        "tip": "别和 germ（细菌）搞混",
+        "accept": [
+          "German",
+          "Germany"
+        ],
+        "near": [
+          "French"
+        ]
+      },
+      {
+        "emoji": "🇪🇸",
+        "w": "Spanish",
+        "ph": "/ˈspænɪʃ/",
+        "pos": "adj./n.",
+        "zh": "西班牙的；西班牙语",
+        "ex": "Spanish tapas are perfect for sharing.",
+        "tip": "人：Spaniard；语言：Spanish",
+        "accept": [
+          "Spanish",
+          "Spain",
+          "Spaniard"
+        ],
+        "near": [
+          "Mexican"
+        ]
+      },
+      {
+        "emoji": "🇲🇽",
+        "w": "Mexican",
+        "ph": "/ˈmeksɪkən/",
+        "pos": "adj./n.",
+        "zh": "墨西哥的；墨西哥人",
+        "ex": "Taco Tuesday at the Mexican place is always packed.",
+        "tip": "Tex-Mex 美式墨西哥菜",
+        "accept": [
+          "Mexican",
+          "Mexico"
+        ],
+        "near": [
+          "Spanish"
+        ]
+      },
+      {
+        "emoji": "🇧🇷",
+        "w": "Brazilian",
+        "ph": "/brəˈzɪliən/",
+        "pos": "adj./n.",
+        "zh": "巴西的；巴西人",
+        "ex": "The Women's World Cup 2027 is in Brazil, so expect Brazilian vibes.",
+        "tip": "重音在 -ZIL-",
+        "accept": [
+          "Brazilian",
+          "Brazil"
+        ],
+        "near": [
+          "Mexican"
+        ]
+      },
+      {
+        "emoji": "🇨🇦",
+        "w": "Canadian",
+        "ph": "/kəˈneɪdiən/",
+        "pos": "adj./n.",
+        "zh": "加拿大的；加拿大人",
+        "ex": "Our ski instructor at Thredbo was Canadian.",
+        "tip": "重音在 -NA-；Canada 重音在 CA-",
+        "accept": [
+          "Canadian",
+          "Canada"
+        ],
+        "near": [
+          "Irish"
+        ]
+      },
+      {
+        "emoji": "🇮🇪",
+        "w": "Irish",
+        "ph": "/ˈaɪrɪʃ/",
+        "pos": "adj./n.",
+        "zh": "爱尔兰的；爱尔兰人",
+        "ex": "There's an Irish pub on every corner on St Patrick's Day.",
+        "tip": "Irish goodbye = 不打招呼就悄悄离开",
+        "accept": [
+          "Irish",
+          "Ireland"
+        ],
+        "near": [
+          "Canadian"
+        ]
+      },
+      {
+        "emoji": "🇹🇭",
+        "w": "Thai",
+        "ph": "/taɪ/",
+        "pos": "adj./n.",
+        "zh": "泰国的；泰语",
+        "ex": "Thai takeaway is a Friday night tradition.",
+        "tip": "h 不发音，读 /taɪ/ 同 tie",
+        "accept": [
+          "Thai",
+          "Thailand"
+        ],
+        "near": [
+          "Malaysian"
+        ]
+      },
+      {
+        "emoji": "🇮🇩",
+        "w": "Indonesian",
+        "ph": "/ˌɪndəˈniːʒən/",
+        "pos": "adj./n.",
+        "zh": "印尼的；印尼人",
+        "ex": "Bali is Australians' favourite Indonesian getaway.",
+        "tip": "Bali 是印尼的一个岛",
+        "accept": [
+          "Indonesian",
+          "Indonesia"
+        ],
+        "near": [
+          "Malaysian"
+        ]
+      },
+      {
+        "emoji": "🇲🇾",
+        "w": "Malaysian",
+        "ph": "/məˈleɪʒən/",
+        "pos": "adj./n.",
+        "zh": "马来西亚的；马来西亚人",
+        "ex": "Malaysian laksa is my go-to winter lunch.",
+        "tip": "laksa 叻沙在澳洲超流行",
+        "accept": [
+          "Malaysian",
+          "Malaysia"
+        ],
+        "near": [
+          "Singaporean"
+        ]
+      },
+      {
+        "emoji": "🇸🇬",
+        "w": "Singaporean",
+        "ph": "/ˌsɪŋəˈpɔːriən/",
+        "pos": "adj./n.",
+        "zh": "新加坡的；新加坡人",
+        "ex": "Singaporean chilli crab is worth the mess.",
+        "tip": "Singlish 新加坡式英语",
+        "accept": [
+          "Singaporean",
+          "Singapore"
+        ],
+        "near": [
+          "Malaysian"
+        ]
+      },
+      {
+        "emoji": "🇳🇵",
+        "w": "Nepalese",
+        "ph": "/ˌnepəˈliːz/",
+        "pos": "adj./n.",
+        "zh": "尼泊尔的；尼泊尔人",
+        "ex": "Our local Nepalese restaurant does amazing momos.",
+        "tip": "也说 Nepali；momo 尼泊尔饺子",
+        "accept": [
+          "Nepalese",
+          "Nepali",
+          "Nepal"
+        ],
+        "near": [
+          "Thai"
+        ]
+      }
+    ]
   }
 ]
