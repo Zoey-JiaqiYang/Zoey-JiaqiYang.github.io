@@ -1,220 +1,292 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T01:55:17+11:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T01:55:46+11:00",
   "items": [
     {
-      "category": "australia",
-      "title_en": "Severe heatwave set to hit southern Australia before Christmas",
-      "title_zh": "圣诞前澳洲南部迎来“严重级”热浪，气温或比平均高16度",
-      "search_zh": "澳大利亚 热浪 圣诞节前 严重 气象局 高于平均16度 南澳 维州 冷锋 火灾风险",
-      "summary_en": "Australia's Bureau of Meteorology has rated a pre-Christmas heatwave as severe for parts of southern Western Australia, Victoria, Tasmania and south-east New South Wales. Forecasters say temperatures in southern Australia could climb as much as 16C above average, and some heat records may be at risk. South Australia and Victoria are expected to feel the worst of the heat on Monday and Tuesday, with strong northerly winds raising the fire danger. A cold front is forecast to end the heatwave before Christmas, although it may first bring showers or storms to much of the south.",
-      "summary_zh": "澳大利亚气象局把一场圣诞节前的热浪评为“严重”级别，影响西澳南部、维多利亚州、塔斯马尼亚州和新南威尔士州东南部的部分地区。预报员表示，澳大利亚南部的气温可能比平均水平高出多达16摄氏度，一些高温纪录可能被打破。预计南澳州和维州将在周一和周二迎来最热的天气，强劲的偏北风还会加大火灾风险。一股冷锋预计会在圣诞节前结束这轮热浪，不过它可能会先给南部大部分地区带来阵雨或雷暴。",
-      "why_zh": "热浪关系到每个在澳洲生活的人的出行、工作和圣诞安排。“severe（严重的）”和“cold front（冷锋）”是看澳洲天气预报时一定会遇到的词。",
+      "category": "markets",
+      "title_en": "Korean Air completes Asiana merger as the Asiana brand disappears",
+      "title_zh": "大韩航空完成与韩亚航空整合，“韩亚”品牌告别天空",
+      "search_zh": "大韩航空 韩亚航空 整合完成 12月17日 品牌退出 OZ KE 星空联盟 38年",
+      "summary_en": "Korean Air completed its integration with Asiana Airlines on 17 December, and the two carriers now operate as a single airline under the Korean Air brand. The move ends nearly 38 years of operations under the Asiana name. Former Asiana flights, which used the code OZ, now carry Korean Air's KE code, but passengers do not need to rebook because their existing booking references remain valid. Asiana is also leaving the Star Alliance network, so travellers who used Asiana to earn or spend alliance rewards will need to check how their benefits change.",
+      "summary_zh": "大韩航空于12月17日完成了与韩亚航空的整合，两家航空公司现在以“大韩航空”品牌作为一家航空公司运营。这一变化结束了“韩亚”这个名字近38年的运营历史。原来使用OZ代码的韩亚航班现在改用大韩航空的KE代码，但乘客不需要重新订票，因为原有的订票编号仍然有效。韩亚航空还将退出星空联盟，所以曾经通过韩亚累积或使用联盟奖励的旅客需要查看自己的权益有什么变化。",
+      "why_zh": "一个用了近38年的知名品牌正式退场，是很好的品牌整合案例。“integration（整合）”和“rebook（重新预订）”在商业和旅行英语里都很常用。",
       "image": "",
       "image_credit": "",
-      "source": "ABC News; Archyde; News Dive; Particle",
-      "url": "https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050",
+      "source": "CGTN; One Mile at a Time; Washington Times; NewsNation; Air Data News; Map Happy",
+      "url": "https://news.cgtn.com/news/2026-12-18/Korean-Air-completes-Asiana-merger-launches-single-airline-operations-1SYRWletKSs/p.html",
       "vocab": [
         {
-          "word": "severe",
-          "phonetic": "/sɪˈvɪə(r)/",
-          "pos": "adj.",
-          "zh": "严重的，剧烈的",
-          "example": "Australia's Bureau of Meteorology has rated a pre-Christmas heatwave as severe for parts of southern Western Australia, Victoria, Tasmania and south-east New South Wales."
+          "word": "integration",
+          "phonetic": "/ˌɪntɪˈɡreɪʃn/",
+          "pos": "n.",
+          "zh": "整合，合并",
+          "example": "Korean Air completed its integration with Asiana Airlines on 17 December, and the two carriers now operate as a single airline under the Korean Air brand."
         },
         {
-          "word": "cold front",
-          "phonetic": "/ˌkəʊld ˈfrʌnt/",
-          "pos": "n.",
-          "zh": "冷锋",
-          "example": "A cold front is forecast to end the heatwave before Christmas, although it may first bring showers or storms to much of the south."
+          "word": "rebook",
+          "phonetic": "/ˌriːˈbʊk/",
+          "pos": "v.",
+          "zh": "重新预订",
+          "example": "Former Asiana flights, which used the code OZ, now carry Korean Air's KE code, but passengers do not need to rebook because their existing booking references remain valid."
         }
       ],
       "explain": {
-        "one_liner": "圣诞前，澳洲南部要热上一阵子，冷锋来了才会降温。",
+        "one_liner": "两家韩国航空公司正式合二为一，只留下“大韩航空”这个品牌。",
         "facts": [
           {
-            "icon": "🌡️",
-            "name": "“严重”级热浪",
-            "text": "气象局对西澳南部、维州、塔州和新州东南部部分地区的评级。"
-          },
-          {
-            "icon": "🔥",
-            "name": "高出最多16度",
-            "text": "南部气温可能比平均水平高出多达16摄氏度。"
-          },
-          {
             "icon": "📅",
-            "name": "周一和周二",
-            "text": "南澳和维州预计最热的两天。"
+            "name": "12月17日",
+            "text": "大韩航空完成与韩亚航空的整合。"
           },
           {
-            "icon": "💨",
-            "name": "偏北风",
-            "text": "强风会加大火灾风险。"
+            "icon": "✈️",
+            "name": "单一航空公司",
+            "text": "现在统一以大韩航空品牌运营。"
           },
           {
-            "icon": "🌧️",
-            "name": "冷锋",
-            "text": "预计在圣诞前结束热浪，可能先带来阵雨或雷暴。"
+            "icon": "⏳",
+            "name": "近38年",
+            "text": "“韩亚”这个名字运营的时间。"
+          },
+          {
+            "icon": "🔤",
+            "name": "OZ → KE",
+            "text": "原韩亚航班改用大韩航空的代码。"
+          },
+          {
+            "icon": "🎫",
+            "name": "订票编号有效",
+            "text": "乘客不需要重新订票。"
+          },
+          {
+            "icon": "⭐",
+            "name": "星空联盟",
+            "text": "韩亚将退出这个航空联盟。"
           }
         ],
         "relations": [
           {
-            "a": "热浪",
-            "b": "高温纪录",
+            "a": "大韩航空",
+            "b": "韩亚航空",
             "type": "cause",
-            "label": "可能被打破"
+            "label": "完成整合"
           },
           {
-            "a": "偏北风",
-            "b": "火灾风险",
+            "a": "整合",
+            "b": "韩亚品牌",
             "type": "bad",
-            "label": "让风险升高"
+            "label": "品牌退出"
           },
           {
-            "a": "冷锋",
-            "b": "热浪",
+            "a": "原有订票编号",
+            "b": "乘客",
             "type": "good",
-            "label": "在圣诞前结束高温"
+            "label": "继续有效，不用重订"
+          },
+          {
+            "a": "韩亚航空",
+            "b": "星空联盟",
+            "type": "neutral",
+            "label": "退出联盟"
           }
         ],
         "points": [
-          "气象局把这轮热浪评为“严重”级别。",
-          "南部气温可能比平均高出多达16度。",
-          "南澳和维州周一、周二最热，火灾风险升高。",
-          "冷锋预计在圣诞前降温，但可能先带来阵雨或雷暴。"
+          "大韩航空12月17日完成整合，两家变成一家。",
+          "“韩亚”名字结束了近38年的运营。",
+          "航班代码从OZ改成KE，但原订单仍然有效。",
+          "韩亚退出星空联盟，常旅客要留意权益变化。"
         ],
-        "relevance": "天气直接影响圣诞前的消费：冷饮、空调、防晒、泳装和户外活动会更受欢迎，户外活动也可能要调整。做营销的人可以根据天气及时调整广告内容和投放时间，比如在高温日推“清凉”主题。",
+        "relevance": "品牌合并时，最难的是让老顾客放心、顺利过渡。大韩航空强调“订单仍有效、不用重订”，就是在减少顾客的担心。做营销的人可以学习这种清晰、安心的沟通方式；在澳洲飞亚洲的旅客也可能会受影响。",
         "phrase": {
-          "en": "feel the worst of the heat",
-          "zh": "首当其冲地经历最热的天气"
+          "en": "under the ... brand",
+          "zh": "以……品牌（运营/销售）"
+        }
+      }
+    },
+    {
+      "category": "australia",
+      "title_en": "Sydney to host Prince William's Earthshot Prize in 2027",
+      "title_zh": "悉尼将主办2027年威廉王子“地球奖”，首次落地澳洲",
+      "search_zh": "地球奖 Earthshot Prize 2027 悉尼 威廉王子 首次 澳大利亚 新西兰 太平洋",
+      "summary_en": "Sydney will host the Earthshot Prize awards in 2027, the first time the environmental prize has been held in Australia. Prince William, whose Earthshot Prize rewards ideas that help the planet, announced the news in a video, and the 2027 event will celebrate environmental work from Australia, New Zealand and the Pacific. Kensington Palace has not yet confirmed whether William will travel to Australia for the event, and no dates have been announced. If he does attend, it would be his first visit to Australia in more than a decade, and royal watchers believe the trip is likely.",
+      "summary_zh": "悉尼将在2027年主办“地球奖”颁奖活动，这是这个环保奖项第一次在澳大利亚举办。威廉王子的“地球奖”奖励有助于保护地球的创意，他通过一段视频宣布了这个消息，2027年的活动将表彰来自澳大利亚、新西兰和太平洋地区的环保成果。肯辛顿宫还没有确认威廉是否会为此前往澳大利亚，也还没有公布具体日期。如果他出席，这将是他十多年来第一次访问澳大利亚，王室观察人士认为他很可能会来。",
+      "why_zh": "国际大型活动来到悉尼，对旅游、媒体和品牌都是机会。“host（主办）”和“confirm（确认）”是新闻和工作邮件里的高频词。",
+      "image": "",
+      "image_credit": "",
+      "source": "ABC News; The New Daily; Yahoo; Newcastle Herald (ACM); Good Morning America",
+      "url": "https://www.abc.net.au/news/2026-12-20/prince-william-likely-to-visit-australia-earthshot-prize-2027/107519576",
+      "vocab": [
+        {
+          "word": "host",
+          "phonetic": "/həʊst/",
+          "pos": "v.",
+          "zh": "主办，举办",
+          "example": "Sydney will host the Earthshot Prize awards in 2027, the first time the environmental prize has been held in Australia."
+        },
+        {
+          "word": "confirmed",
+          "phonetic": "/kənˈfɜːmd/",
+          "pos": "v.",
+          "zh": "确认（confirm的过去分词）",
+          "example": "Kensington Palace has not yet confirmed whether William will travel to Australia for the event, and no dates have been announced."
+        }
+      ],
+      "explain": {
+        "one_liner": "环保大奖“地球奖”2027年要来悉尼，威廉王子可能也会来。",
+        "facts": [
+          {
+            "icon": "🌏",
+            "name": "地球奖",
+            "text": "威廉王子的环保奖项，奖励有助于保护地球的创意。"
+          },
+          {
+            "icon": "🏙️",
+            "name": "悉尼",
+            "text": "2027年颁奖活动的主办城市。"
+          },
+          {
+            "icon": "🥇",
+            "name": "首次在澳洲",
+            "text": "这个奖项第一次在澳大利亚举办。"
+          },
+          {
+            "icon": "🌊",
+            "name": "澳新和太平洋",
+            "text": "2027年活动表彰的地区。"
+          },
+          {
+            "icon": "🏰",
+            "name": "肯辛顿宫",
+            "text": "还没有确认威廉是否出席，也没有公布日期。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "威廉王子",
+            "b": "地球奖",
+            "type": "neutral",
+            "label": "视频宣布主办城市"
+          },
+          {
+            "a": "地球奖",
+            "b": "悉尼",
+            "type": "good",
+            "label": "2027年来到悉尼"
+          },
+          {
+            "a": "肯辛顿宫",
+            "b": "威廉的行程",
+            "type": "neutral",
+            "label": "尚未确认"
+          }
+        ],
+        "points": [
+          "悉尼将主办2027年地球奖，这是首次在澳洲举办。",
+          "活动将表彰澳大利亚、新西兰和太平洋地区的环保成果。",
+          "威廉是否出席还没有官方确认，日期也未公布。",
+          "如果他来，将是十多年来首次访澳。"
+        ],
+        "relevance": "国际活动和王室话题能带来大量媒体关注，环保主题也越来越受品牌重视。做营销的人可以提前关注相关的赞助、合作和“可持续发展”内容机会，但在官方确认前，宣传时不要说威廉“一定会来”。",
+        "phrase": {
+          "en": "royal watchers",
+          "zh": "王室观察人士"
         }
       }
     },
     {
       "category": "china",
-      "title_en": "Superconductor works close to 0°C in record-setting experiments",
-      "title_zh": "超导转变温度刷新纪录：镧钪氢材料在约零下3℃出现超导",
-      "search_zh": "超导 转变温度 纪录 吉林大学 镧钪氢 自然 三篇论文 零下3℃ 270K 高压",
-      "summary_en": "Scientists have set a new temperature record for superconductivity, seeing a material start to carry electricity with no resistance at about 270 kelvin, or roughly minus 3 degrees Celsius. The results were published at the same time in three papers in the journal Nature: two came from separate teams at China's Jilin University, and one from a team that included Germany's Max Planck Institute. The material is made of lanthanum, scandium and hydrogen, and it beats the previous record for this kind of hydrogen-rich superconductor. However, it only works under enormous pressure of about two million times normal air pressure, so it cannot be used in everyday technology yet.",
-      "summary_zh": "科学家刷新了超导的温度纪录，观察到一种材料在大约270开尔文（约零下3摄氏度）时开始零电阻导电。这些成果以三篇论文的形式同时发表在《自然》杂志上：其中两篇来自中国吉林大学的两个独立团队，另一篇来自一个包括德国马普研究所在内的团队。这种材料由镧、钪和氢组成，打破了此前这类富氢超导材料的纪录。不过，它只有在约为正常大气压200万倍的超高压力下才能工作，所以目前还不能用于日常技术。",
-      "why_zh": "这是中国科研团队参与的一项重大科学突破，用很简单的方式就能理解。“resistance（电阻、阻力）”和“enormous（巨大的）”是科技和日常英语都常用的词。",
+      "title_en": "China sets out plan for at least 100 humanoid robot standards by 2028",
+      "title_zh": "九部门发布人形机器人标准指南：到2028年完成至少100项关键标准",
+      "search_zh": "国家人形机器人产业标准体系建设指南 2026版 九部门 工信部 2028年 100项关键标准 安全伦理",
+      "summary_en": "Nine Chinese government departments, led by the Ministry of Industry and Information Technology, have released a guide to building national standards for humanoid robots. The guide aims to create a complete and well-coordinated system of industry standards by 2028, including at least 100 key standards. It covers six areas, ranging from robot \"brains\" and computing power to body parts, complete machines, real-world uses, and safety and ethics. A draft version was published for public comment in August, and the final guide was released on 18 December.",
+      "summary_zh": "由工业和信息化部牵头的九个中国政府部门发布了一份关于建设国家人形机器人标准的指南。指南的目标是到2028年建成系统、协调配套的产业标准体系，其中包括至少100项关键标准。它涵盖六个领域，从机器人的“大脑”和算力，到肢体部件、整机、实际应用以及安全伦理。指南的征求意见稿曾在8月公开征求意见，正式版于12月18日发布。",
+      "why_zh": "人形机器人是中国最热门的科技产业之一，“标准”决定了行业怎么发展。“humanoid（人形的）”和“ethics（伦理）”是科技新闻里常见的词。",
       "image": "",
       "image_credit": "",
-      "source": "Nature; Xinhua; Science News; Gizmodo; CGTN; Huxiu",
-      "url": "https://www.nature.com/articles/d41586-026-04102-y",
+      "source": "Xinhua; 21st Century Business Herald; Cailian Press; Sina Finance; PANews; Gasgoo",
+      "url": "https://www.news.cn/tech/20261218/cf1266e0f84c4f7eba994a9ae58e49e2/c.html",
       "vocab": [
         {
-          "word": "resistance",
-          "phonetic": "/rɪˈzɪstəns/",
-          "pos": "n.",
-          "zh": "电阻；阻力",
-          "example": "Scientists have set a new temperature record for superconductivity, seeing a material start to carry electricity with no resistance at about 270 kelvin, or roughly minus 3 degrees Celsius."
+          "word": "humanoid",
+          "phonetic": "/ˈhjuːmənɔɪd/",
+          "pos": "adj.",
+          "zh": "人形的，类人的",
+          "example": "Nine Chinese government departments, led by the Ministry of Industry and Information Technology, have released a guide to building national standards for humanoid robots."
         },
         {
-          "word": "enormous",
-          "phonetic": "/ɪˈnɔːməs/",
-          "pos": "adj.",
-          "zh": "巨大的，极大的",
-          "example": "However, it only works under enormous pressure of about two million times normal air pressure, so it cannot be used in everyday technology yet."
+          "word": "ethics",
+          "phonetic": "/ˈeθɪks/",
+          "pos": "n.",
+          "zh": "伦理，道德规范",
+          "example": "It covers six areas, ranging from robot \"brains\" and computing power to body parts, complete machines, real-world uses, and safety and ethics."
         }
       ],
       "explain": {
-        "one_liner": "科学家让一种材料在接近0℃的温度下实现超导，但需要超高压力。",
+        "one_liner": "中国给人形机器人行业定“规矩”，目标是到2028年有至少100项关键标准。",
         "facts": [
           {
-            "icon": "⚡",
-            "name": "超导",
-            "text": "电流通过时没有电阻。"
+            "icon": "🏛️",
+            "name": "九个部门",
+            "text": "由工业和信息化部牵头联合发布。"
           },
           {
-            "icon": "🌡️",
-            "name": "约270K",
-            "text": "大约零下3摄氏度，开始出现超导。"
+            "icon": "🤖",
+            "name": "人形机器人",
+            "text": "长得像人、能像人一样活动的机器人。"
           },
           {
-            "icon": "📰",
-            "name": "《自然》三篇论文",
-            "text": "同时发表，两篇来自吉林大学的独立团队。"
+            "icon": "📏",
+            "name": "至少100项",
+            "text": "到2028年要完成的关键标准数量。"
           },
           {
-            "icon": "🇩🇪",
-            "name": "马普研究所",
-            "text": "第三篇论文的团队里有德国马普研究所。"
+            "icon": "🧩",
+            "name": "六个领域",
+            "text": "包括“大脑”和算力、部件、整机、应用、安全伦理等。"
           },
           {
-            "icon": "🧪",
-            "name": "镧、钪、氢",
-            "text": "组成这种材料的三种元素。"
+            "icon": "📝",
+            "name": "8月征求意见",
+            "text": "之前先发布了征求意见稿。"
           },
           {
-            "icon": "🗜️",
-            "name": "约200万倍大气压",
-            "text": "材料需要的超高压力，目前还不能日常使用。"
+            "icon": "📅",
+            "name": "12月18日",
+            "text": "正式版指南发布。"
           }
         ],
         "relations": [
           {
-            "a": "吉林大学团队",
-            "b": "超导纪录",
+            "a": "工业和信息化部",
+            "b": "指南",
+            "type": "cause",
+            "label": "牵头发布"
+          },
+          {
+            "a": "指南",
+            "b": "人形机器人行业",
             "type": "good",
-            "label": "刷新纪录"
+            "label": "统一标准、规范发展"
           },
           {
-            "a": "马普研究所团队",
-            "b": "吉林大学团队",
+            "a": "征求意见稿",
+            "b": "正式版",
             "type": "neutral",
-            "label": "同期发表相同方向成果"
-          },
-          {
-            "a": "超高压力",
-            "b": "日常应用",
-            "type": "bad",
-            "label": "暂时无法实现"
+            "label": "8月征求意见后正式发布"
           }
         ],
         "points": [
-          "材料在约零下3℃开始出现超导。",
-          "三篇论文同时发表在《自然》上。",
-          "这种镧钪氢材料打破了此前同类材料的纪录。",
-          "需要约200万倍大气压，还不能用于日常技术。"
+          "九部门联合发布人形机器人标准指南。",
+          "目标是到2028年建成标准体系，完成至少100项关键标准。",
+          "内容涵盖六个领域，包括安全伦理。",
+          "8月先征求意见，12月18日发布正式版。"
         ],
-        "relevance": "“突破”“纪录”这类科技新闻很容易被品牌拿来做宣传，但这条新闻提醒我们要看清限制条件（比如需要超高压力）。做营销的人在写科技相关文案时，要准确、不夸大，这样才能赢得信任。",
+        "relevance": "人形机器人越来越多地出现在广告、展会和品牌活动里。了解行业标准的方向（尤其是安全和伦理），能帮助做营销的人更准确地写科技类内容，也能看懂中国科技品牌出海时会强调的卖点。",
         "phrase": {
-          "en": "set a new record",
-          "zh": "创造新纪录"
+          "en": "set out a plan",
+          "zh": "制定/提出计划"
         }
       }
-    },
-    {
-      "category": "entertainment",
-      "title_en": "Hunan TV reveals first New Year's Eve concert line-up",
-      "title_zh": "湖南卫视跨年首波阵容官宣：邓超、黄晓明、华晨宇等17组加盟",
-      "search_zh": "湖南卫视跨年第一波阵容 邓超 黄晓明 华晨宇 大张伟 17组 广州南沙",
-      "summary_en": "Hunan TV has announced the first group of performers for its 2026–2027 New Year's Eve concert, and the news quickly became a trending topic on Weibo. The first list of 17 acts includes actors Deng Chao and Huang Xiaoming, as well as singers Hua Chenyu and Da Zhangwei. The concert will take place on 31 December in Nansha, Guangzhou, and will be broadcast live on Hunan TV and Mango TV. Because this is only the first group, more performers are expected to be announced later.",
-      "summary_zh": "湖南卫视公布了2026–2027跨年演唱会的首批演出嘉宾，这一消息很快登上了微博热搜。首波名单共有17组艺人，其中包括演员邓超和黄晓明，以及歌手华晨宇和大张伟。演唱会将于12月31日在广州南沙举行，并在湖南卫视和芒果TV同步直播。由于这只是第一批名单，预计之后还会公布更多嘉宾。",
-      "why_zh": "跨年晚会是国内年底最热门的娱乐话题之一，很适合和朋友聊天。“trending（热门的、上热搜的）”和“broadcast（直播、播出）”是社交媒体和营销里常用的词。",
-      "image": "",
-      "image_credit": "",
-      "source": "Sina; Sohu; Guangzhou Daily (Dayoo); Tencent News",
-      "url": "https://www.sohu.com/a/1116763593_121117449",
-      "vocab": [
-        {
-          "word": "trending",
-          "phonetic": "/ˈtrendɪŋ/",
-          "pos": "adj.",
-          "zh": "热门的，正在流行的",
-          "example": "Hunan TV has announced the first group of performers for its 2026–2027 New Year's Eve concert, and the news quickly became a trending topic on Weibo."
-        },
-        {
-          "word": "broadcast",
-          "phonetic": "/ˈbrɔːdkɑːst/",
-          "pos": "v.",
-          "zh": "播出，直播",
-          "example": "The concert will take place on 31 December in Nansha, Guangzhou, and will be broadcast live on Hunan TV and Mango TV."
-        }
-      ]
     }
   ]
 }

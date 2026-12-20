@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T01:55:46+11:00",
+  "items": [
+    {
+      "category": "markets",
+      "title_en": "Korean Air completes Asiana merger as the Asiana brand disappears",
+      "title_zh": "大韩航空完成与韩亚航空整合，“韩亚”品牌告别天空",
+      "search_zh": "大韩航空 韩亚航空 整合完成 12月17日 品牌退出 OZ KE 星空联盟 38年",
+      "summary_en": "Korean Air completed its integration with Asiana Airlines on 17 December, and the two carriers now operate as a single airline under the Korean Air brand. The move ends nearly 38 years of operations under the Asiana name. Former Asiana flights, which used the code OZ, now carry Korean Air's KE code, but passengers do not need to rebook because their existing booking references remain valid. Asiana is also leaving the Star Alliance network, so travellers who used Asiana to earn or spend alliance rewards will need to check how their benefits change.",
+      "summary_zh": "大韩航空于12月17日完成了与韩亚航空的整合，两家航空公司现在以“大韩航空”品牌作为一家航空公司运营。这一变化结束了“韩亚”这个名字近38年的运营历史。原来使用OZ代码的韩亚航班现在改用大韩航空的KE代码，但乘客不需要重新订票，因为原有的订票编号仍然有效。韩亚航空还将退出星空联盟，所以曾经通过韩亚累积或使用联盟奖励的旅客需要查看自己的权益有什么变化。",
+      "why_zh": "一个用了近38年的知名品牌正式退场，是很好的品牌整合案例。“integration（整合）”和“rebook（重新预订）”在商业和旅行英语里都很常用。",
+      "image": "",
+      "image_credit": "",
+      "source": "CGTN; One Mile at a Time; Washington Times; NewsNation; Air Data News; Map Happy",
+      "url": "https://news.cgtn.com/news/2026-12-18/Korean-Air-completes-Asiana-merger-launches-single-airline-operations-1SYRWletKSs/p.html",
+      "vocab": [
+        {
+          "word": "integration",
+          "phonetic": "/ˌɪntɪˈɡreɪʃn/",
+          "pos": "n.",
+          "zh": "整合，合并",
+          "example": "Korean Air completed its integration with Asiana Airlines on 17 December, and the two carriers now operate as a single airline under the Korean Air brand."
+        },
+        {
+          "word": "rebook",
+          "phonetic": "/ˌriːˈbʊk/",
+          "pos": "v.",
+          "zh": "重新预订",
+          "example": "Former Asiana flights, which used the code OZ, now carry Korean Air's KE code, but passengers do not need to rebook because their existing booking references remain valid."
+        }
+      ],
+      "explain": {
+        "one_liner": "两家韩国航空公司正式合二为一，只留下“大韩航空”这个品牌。",
+        "facts": [
+          {
+            "icon": "📅",
+            "name": "12月17日",
+            "text": "大韩航空完成与韩亚航空的整合。"
+          },
+          {
+            "icon": "✈️",
+            "name": "单一航空公司",
+            "text": "现在统一以大韩航空品牌运营。"
+          },
+          {
+            "icon": "⏳",
+            "name": "近38年",
+            "text": "“韩亚”这个名字运营的时间。"
+          },
+          {
+            "icon": "🔤",
+            "name": "OZ → KE",
+            "text": "原韩亚航班改用大韩航空的代码。"
+          },
+          {
+            "icon": "🎫",
+            "name": "订票编号有效",
+            "text": "乘客不需要重新订票。"
+          },
+          {
+            "icon": "⭐",
+            "name": "星空联盟",
+            "text": "韩亚将退出这个航空联盟。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "大韩航空",
+            "b": "韩亚航空",
+            "type": "cause",
+            "label": "完成整合"
+          },
+          {
+            "a": "整合",
+            "b": "韩亚品牌",
+            "type": "bad",
+            "label": "品牌退出"
+          },
+          {
+            "a": "原有订票编号",
+            "b": "乘客",
+            "type": "good",
+            "label": "继续有效，不用重订"
+          },
+          {
+            "a": "韩亚航空",
+            "b": "星空联盟",
+            "type": "neutral",
+            "label": "退出联盟"
+          }
+        ],
+        "points": [
+          "大韩航空12月17日完成整合，两家变成一家。",
+          "“韩亚”名字结束了近38年的运营。",
+          "航班代码从OZ改成KE，但原订单仍然有效。",
+          "韩亚退出星空联盟，常旅客要留意权益变化。"
+        ],
+        "relevance": "品牌合并时，最难的是让老顾客放心、顺利过渡。大韩航空强调“订单仍有效、不用重订”，就是在减少顾客的担心。做营销的人可以学习这种清晰、安心的沟通方式；在澳洲飞亚洲的旅客也可能会受影响。",
+        "phrase": {
+          "en": "under the ... brand",
+          "zh": "以……品牌（运营/销售）"
+        }
+      }
+    },
+    {
+      "category": "australia",
+      "title_en": "Sydney to host Prince William's Earthshot Prize in 2027",
+      "title_zh": "悉尼将主办2027年威廉王子“地球奖”，首次落地澳洲",
+      "search_zh": "地球奖 Earthshot Prize 2027 悉尼 威廉王子 首次 澳大利亚 新西兰 太平洋",
+      "summary_en": "Sydney will host the Earthshot Prize awards in 2027, the first time the environmental prize has been held in Australia. Prince William, whose Earthshot Prize rewards ideas that help the planet, announced the news in a video, and the 2027 event will celebrate environmental work from Australia, New Zealand and the Pacific. Kensington Palace has not yet confirmed whether William will travel to Australia for the event, and no dates have been announced. If he does attend, it would be his first visit to Australia in more than a decade, and royal watchers believe the trip is likely.",
+      "summary_zh": "悉尼将在2027年主办“地球奖”颁奖活动，这是这个环保奖项第一次在澳大利亚举办。威廉王子的“地球奖”奖励有助于保护地球的创意，他通过一段视频宣布了这个消息，2027年的活动将表彰来自澳大利亚、新西兰和太平洋地区的环保成果。肯辛顿宫还没有确认威廉是否会为此前往澳大利亚，也还没有公布具体日期。如果他出席，这将是他十多年来第一次访问澳大利亚，王室观察人士认为他很可能会来。",
+      "why_zh": "国际大型活动来到悉尼，对旅游、媒体和品牌都是机会。“host（主办）”和“confirm（确认）”是新闻和工作邮件里的高频词。",
+      "image": "",
+      "image_credit": "",
+      "source": "ABC News; The New Daily; Yahoo; Newcastle Herald (ACM); Good Morning America",
+      "url": "https://www.abc.net.au/news/2026-12-20/prince-william-likely-to-visit-australia-earthshot-prize-2027/107519576",
+      "vocab": [
+        {
+          "word": "host",
+          "phonetic": "/həʊst/",
+          "pos": "v.",
+          "zh": "主办，举办",
+          "example": "Sydney will host the Earthshot Prize awards in 2027, the first time the environmental prize has been held in Australia."
+        },
+        {
+          "word": "confirmed",
+          "phonetic": "/kənˈfɜːmd/",
+          "pos": "v.",
+          "zh": "确认（confirm的过去分词）",
+          "example": "Kensington Palace has not yet confirmed whether William will travel to Australia for the event, and no dates have been announced."
+        }
+      ],
+      "explain": {
+        "one_liner": "环保大奖“地球奖”2027年要来悉尼，威廉王子可能也会来。",
+        "facts": [
+          {
+            "icon": "🌏",
+            "name": "地球奖",
+            "text": "威廉王子的环保奖项，奖励有助于保护地球的创意。"
+          },
+          {
+            "icon": "🏙️",
+            "name": "悉尼",
+            "text": "2027年颁奖活动的主办城市。"
+          },
+          {
+            "icon": "🥇",
+            "name": "首次在澳洲",
+            "text": "这个奖项第一次在澳大利亚举办。"
+          },
+          {
+            "icon": "🌊",
+            "name": "澳新和太平洋",
+            "text": "2027年活动表彰的地区。"
+          },
+          {
+            "icon": "🏰",
+            "name": "肯辛顿宫",
+            "text": "还没有确认威廉是否出席，也没有公布日期。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "威廉王子",
+            "b": "地球奖",
+            "type": "neutral",
+            "label": "视频宣布主办城市"
+          },
+          {
+            "a": "地球奖",
+            "b": "悉尼",
+            "type": "good",
+            "label": "2027年来到悉尼"
+          },
+          {
+            "a": "肯辛顿宫",
+            "b": "威廉的行程",
+            "type": "neutral",
+            "label": "尚未确认"
+          }
+        ],
+        "points": [
+          "悉尼将主办2027年地球奖，这是首次在澳洲举办。",
+          "活动将表彰澳大利亚、新西兰和太平洋地区的环保成果。",
+          "威廉是否出席还没有官方确认，日期也未公布。",
+          "如果他来，将是十多年来首次访澳。"
+        ],
+        "relevance": "国际活动和王室话题能带来大量媒体关注，环保主题也越来越受品牌重视。做营销的人可以提前关注相关的赞助、合作和“可持续发展”内容机会，但在官方确认前，宣传时不要说威廉“一定会来”。",
+        "phrase": {
+          "en": "royal watchers",
+          "zh": "王室观察人士"
+        }
+      }
+    },
+    {
+      "category": "china",
+      "title_en": "China sets out plan for at least 100 humanoid robot standards by 2028",
+      "title_zh": "九部门发布人形机器人标准指南：到2028年完成至少100项关键标准",
+      "search_zh": "国家人形机器人产业标准体系建设指南 2026版 九部门 工信部 2028年 100项关键标准 安全伦理",
+      "summary_en": "Nine Chinese government departments, led by the Ministry of Industry and Information Technology, have released a guide to building national standards for humanoid robots. The guide aims to create a complete and well-coordinated system of industry standards by 2028, including at least 100 key standards. It covers six areas, ranging from robot \"brains\" and computing power to body parts, complete machines, real-world uses, and safety and ethics. A draft version was published for public comment in August, and the final guide was released on 18 December.",
+      "summary_zh": "由工业和信息化部牵头的九个中国政府部门发布了一份关于建设国家人形机器人标准的指南。指南的目标是到2028年建成系统、协调配套的产业标准体系，其中包括至少100项关键标准。它涵盖六个领域，从机器人的“大脑”和算力，到肢体部件、整机、实际应用以及安全伦理。指南的征求意见稿曾在8月公开征求意见，正式版于12月18日发布。",
+      "why_zh": "人形机器人是中国最热门的科技产业之一，“标准”决定了行业怎么发展。“humanoid（人形的）”和“ethics（伦理）”是科技新闻里常见的词。",
+      "image": "",
+      "image_credit": "",
+      "source": "Xinhua; 21st Century Business Herald; Cailian Press; Sina Finance; PANews; Gasgoo",
+      "url": "https://www.news.cn/tech/20261218/cf1266e0f84c4f7eba994a9ae58e49e2/c.html",
+      "vocab": [
+        {
+          "word": "humanoid",
+          "phonetic": "/ˈhjuːmənɔɪd/",
+          "pos": "adj.",
+          "zh": "人形的，类人的",
+          "example": "Nine Chinese government departments, led by the Ministry of Industry and Information Technology, have released a guide to building national standards for humanoid robots."
+        },
+        {
+          "word": "ethics",
+          "phonetic": "/ˈeθɪks/",
+          "pos": "n.",
+          "zh": "伦理，道德规范",
+          "example": "It covers six areas, ranging from robot \"brains\" and computing power to body parts, complete machines, real-world uses, and safety and ethics."
+        }
+      ],
+      "explain": {
+        "one_liner": "中国给人形机器人行业定“规矩”，目标是到2028年有至少100项关键标准。",
+        "facts": [
+          {
+            "icon": "🏛️",
+            "name": "九个部门",
+            "text": "由工业和信息化部牵头联合发布。"
+          },
+          {
+            "icon": "🤖",
+            "name": "人形机器人",
+            "text": "长得像人、能像人一样活动的机器人。"
+          },
+          {
+            "icon": "📏",
+            "name": "至少100项",
+            "text": "到2028年要完成的关键标准数量。"
+          },
+          {
+            "icon": "🧩",
+            "name": "六个领域",
+            "text": "包括“大脑”和算力、部件、整机、应用、安全伦理等。"
+          },
+          {
+            "icon": "📝",
+            "name": "8月征求意见",
+            "text": "之前先发布了征求意见稿。"
+          },
+          {
+            "icon": "📅",
+            "name": "12月18日",
+            "text": "正式版指南发布。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "工业和信息化部",
+            "b": "指南",
+            "type": "cause",
+            "label": "牵头发布"
+          },
+          {
+            "a": "指南",
+            "b": "人形机器人行业",
+            "type": "good",
+            "label": "统一标准、规范发展"
+          },
+          {
+            "a": "征求意见稿",
+            "b": "正式版",
+            "type": "neutral",
+            "label": "8月征求意见后正式发布"
+          }
+        ],
+        "points": [
+          "九部门联合发布人形机器人标准指南。",
+          "目标是到2028年建成标准体系，完成至少100项关键标准。",
+          "内容涵盖六个领域，包括安全伦理。",
+          "8月先征求意见，12月18日发布正式版。"
+        ],
+        "relevance": "人形机器人越来越多地出现在广告、展会和品牌活动里。了解行业标准的方向（尤其是安全和伦理），能帮助做营销的人更准确地写科技类内容，也能看懂中国科技品牌出海时会强调的卖点。",
+        "phrase": {
+          "en": "set out a plan",
+          "zh": "制定/提出计划"
+        }
+      }
+    }
+  ]
+}
