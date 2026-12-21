@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T01:56:02+11:00",
+  "items": [
+    {
+      "category": "australia",
+      "title_en": "QantasLink pilots begin a week of industrial action, cancelling Christmas flights",
+      "title_zh": "QantasLink飞行员圣诞前夕开始为期一周的劳资行动，多趟航班取消",
+      "search_zh": "QantasLink 飞行员 劳资行动 A220 12月20日至27日 航班取消 圣诞出行 National Jet Systems",
+      "summary_en": "About 250 pilots who fly QantasLink's Airbus A220 jets began a week of protected industrial action on 20 December, and the action is set to run until 27 December. The work bans have already forced the cancellation of more than 30 flights through major Australian cities, right in the middle of the busy Christmas travel period. The pilots, who are employed by Qantas subsidiary National Jet Systems, are in a dispute over pay, rostering and working conditions, while QantasLink says their pay claims of around 60 per cent are too high and would push up fares. Qantas says it has moved more than 1,000 customers to other flights, and affected travellers can choose a different flight or ask for a refund.",
+      "summary_zh": "大约250名驾驶QantasLink空客A220飞机的飞行员于12月20日开始为期一周的合法劳资行动，行动将持续到12月27日。这些工作限制已经导致经过澳大利亚主要城市的30多趟航班取消，而且正好赶上圣诞出行高峰。这些飞行员受雇于澳航旗下子公司National Jet Systems，他们在薪资、排班和工作条件上与公司存在分歧，而QantasLink表示，他们约60%的加薪要求太高，会推高机票价格。澳航表示已经把1000多名乘客改到其他航班，受影响的旅客可以选择改乘其他航班或申请退款。",
+      "why_zh": "圣诞节前出行高峰遇上航班取消，和在澳洲生活的每个人都息息相关。“industrial action（劳资行动/罢工）”和“subsidiary（子公司）”是澳洲新闻和职场里的常用词。",
+      "image": "",
+      "image_credit": "",
+      "source": "ABC News; Canberra Times; SBS News; Karryon; Aviation A2Z; Ticker News",
+      "url": "https://www.abc.net.au/news/2026-12-21/qantaslink-flight-cancellations-strike/107522762",
+      "vocab": [
+        {
+          "word": "industrial action",
+          "phonetic": "/ɪnˈdʌstriəl ˈækʃn/",
+          "pos": "n.",
+          "zh": "劳资行动（如罢工、怠工等）",
+          "example": "About 250 pilots who fly QantasLink's Airbus A220 jets began a week of protected industrial action on 20 December, and the action is set to run until 27 December."
+        },
+        {
+          "word": "subsidiary",
+          "phonetic": "/səbˈsɪdiəri/",
+          "pos": "n.",
+          "zh": "子公司",
+          "example": "The pilots, who are employed by Qantas subsidiary National Jet Systems, are in a dispute over pay, rostering and working conditions, while QantasLink says their pay claims of around 60 per cent are too high and would push up fares."
+        }
+      ],
+      "explain": {
+        "one_liner": "一部分澳航支线飞行员为了加薪和更好的工作条件，在圣诞期间开始一周的劳资行动，部分航班被取消。",
+        "facts": [
+          {
+            "icon": "👨‍✈️",
+            "name": "约250名飞行员",
+            "text": "驾驶QantasLink空客A220飞机的飞行员。"
+          },
+          {
+            "icon": "📅",
+            "name": "12月20日至27日",
+            "text": "这次劳资行动持续一周，覆盖圣诞节。"
+          },
+          {
+            "icon": "❌",
+            "name": "30多趟航班",
+            "text": "经过澳洲主要城市的航班已被取消。"
+          },
+          {
+            "icon": "🏢",
+            "name": "National Jet Systems",
+            "text": "雇用这些飞行员的澳航子公司。"
+          },
+          {
+            "icon": "💰",
+            "name": "约60%",
+            "text": "飞行员的加薪要求，QantasLink认为太高。"
+          },
+          {
+            "icon": "🎫",
+            "name": "1000多名乘客",
+            "text": "已被澳航改到其他航班。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "飞行员",
+            "b": "QantasLink",
+            "type": "bad",
+            "label": "薪资和工作条件有分歧"
+          },
+          {
+            "a": "劳资行动",
+            "b": "航班",
+            "type": "cause",
+            "label": "导致部分航班取消"
+          },
+          {
+            "a": "National Jet Systems",
+            "b": "澳航",
+            "type": "neutral",
+            "label": "澳航旗下子公司"
+          },
+          {
+            "a": "澳航",
+            "b": "受影响乘客",
+            "type": "good",
+            "label": "改签其他航班或退款"
+          }
+        ],
+        "points": [
+          "约250名A220飞行员从12月20日起开始一周的劳资行动。",
+          "已有30多趟航班被取消，正赶上圣诞出行高峰。",
+          "双方分歧在于薪资、排班和工作条件，飞行员要求加薪约60%。",
+          "受影响的乘客可以改乘其他航班或申请退款。"
+        ],
+        "relevance": "如果你圣诞假期要在澳洲国内坐飞机，最好提前查看航班状态。对做营销的人来说，这也是一个危机沟通的案例：航空公司需要在高峰期快速、清楚地告诉顾客有哪些选择（改签、退款），尽量减少品牌形象受损。",
+        "phrase": {
+          "en": "push up prices/fares",
+          "zh": "推高价格/票价"
+        }
+      }
+    },
+    {
+      "category": "china",
+      "title_en": "JAC recalls 25,321 Huawei-backed Maextro cars over a brake pedal design flaw",
+      "title_zh": "江淮召回25321辆尊界汽车：制动踏板支架存在设计缺陷",
+      "search_zh": "尊界 召回 25321辆 制动踏板 支架 设计缺陷 S800 V800 V680 江淮汽车 致歉 开盘跌超7%",
+      "summary_en": "Chinese carmaker JAC is recalling 25,321 Maextro vehicles, a luxury brand backed by Huawei, after regulators found a design flaw in the brake pedal. A joint investigation by three government departments found that the bracket supporting the brake pedal was not designed to be strong enough, and in extreme cases the pedal could stop working. The recall covers the S800, V800 and V680 models, and owners will have their brake pedal assemblies replaced free of charge. JAC accepted the findings and apologised to customers, and its shares fell more than 7% when trading opened on 21 December.",
+      "summary_zh": "中国车企江淮汽车正在召回25321辆尊界汽车，尊界是有华为参与的豪华品牌，此前监管部门发现其制动踏板存在设计缺陷。三个政府部门的联合调查发现，支撑制动踏板的支架在设计上强度不够，在极端情况下踏板可能失效。这次召回涉及S800、V800和V680三款车型，车主可以免费更换制动踏板总成。江淮接受了调查结论并向用户致歉，其股价在12月21日开盘时下跌超过7%。",
+      "why_zh": "一个高端汽车品牌因为安全问题大规模召回，是很典型的品牌危机案例。“flaw（缺陷）”和“apologise（道歉）”在商业新闻和公关场合都很常用。",
+      "image": "",
+      "image_credit": "",
+      "source": "South China Morning Post; CarNewsChina; Interesting Engineering; Korea JoongAng Daily; IT Home; Phoenix Auto; 10jqka",
+      "url": "https://www.scmp.com/business/china-business/article/3378749/jac-recalls-over-25000-huawei-backed-maextro-luxury-evs-over-brake-pedal-flaw",
+      "vocab": [
+        {
+          "word": "flaw",
+          "phonetic": "/flɔː/",
+          "pos": "n.",
+          "zh": "缺陷，瑕疵",
+          "example": "Chinese carmaker JAC is recalling 25,321 Maextro vehicles, a luxury brand backed by Huawei, after regulators found a design flaw in the brake pedal."
+        },
+        {
+          "word": "apologised",
+          "phonetic": "/əˈpɒlədʒaɪzd/",
+          "pos": "v.",
+          "zh": "道歉（apologise的过去式）",
+          "example": "JAC accepted the findings and apologised to customers, and its shares fell more than 7% when trading opened on 21 December."
+        }
+      ],
+      "explain": {
+        "one_liner": "尊界汽车的刹车踏板支架设计强度不够，江淮召回两万多辆车并公开道歉。",
+        "facts": [
+          {
+            "icon": "🚗",
+            "name": "尊界",
+            "text": "江淮汽车的豪华汽车品牌，有华为参与。"
+          },
+          {
+            "icon": "🔢",
+            "name": "25321辆",
+            "text": "这次召回的车辆总数。"
+          },
+          {
+            "icon": "🏛️",
+            "name": "三个政府部门",
+            "text": "联合调查后认定是设计问题。"
+          },
+          {
+            "icon": "🦶",
+            "name": "制动踏板支架",
+            "text": "强度不够，极端情况下踏板可能失效。"
+          },
+          {
+            "icon": "🔧",
+            "name": "免费更换",
+            "text": "车主可免费更换制动踏板总成。"
+          },
+          {
+            "icon": "📉",
+            "name": "跌超7%",
+            "text": "江淮股价12月21日开盘时的跌幅。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "三个政府部门",
+            "b": "尊界踏板问题",
+            "type": "neutral",
+            "label": "联合调查，认定设计缺陷"
+          },
+          {
+            "a": "设计缺陷",
+            "b": "召回",
+            "type": "cause",
+            "label": "导致25321辆车召回"
+          },
+          {
+            "a": "江淮汽车",
+            "b": "车主",
+            "type": "good",
+            "label": "免费更换并致歉"
+          },
+          {
+            "a": "召回消息",
+            "b": "江淮股价",
+            "type": "bad",
+            "label": "开盘下跌超7%"
+          }
+        ],
+        "points": [
+          "江淮召回25321辆尊界汽车，原因是制动踏板设计缺陷。",
+          "三部门调查认定踏板支架强度不够，极端情况下可能失效。",
+          "涉及S800、V800、V680三款车型，可免费更换踏板总成。",
+          "江淮接受结论并道歉，股价开盘跌超7%。"
+        ],
+        "relevance": "高端品牌最看重“信任”，一次安全问题就可能影响口碑和股价。做营销的人可以从中学习：出现产品问题时，主动承认、清楚说明补救方案（比如免费更换）很重要。中国新能源车也越来越多地进入澳洲市场，这类新闻能帮助你了解中国汽车品牌的动态。",
+        "phrase": {
+          "en": "free of charge",
+          "zh": "免费"
+        }
+      }
+    },
+    {
+      "category": "entertainment",
+      "title_en": "Tencent Video's Starlight Awards: Zhou Shen wins Singer of the Year, record 11 'VIP Stars'",
+      "title_zh": "2026腾讯视频星光大赏：周深获年度歌手，VIP之星11人创历年之最",
+      "search_zh": "2026腾讯视频星光大赏 海口 周深 年度歌手 VIP之星 11位 谭松韵 张凌赫 田曦薇 赵今麦 宋威龙",
+      "summary_en": "Tencent Video held its annual Starlight Awards in Haikou, Hainan, on 20 December, bringing together many well-known TV and music stars. Popular singer Zhou Shen was named Singer of the Year at the ceremony. The platform's \"VIP Star\" honour went to 11 celebrities this year, the largest number in the event's history. Among the winners were actors Tan Songyun, Zhang Linghe, Tian Xiwei, Zhao Jinmai and Song Weilong.",
+      "summary_zh": "腾讯视频于12月20日在海南海口举办了一年一度的星光大赏，众多知名影视和音乐明星齐聚一堂。人气歌手周深在典礼上获得“年度歌手”。今年平台的“VIP之星”荣誉共颁给了11位艺人，是历年来人数最多的一次。获奖者中包括演员谭松韵、张凌赫、田曦薇、赵今麦和宋威龙。",
+      "why_zh": "星光大赏是国内视频平台的年终盛典，也是粉丝热议的话题。“ceremony（典礼）”和“honour（荣誉）”在颁奖、活动类英语里经常出现。",
+      "image": "",
+      "image_credit": "",
+      "source": "Sina Entertainment; NetEase (163.com); China.com; Chinanews (Hainan); Baidu Baike",
+      "url": "https://ent.sina.cn/2026-12-21/detail-inkevpfk3242447.d.html",
+      "vocab": [
+        {
+          "word": "ceremony",
+          "phonetic": "/ˈserəməni/",
+          "pos": "n.",
+          "zh": "典礼，仪式",
+          "example": "Popular singer Zhou Shen was named Singer of the Year at the ceremony."
+        },
+        {
+          "word": "honour",
+          "phonetic": "/ˈɒnə(r)/",
+          "pos": "n.",
+          "zh": "荣誉，殊荣",
+          "example": "The platform's \"VIP Star\" honour went to 11 celebrities this year, the largest number in the event's history."
+        }
+      ]
+    }
+  ]
+}
