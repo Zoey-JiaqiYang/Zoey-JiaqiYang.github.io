@@ -13193,5 +13193,195 @@
         ]
       }
     ]
+  },
+  {
+    "id": "star-signs",
+    "added": "2026-12-22",
+    "name": "星座",
+    "icon": "✨",
+    "prompt": "这个星座英文怎么说？",
+    "items": [
+      {
+        "emoji": "♈",
+        "w": "Aries",
+        "ph": "/ˈeəriːz/",
+        "pos": "n.",
+        "zh": "白羊座",
+        "ex": "She's an Aries, so she's super competitive.",
+        "tip": "读 AIR-eez；问星座：What's your star sign?",
+        "accept": [
+          "Aries"
+        ],
+        "near": [
+          "Leo"
+        ]
+      },
+      {
+        "emoji": "♉",
+        "w": "Taurus",
+        "ph": "/ˈtɔːrəs/",
+        "pos": "n.",
+        "zh": "金牛座",
+        "ex": "Typical Taurus — he loves good food.",
+        "tip": "读 TOR-us",
+        "accept": [
+          "Taurus"
+        ],
+        "near": [
+          "Capricorn"
+        ]
+      },
+      {
+        "emoji": "♊",
+        "w": "Gemini",
+        "ph": "/ˈdʒemɪnaɪ/",
+        "pos": "n.",
+        "zh": "双子座",
+        "ex": "As a Gemini, I change my mind a lot.",
+        "tip": "结尾读 -nai，不是 -ni",
+        "accept": [
+          "Gemini"
+        ],
+        "near": [
+          "Libra"
+        ]
+      },
+      {
+        "emoji": "♋",
+        "w": "Cancer",
+        "ph": "/ˈkænsə/",
+        "pos": "n.",
+        "zh": "巨蟹座",
+        "ex": "My mum's a Cancer — very caring.",
+        "tip": "也是“癌症”，看语境",
+        "accept": [
+          "Cancer"
+        ],
+        "near": [
+          "Scorpio"
+        ]
+      },
+      {
+        "emoji": "♌",
+        "w": "Leo",
+        "ph": "/ˈliːəʊ/",
+        "pos": "n.",
+        "zh": "狮子座",
+        "ex": "Leos love being the centre of attention.",
+        "tip": "读 LEE-oh",
+        "accept": [
+          "Leo"
+        ],
+        "near": [
+          "Aries"
+        ]
+      },
+      {
+        "emoji": "♍",
+        "w": "Virgo",
+        "ph": "/ˈvɜːɡəʊ/",
+        "pos": "n.",
+        "zh": "处女座",
+        "ex": "He's a Virgo, so his desk is spotless.",
+        "tip": "星座梗：处女座爱整洁",
+        "accept": [
+          "Virgo"
+        ],
+        "near": [
+          "Taurus"
+        ]
+      },
+      {
+        "emoji": "♎",
+        "w": "Libra",
+        "ph": "/ˈliːbrə/",
+        "pos": "n.",
+        "zh": "天秤座",
+        "ex": "Libras hate making decisions.",
+        "tip": "读 LEE-bra",
+        "accept": [
+          "Libra"
+        ],
+        "near": [
+          "Gemini"
+        ]
+      },
+      {
+        "emoji": "♏",
+        "w": "Scorpio",
+        "ph": "/ˈskɔːpiəʊ/",
+        "pos": "n.",
+        "zh": "天蝎座",
+        "ex": "Never cross a Scorpio!",
+        "tip": "读 SCOR-pee-oh",
+        "accept": [
+          "Scorpio"
+        ],
+        "near": [
+          "Cancer"
+        ]
+      },
+      {
+        "emoji": "♐",
+        "w": "Sagittarius",
+        "ph": "/ˌsædʒɪˈteəriəs/",
+        "pos": "n.",
+        "zh": "射手座",
+        "ex": "Sagittarius people love to travel.",
+        "tip": "口语常简称 Sag",
+        "accept": [
+          "Sagittarius",
+          "Sag"
+        ],
+        "near": [
+          "Aquarius"
+        ]
+      },
+      {
+        "emoji": "♑",
+        "w": "Capricorn",
+        "ph": "/ˈkæprɪkɔːn/",
+        "pos": "n.",
+        "zh": "摩羯座",
+        "ex": "Capricorns are known for being hardworking.",
+        "tip": "Tropic of Capricorn 南回归线穿过澳洲",
+        "accept": [
+          "Capricorn"
+        ],
+        "near": [
+          "Taurus"
+        ]
+      },
+      {
+        "emoji": "♒",
+        "w": "Aquarius",
+        "ph": "/əˈkweəriəs/",
+        "pos": "n.",
+        "zh": "水瓶座",
+        "ex": "She's an Aquarius — very independent.",
+        "tip": "读 a-KWAIR-ee-us",
+        "accept": [
+          "Aquarius"
+        ],
+        "near": [
+          "Sagittarius"
+        ]
+      },
+      {
+        "emoji": "♓",
+        "w": "Pisces",
+        "ph": "/ˈpaɪsiːz/",
+        "pos": "n.",
+        "zh": "双鱼座",
+        "ex": "Pisces are said to be dreamy and creative.",
+        "tip": "读 PIE-seez",
+        "accept": [
+          "Pisces"
+        ],
+        "near": [
+          "Aquarius"
+        ]
+      }
+    ]
   }
 ]
