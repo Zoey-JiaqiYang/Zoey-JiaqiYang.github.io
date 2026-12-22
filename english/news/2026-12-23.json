@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T01:55:06+11:00",
+  "items": [
+    {
+      "category": "markets",
+      "title_en": "RBA minutes keep both rate rises and cuts on the table for 2027",
+      "title_zh": "澳储行会议纪要：2027年加息和降息都有可能",
+      "search_zh": "澳洲联储 12月会议纪要 现金利率 4.85% 2027年 加息 降息 通胀",
+      "summary_en": "Minutes from the Reserve Bank of Australia's December meeting, released on 22 December, show that the board kept both rate rises and rate cuts on the table for 2027. At the 8 December meeting, the board unanimously held the cash rate at 4.85%, its highest level since 2008, after a series of rate rises this year. Board members said inflation was still elevated and broad-based, and they were not confident that the rises so far would be enough to bring it back to target. Financial markets had been expecting rate cuts in 2027, but the minutes suggest the bank wants clear evidence that inflation is falling before it eases policy.",
+      "summary_zh": "澳大利亚储备银行（澳储行）12月会议纪要于12月22日公布，显示理事会对2027年加息和降息两种可能都没有排除。在12月8日的会议上，理事会一致决定把现金利率维持在4.85%，这是2008年以来的最高水平，此前今年已经多次加息。理事会成员表示，通胀仍然偏高而且范围广泛，他们并不确定目前的加息是否足以让通胀回到目标水平。金融市场此前一直预期2027年会降息，但纪要显示，澳储行希望先看到通胀明确回落的证据，才会放松政策。",
+      "why_zh": "利率直接影响房贷、消费和企业的广告预算，是每个在澳洲生活的人都关心的话题。“unanimously（一致地）”和“elevated（偏高的）”是财经新闻里的高频词。",
+      "image": "",
+      "image_credit": "",
+      "source": "ABC News; investingLive; FX Broker Trust; PIQ Markets; Particle; AAP",
+      "url": "https://www.abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828",
+      "vocab": [
+        {
+          "word": "unanimously",
+          "phonetic": "/juˈnænɪməsli/",
+          "pos": "adv.",
+          "zh": "一致地，全体同意地",
+          "example": "At the 8 December meeting, the board unanimously held the cash rate at 4.85%, its highest level since 2008, after a series of rate rises this year."
+        },
+        {
+          "word": "elevated",
+          "phonetic": "/ˈelɪveɪtɪd/",
+          "pos": "adj.",
+          "zh": "偏高的，升高的",
+          "example": "Board members said inflation was still elevated and broad-based, and they were not confident that the rises so far would be enough to bring it back to target."
+        }
+      ],
+      "explain": {
+        "one_liner": "澳储行说：通胀还没降下来，明年利率可能再升，也可能下调，要看数据。",
+        "facts": [
+          {"icon": "🏦", "name": "澳储行（RBA）", "text": "澳大利亚的中央银行，负责决定利率。"},
+          {"icon": "📄", "name": "会议纪要", "text": "12月22日公布，记录了12月8日会议的讨论内容。"},
+          {"icon": "📊", "name": "4.85%", "text": "目前的现金利率，是2008年以来的最高水平。"},
+          {"icon": "🤝", "name": "一致决定", "text": "理事会全体同意维持利率不变。"},
+          {"icon": "🔥", "name": "通胀", "text": "仍然偏高且范围广泛，还没回到目标水平。"}
+        ],
+        "relations": [
+          {"a": "通胀偏高", "b": "澳储行", "type": "cause", "label": "让澳储行不敢轻易降息"},
+          {"a": "澳储行", "b": "现金利率", "type": "neutral", "label": "维持在4.85%"},
+          {"a": "金融市场", "b": "澳储行", "type": "bad", "label": "市场盼降息，纪要偏谨慎"},
+          {"a": "高利率", "b": "家庭和企业", "type": "bad", "label": "贷款成本更高"}
+        ],
+        "points": [
+          "纪要显示，2027年加息和降息都有可能。",
+          "12月8日理事会一致决定把利率维持在4.85%。",
+          "理事会认为通胀仍然偏高，不确定目前的加息是否足够。",
+          "澳储行要先看到通胀明确回落，才会放松政策。"
+        ],
+        "relevance": "利率高的时候，大家的房贷压力大，花钱会更谨慎，企业也常常会收紧营销预算。做营销的人可以关注利率走向，提前调整促销策略，比如更强调“性价比”和“省钱”。如果你有房贷或打算买房，这条新闻也和你的钱包直接相关。",
+        "phrase": {"en": "on the table", "zh": "（方案/选项）在考虑之中，没有被排除"}
+      }
+    },
+    {
+      "category": "china",
+      "title_en": "\"Zhi\" and \"token\" named China's character and word of 2026",
+      "title_zh": "“汉语盘点2026”揭晓：年度字“智”，年度词“词元（Token）”",
+      "search_zh": "汉语盘点2026 年度字词 智 词元 Token 人 人工智能治理 国家语言资源监测与研究中心 商务印书馆",
+      "summary_en": "The \"Hanyu Pandian 2026\" (Chinese Language Review) results were announced in Beijing on 21 December, naming \"zhi\" (智), meaning wisdom or intelligence, as China's domestic character of the year. The domestic word of the year is \"ciyuan\" (词元), the Chinese term for \"token\", a technical word from artificial intelligence that has now entered public conversation. For the international picks, the character \"ren\" (人), meaning people or human, and the phrase \"AI governance\" (人工智能治理) were chosen. The event is jointly organised by the National Language Resources Monitoring and Research Center and the Commercial Press, and the winners are chosen through big-data analysis of language use, expert review and public voting.",
+      "summary_zh": "“汉语盘点2026”结果于12月21日在北京揭晓，“智”当选年度国内字，意思是智慧或智能。年度国内词是“词元”，也就是英文“token”的中文说法，这个原本来自人工智能领域的专业词，如今已经进入大众视野。国际方面，年度国际字为“人”，年度国际词为“人工智能治理”。这项活动由国家语言资源监测与研究中心和商务印书馆联合主办，年度字词通过语料库大数据推荐、专家评议和网友投票选出。",
+      "why_zh": "年度字词反映了一年里大家最关心的话题，今年几乎都和AI有关。“governance（治理）”和“jointly（联合地）”在商业和新闻英语中都很常用。",
+      "image": "",
+      "image_credit": "",
+      "source": "Tencent News; Sina Tech; Guangming Online (gmw.cn); 21st Century Business Herald; Sina News",
+      "url": "https://m.gmw.cn/2026-12/21/content_1304597153.htm",
+      "vocab": [
+        {
+          "word": "governance",
+          "phonetic": "/ˈɡʌvənəns/",
+          "pos": "n.",
+          "zh": "治理，管理",
+          "example": "For the international picks, the character \"ren\" (人), meaning people or human, and the phrase \"AI governance\" (人工智能治理) were chosen."
+        },
+        {
+          "word": "jointly",
+          "phonetic": "/ˈdʒɔɪntli/",
+          "pos": "adv.",
+          "zh": "联合地，共同地",
+          "example": "The event is jointly organised by the National Language Resources Monitoring and Research Center and the Commercial Press, and the winners are chosen through big-data analysis of language use, expert review and public voting."
+        }
+      ],
+      "explain": {
+        "one_liner": "用一个字、一个词总结2026年：国内是“智”和“词元”，国际是“人”和“人工智能治理”。",
+        "facts": [
+          {"icon": "🧠", "name": "智", "text": "年度国内字，意思是智慧、智能。"},
+          {"icon": "🔤", "name": "词元（Token）", "text": "年度国内词，原本是AI领域的专业词。"},
+          {"icon": "🧑", "name": "人", "text": "年度国际字。"},
+          {"icon": "⚖️", "name": "人工智能治理", "text": "年度国际词。"},
+          {"icon": "🏛️", "name": "主办方", "text": "国家语言资源监测与研究中心和商务印书馆。"},
+          {"icon": "🗳️", "name": "评选方式", "text": "大数据推荐、专家评议加网友投票。"}
+        ],
+        "relations": [
+          {"a": "人工智能", "b": "年度字词", "type": "cause", "label": "AI话题让“智”和“词元”入选"},
+          {"a": "国家语言资源监测与研究中心", "b": "商务印书馆", "type": "good", "label": "联合主办"},
+          {"a": "网友投票", "b": "评选结果", "type": "neutral", "label": "参与选出年度字词"}
+        ],
+        "points": [
+          "“汉语盘点2026”于12月21日在北京揭晓。",
+          "国内字是“智”，国内词是“词元（Token）”。",
+          "国际字是“人”，国际词是“人工智能治理”。",
+          "结果由大数据、专家和网友投票共同选出。"
+        ],
+        "relevance": "年度字词就像一份“社会情绪报告”，告诉你大家这一年在聊什么。做营销的人可以借这类热词做内容和文案，尤其是面向华人客户的品牌；同时也说明AI已经从专业话题变成了日常话题，营销沟通里谈AI时要说得通俗易懂。",
+        "phrase": {"en": "enter public conversation", "zh": "进入大众视野，成为大家讨论的话题"}
+      }
+    },
+    {
+      "category": "world",
+      "title_en": "Tutankhamun's ostrich-feather fan goes on display for the first time",
+      "title_zh": "图坦卡蒙鸵鸟羽毛扇首次在大埃及博物馆公开展出",
+      "search_zh": "图坦卡蒙 鸵鸟羽毛扇 大埃及博物馆 首次展出 30根羽毛 修复一年",
+      "summary_en": "Egypt's Grand Egyptian Museum in Giza has put a fan made for the young king Tutankhamun on public display for the first time, the country's tourism and antiquities ministry announced on 17 December. The fan has 30 ostrich feathers, 15 white and 15 brown, set on an ivory base. Experts had earlier advised keeping it at the Egyptian Museum in Cairo because it was so fragile, and restorers then spent about a year working on it. It is now shown in the museum's Tutankhamun galleries inside a specially designed case with climate controls and a nitrogen-based preservation system.",
+      "summary_zh": "埃及吉萨的大埃及博物馆首次公开展出一把为年轻的法老图坦卡蒙制作的扇子，埃及旅游和文物部于12月17日宣布了这一消息。这把扇子有30根鸵鸟羽毛，15根白色、15根棕色，固定在象牙底座上。专家此前曾建议把它留在开罗的埃及博物馆，因为它太脆弱，之后修复人员花了大约一年时间对它进行修复。现在它在博物馆的图坦卡蒙展厅展出，放在一个特别设计的展柜里，展柜有温湿度控制和氮气保护系统。",
+      "why_zh": "古埃及文物总是很吸引人，大埃及博物馆也是热门旅游目的地。“fragile（脆弱的）”和“preservation（保护，保存）”在文物、旅游甚至产品包装的英语里都很常见。",
+      "image": "",
+      "image_credit": "",
+      "source": "Ahram Online; Egypt Independent; The History Blog; The Archaeologist; Amwal Al Ghad; UNN",
+      "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586138",
+      "vocab": [
+        {
+          "word": "fragile",
+          "phonetic": "/ˈfrædʒaɪl/",
+          "pos": "adj.",
+          "zh": "易碎的，脆弱的",
+          "example": "Experts had earlier advised keeping it at the Egyptian Museum in Cairo because it was so fragile, and restorers then spent about a year working on it."
+        },
+        {
+          "word": "preservation",
+          "phonetic": "/ˌprezəˈveɪʃn/",
+          "pos": "n.",
+          "zh": "保护，保存",
+          "example": "It is now shown in the museum's Tutankhamun galleries inside a specially designed case with climate controls and a nitrogen-based preservation system."
+        }
+      ],
+      "explain": {
+        "one_liner": "一把图坦卡蒙的鸵鸟羽毛扇，经过约一年修复，第一次和公众见面。",
+        "facts": [
+          {"icon": "👑", "name": "图坦卡蒙", "text": "古埃及年轻的法老，这把扇子是为他制作的。"},
+          {"icon": "🏛️", "name": "大埃及博物馆", "text": "位于吉萨，扇子在这里首次公开展出。"},
+          {"icon": "🪶", "name": "30根羽毛", "text": "15根白色、15根棕色的鸵鸟羽毛，装在象牙底座上。"},
+          {"icon": "🛠️", "name": "约一年", "text": "修复人员花在这把扇子上的时间。"},
+          {"icon": "🧪", "name": "特制展柜", "text": "有温湿度控制和氮气保护系统。"}
+        ],
+        "relations": [
+          {"a": "扇子太脆弱", "b": "展出计划", "type": "cause", "label": "专家曾建议不要移动"},
+          {"a": "修复人员", "b": "羽毛扇", "type": "good", "label": "花约一年修复"},
+          {"a": "埃及旅游和文物部", "b": "大埃及博物馆", "type": "neutral", "label": "宣布首次展出"}
+        ],
+        "points": [
+          "图坦卡蒙的鸵鸟羽毛扇首次在大埃及博物馆公开展出。",
+          "扇子有30根羽毛，一半白色一半棕色。",
+          "因为太脆弱，专家曾建议把它留在开罗。",
+          "经过约一年修复，现在放在特制的保护展柜里。"
+        ],
+        "relevance": "博物馆用“首次展出”这样的消息吸引游客，是很典型的文化旅游营销。做营销的人可以学习：一个好故事（脆弱、稀有、修复一年）比单纯的产品介绍更能打动人。如果你计划去埃及旅行，这也是一个新的看点。",
+        "phrase": {"en": "go on display", "zh": "展出，公开陈列"}
+      }
+    }
+  ]
+}
