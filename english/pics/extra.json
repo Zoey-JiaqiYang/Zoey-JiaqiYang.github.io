@@ -13383,5 +13383,212 @@
         ]
       }
     ]
+  },
+  {
+    "id": "colour-names",
+    "added": "2026-12-23",
+    "name": "高级颜色词",
+    "icon": "🎨",
+    "prompt": "这个颜色怎么说？",
+    "items": [
+      {
+        "emoji": "🟥",
+        "w": "crimson",
+        "ph": "/ˈkrɪmzn/",
+        "pos": "adj./n.",
+        "zh": "深红色",
+        "ex": "The logo is crimson on a white background.",
+        "tip": "red 的高级说法；scarlet 鲜红",
+        "accept": [
+          "crimson",
+          "deep red",
+          "scarlet"
+        ],
+        "near": [
+          "maroon"
+        ]
+      },
+      {
+        "emoji": "🟧",
+        "w": "tangerine",
+        "ph": "/ˌtændʒəˈriːn/",
+        "pos": "adj./n.",
+        "zh": "橘色",
+        "ex": "The new packaging is bright tangerine.",
+        "tip": "也是“橘子”；burnt orange 焦橙色",
+        "accept": [
+          "tangerine",
+          "orange"
+        ],
+        "near": [
+          "peach"
+        ]
+      },
+      {
+        "emoji": "🟨",
+        "w": "mustard",
+        "ph": "/ˈmʌstəd/",
+        "pos": "adj./n.",
+        "zh": "芥末黄",
+        "ex": "She wore a mustard jumper.",
+        "tip": "jumper 澳洲说法=毛衣；也指芥末酱",
+        "accept": [
+          "mustard",
+          "mustard yellow"
+        ],
+        "near": [
+          "tan"
+        ]
+      },
+      {
+        "emoji": "🟩",
+        "w": "emerald",
+        "ph": "/ˈemərəld/",
+        "pos": "adj./n.",
+        "zh": "翠绿色",
+        "ex": "The brand switched to an emerald green.",
+        "tip": "也是“祖母绿宝石”",
+        "accept": [
+          "emerald",
+          "emerald green"
+        ],
+        "near": [
+          "teal"
+        ]
+      },
+      {
+        "emoji": "🟦",
+        "w": "navy",
+        "ph": "/ˈneɪvi/",
+        "pos": "adj./n.",
+        "zh": "藏青色，海军蓝",
+        "ex": "A navy suit is safe for client meetings.",
+        "tip": "navy blue；也指海军",
+        "accept": [
+          "navy",
+          "navy blue",
+          "dark blue"
+        ],
+        "near": [
+          "teal"
+        ]
+      },
+      {
+        "emoji": "🟪",
+        "w": "lilac",
+        "ph": "/ˈlaɪlək/",
+        "pos": "adj./n.",
+        "zh": "淡紫色",
+        "ex": "The bridesmaids wore lilac dresses.",
+        "tip": "lavender 也是淡紫，purple 偏深",
+        "accept": [
+          "lilac",
+          "lavender",
+          "light purple"
+        ],
+        "near": [
+          "crimson"
+        ]
+      },
+      {
+        "emoji": "🟫",
+        "w": "tan",
+        "ph": "/tæn/",
+        "pos": "adj./n.",
+        "zh": "棕褐色；晒黑",
+        "ex": "He came back from Bali with a tan.",
+        "tip": "get a tan 晒黑；tan leather 棕色皮",
+        "accept": [
+          "tan",
+          "beige",
+          "brown"
+        ],
+        "near": [
+          "mustard"
+        ]
+      },
+      {
+        "emoji": "⬛",
+        "w": "charcoal",
+        "ph": "/ˈtʃɑːkəʊl/",
+        "pos": "adj./n.",
+        "zh": "炭灰色",
+        "ex": "Charcoal looks more premium than pure black.",
+        "tip": "也指木炭（烧烤用）",
+        "accept": [
+          "charcoal",
+          "dark grey"
+        ],
+        "near": [
+          "off-white"
+        ]
+      },
+      {
+        "emoji": "⬜",
+        "w": "off-white",
+        "ph": "/ˌɒf ˈwaɪt/",
+        "pos": "adj./n.",
+        "zh": "米白色",
+        "ex": "We chose off-white for the walls.",
+        "tip": "cream / ivory 也是米白色系",
+        "accept": [
+          "off-white",
+          "cream",
+          "ivory"
+        ],
+        "near": [
+          "charcoal"
+        ]
+      },
+      {
+        "emoji": "🔴",
+        "w": "maroon",
+        "ph": "/məˈruːn/",
+        "pos": "adj./n.",
+        "zh": "栗色，酱红色",
+        "ex": "The school uniform is maroon and gold.",
+        "tip": "Queensland 州队颜色就是 maroon",
+        "accept": [
+          "maroon",
+          "burgundy",
+          "wine red"
+        ],
+        "near": [
+          "crimson"
+        ]
+      },
+      {
+        "emoji": "🔵",
+        "w": "teal",
+        "ph": "/tiːl/",
+        "pos": "adj./n.",
+        "zh": "蓝绿色",
+        "ex": "Teal is a popular colour for wellness brands.",
+        "tip": "介于 blue 和 green 之间；turquoise 绿松石色",
+        "accept": [
+          "teal",
+          "turquoise"
+        ],
+        "near": [
+          "navy"
+        ]
+      },
+      {
+        "emoji": "🟠",
+        "w": "peach",
+        "ph": "/piːtʃ/",
+        "pos": "adj./n.",
+        "zh": "蜜桃色",
+        "ex": "Peach is a soft colour for summer campaigns.",
+        "tip": "也是“桃子”；peachy = 很好",
+        "accept": [
+          "peach",
+          "apricot"
+        ],
+        "near": [
+          "tangerine"
+        ]
+      }
+    ]
   }
 ]
