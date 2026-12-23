@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T01:55:00+11:00",
+  "items": [
+    {
+      "category": "china",
+      "title_en": "China's parcel deliveries top 200 billion in a year for the first time",
+      "title_zh": "我国快递年业务量首次突破2000亿件",
+      "search_zh": "快递年业务量 首次突破2000亿件 国家邮政局 第2000亿件快件 顺丰 算力服务器 乌兰察布",
+      "summary_en": "China's annual express delivery volume has passed 200 billion parcels for the first time, according to data from the State Post Bureau released on 22 December. The milestone was reached on 21 December, and this year's total has already gone beyond the figure for the whole of 2025. The 200 billionth parcel was a computing server carried by SF Express from Hangzhou to Ulanqab in Inner Mongolia. Volume first topped 100 billion parcels in 2021, which means the industry has doubled in size in about five years.",
+      "summary_zh": "据国家邮政局12月22日发布的数据，我国快递年业务量首次突破2000亿件。这一里程碑在12月21日达成，今年的业务量已经超过了2025年全年的总量。第2000亿件快件是一台算力服务器，由顺丰从杭州运往内蒙古乌兰察布。我国快递业务量在2021年首次突破1000亿件，也就是说，这个行业大约用了五年时间规模翻了一番。",
+      "why_zh": "网购和快递是每个人生活的一部分，这个数字也反映了中国电商的规模有多大。“milestone（里程碑）”和“doubled（翻了一番）”在商业报道和营销汇报里都非常常用。",
+      "image": "",
+      "image_credit": "",
+      "source": "Xinhua (news.cn); Guangming Online (gmw.cn); The Paper; Global Times; China.org.cn; People's Daily Online",
+      "url": "https://www.news.cn/fortune/20261222/67aaa183ca214933b8953094c214a1f7/c.html",
+      "vocab": [
+        {
+          "word": "milestone",
+          "phonetic": "/ˈmaɪlstəʊn/",
+          "pos": "n.",
+          "zh": "里程碑，重要阶段",
+          "example": "The milestone was reached on 21 December, and this year's total has already gone beyond the figure for the whole of 2025."
+        },
+        {
+          "word": "doubled",
+          "phonetic": "/ˈdʌbld/",
+          "pos": "v.",
+          "zh": "翻倍，增加一倍",
+          "example": "Volume first topped 100 billion parcels in 2021, which means the industry has doubled in size in about five years."
+        }
+      ],
+      "explain": {
+        "one_liner": "今年中国的快递已经送出了超过2000亿件，比去年一整年还多。",
+        "facts": [
+          {
+            "icon": "📦",
+            "name": "2000亿件",
+            "text": "我国快递年业务量第一次突破这个数字。"
+          },
+          {
+            "icon": "📅",
+            "name": "12月21日",
+            "text": "达成这个里程碑的日子，数据在12月22日公布。"
+          },
+          {
+            "icon": "🏤",
+            "name": "国家邮政局",
+            "text": "发布这项数据的机构。"
+          },
+          {
+            "icon": "🖥️",
+            "name": "第2000亿件",
+            "text": "一台算力服务器，由顺丰从杭州运往内蒙古乌兰察布。"
+          },
+          {
+            "icon": "📈",
+            "name": "五年翻倍",
+            "text": "2021年首次突破1000亿件，大约五年后到了2000亿件。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "网购和电商",
+            "b": "快递业务量",
+            "type": "cause",
+            "label": "推动快递量不断增长"
+          },
+          {
+            "a": "顺丰",
+            "b": "第2000亿件快件",
+            "type": "neutral",
+            "label": "负责承运"
+          },
+          {
+            "a": "2026年",
+            "b": "2025年",
+            "type": "good",
+            "label": "今年总量已超过去年全年"
+          }
+        ],
+        "points": [
+          "我国快递年业务量首次突破2000亿件。",
+          "今年的总量已经超过2025年全年。",
+          "第2000亿件是从杭州运往乌兰察布的算力服务器。",
+          "从1000亿到2000亿，大约只用了五年。"
+        ],
+        "relevance": "快递量是电商活跃程度的“温度计”。在澳洲做营销，如果你的品牌想卖到中国，或者面向习惯网购的华人客户，就要知道中国消费者对配送速度和体验的期待非常高。这个“第2000亿件”的故事本身也是很好的品牌传播案例，值得学习怎样把一个数字讲成故事。",
+        "phrase": {
+          "en": "pass a milestone",
+          "zh": "达到一个里程碑，跨过一个重要节点"
+        }
+      }
+    },
+    {
+      "category": "australia",
+      "title_en": "Cummins 'good to go' for Boxing Day Test as Australia trail New Zealand",
+      "title_zh": "节礼日板球赛前瞻：康明斯有望复出，澳洲0比1落后新西兰",
+      "search_zh": "节礼日板球测试赛 康明斯 墨尔本板球场 新西兰 1比0 斯塔克 伤缺 阿德莱德 77分",
+      "summary_en": "Australia captain Pat Cummins says he \"should be good to go\" for the Boxing Day Test against New Zealand, which starts at the MCG on 26 December. Cummins missed the second Test in Adelaide with a shoulder injury, and fast bowler Josh Hazlewood is also trying to prove his fitness after a lower-back problem. Mitchell Starc, however, has been ruled out of the Melbourne match with a hamstring injury. New Zealand lead the four-Test series 1-0 after beating Australia by 77 runs in Adelaide, their first Test win on Australian soil since 2011.",
+      "summary_zh": "澳大利亚队长帕特·康明斯表示，他“应该可以上场”参加对阵新西兰的节礼日板球测试赛，比赛将于12月26日在墨尔本板球场开打。康明斯因肩伤缺席了在阿德莱德举行的第二场测试赛，快投手乔什·黑兹尔伍德在下背部伤病之后也正努力证明自己的状态。不过，米切尔·斯塔克因腿筋伤势已被确定无缘墨尔本这场比赛。新西兰在阿德莱德以77分的优势击败澳大利亚，在四场测试赛系列赛中以1比0领先，这是他们自2011年以来首次在澳大利亚本土赢下测试赛。",
+      "why_zh": "节礼日板球赛是澳洲圣诞假期的传统，很多同事和客户都会聊。“ruled out（被排除，无法参加）”和“fitness（身体状态）”是体育新闻里的高频词。",
+      "image": "",
+      "image_credit": "",
+      "source": "ABC News; ANI; Yahoo Sports; ESPNcricinfo; Al Jazeera; 1News",
+      "url": "https://www.abc.net.au/news/2026-12-22/australia-pat-cummins-boxing-day-test-new-zealand-melbourne/107528464",
+      "vocab": [
+        {
+          "word": "fitness",
+          "phonetic": "/ˈfɪtnəs/",
+          "pos": "n.",
+          "zh": "（运动员的）身体状态，健康状况",
+          "example": "Cummins missed the second Test in Adelaide with a shoulder injury, and fast bowler Josh Hazlewood is also trying to prove his fitness after a lower-back problem."
+        },
+        {
+          "word": "ruled out",
+          "phonetic": "/ruːld aʊt/",
+          "pos": "phr. v.",
+          "zh": "被排除（在外），确定无法参加",
+          "example": "Mitchell Starc, however, has been ruled out of the Melbourne match with a hamstring injury."
+        }
+      ],
+      "explain": {
+        "one_liner": "澳洲在系列赛里暂时落后，队长康明斯说自己能赶上节礼日这场关键比赛。",
+        "facts": [
+          {
+            "icon": "🏏",
+            "name": "节礼日测试赛",
+            "text": "12月26日在墨尔本板球场（MCG）开打的板球比赛。"
+          },
+          {
+            "icon": "🧢",
+            "name": "帕特·康明斯",
+            "text": "澳洲队长，因肩伤缺席阿德莱德比赛，说自己“应该可以上场”。"
+          },
+          {
+            "icon": "💪",
+            "name": "黑兹尔伍德",
+            "text": "快投手，下背部伤后正在证明自己的状态。"
+          },
+          {
+            "icon": "🚑",
+            "name": "斯塔克",
+            "text": "因腿筋伤势无缘墨尔本这场比赛。"
+          },
+          {
+            "icon": "🥝",
+            "name": "新西兰",
+            "text": "在阿德莱德赢了77分，四场系列赛1比0领先。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "新西兰",
+            "b": "澳大利亚",
+            "type": "bad",
+            "label": "阿德莱德一战击败澳洲"
+          },
+          {
+            "a": "肩伤",
+            "b": "康明斯",
+            "type": "cause",
+            "label": "让他缺席了第二场测试赛"
+          },
+          {
+            "a": "康明斯复出",
+            "b": "澳洲队",
+            "type": "good",
+            "label": "有助于扳平系列赛"
+          }
+        ],
+        "points": [
+          "节礼日测试赛12月26日在墨尔本开打。",
+          "康明斯说自己应该可以上场。",
+          "斯塔克因腿筋伤势缺阵。",
+          "新西兰1比0领先，这是他们2011年以来首次在澳洲赢下测试赛。"
+        ],
+        "relevance": "节礼日板球赛是澳洲夏天最受关注的体育活动之一，很多品牌会在这段时间投放广告、做促销。了解比赛背景，能让你在圣诞假期和同事、客户聊天时更有话题；做营销的人也可以观察赞助商怎样借这类大赛做传播。",
+        "phrase": {
+          "en": "good to go",
+          "zh": "准备就绪，可以出发/上场了"
+        }
+      }
+    },
+    {
+      "category": "entertainment",
+      "title_en": "Zhao Liying, Song Jia named vice-presidents of TV actors' committee",
+      "title_zh": "赵丽颖、宋佳获聘中国视协演员工作委员会副会长",
+      "search_zh": "赵丽颖 宋佳 中国视协演员工作委员会 副会长 刘劲 会长 陈宝国 名誉会长 张艺兴",
+      "summary_en": "The Actors Work Committee of the China Television Artists Association held its leadership reshuffle in Beijing on 22 December, and actress Zhao Liying was appointed as one of its vice-presidents. Actor Liu Jin became the committee's new president, while veteran actor Chen Baoguo was named honorary president. A total of 19 people were appointed vice-presidents, including actress Song Jia, and singer and actor Zhang Yixing also received a new role. The appointments quickly became a trending topic on Chinese social media, with many fans congratulating the stars on their new titles.",
+      "summary_zh": "12月22日，中国电视艺术家协会演员工作委员会在北京举行换届会议，演员赵丽颖获聘为副会长之一。演员刘劲出任新一届会长，老戏骨陈宝国被聘为名誉会长。本次共有19人获聘为副会长，其中包括演员宋佳，歌手兼演员张艺兴也获聘了新职务。这些任命很快在中国社交媒体上引发热议，许多粉丝纷纷祝贺明星们获得新身份。",
+      "why_zh": "明星获得行业协会职务，是近来微博上的热门话题。“reshuffle（改组，调整）”和“honorary（名誉的）”在新闻和职场英语中都会用到。",
+      "image": "",
+      "image_credit": "",
+      "source": "The Paper; Sina Finance; Sohu",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34771024",
+      "vocab": [
+        {
+          "word": "reshuffle",
+          "phonetic": "/ˌriːˈʃʌfl/",
+          "pos": "n.",
+          "zh": "（人员）改组，调整",
+          "example": "The Actors Work Committee of the China Television Artists Association held its leadership reshuffle in Beijing on 22 December, and actress Zhao Liying was appointed as one of its vice-presidents."
+        },
+        {
+          "word": "honorary",
+          "phonetic": "/ˈɒnərəri/",
+          "pos": "adj.",
+          "zh": "名誉的，荣誉的",
+          "example": "Actor Liu Jin became the committee's new president, while veteran actor Chen Baoguo was named honorary president."
+        }
+      ]
+    }
+  ]
+}
