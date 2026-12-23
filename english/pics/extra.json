@@ -13590,5 +13590,214 @@
         ]
       }
     ]
+  },
+  {
+    "id": "faces-3",
+    "added": "2026-12-24",
+    "name": "表情包 3",
+    "icon": "😆",
+    "prompt": "这个表情怎么说？",
+    "items": [
+      {
+        "emoji": "😂",
+        "w": "crack up",
+        "ph": "/ˌkræk ˈʌp/",
+        "pos": "phr.",
+        "zh": "笑喷，忍不住大笑",
+        "ex": "His Christmas speech had us all cracking up.",
+        "tip": "crack sb up = 把某人逗笑",
+        "accept": [
+          "crack up",
+          "laugh out loud",
+          "LOL"
+        ],
+        "near": [
+          "in stitches"
+        ]
+      },
+      {
+        "emoji": "🤣",
+        "w": "in stitches",
+        "ph": "/ɪn ˈstɪtʃɪz/",
+        "pos": "phr.",
+        "zh": "笑得肚子疼",
+        "ex": "The comedian had the whole room in stitches.",
+        "tip": "stitches 也指缝针",
+        "accept": [
+          "in stitches",
+          "rolling on the floor laughing",
+          "ROFL"
+        ],
+        "near": [
+          "crack up"
+        ]
+      },
+      {
+        "emoji": "😉",
+        "w": "wink",
+        "ph": "/wɪŋk/",
+        "pos": "v./n.",
+        "zh": "眨眼示意",
+        "ex": "He winked at me across the table.",
+        "tip": "wink wink = 你懂的",
+        "accept": [
+          "wink",
+          "winking"
+        ],
+        "near": [
+          "blush"
+        ]
+      },
+      {
+        "emoji": "😊",
+        "w": "blush",
+        "ph": "/blʌʃ/",
+        "pos": "v.",
+        "zh": "脸红，害羞",
+        "ex": "She blushed when everyone sang happy birthday.",
+        "tip": "blush 也是腮红",
+        "accept": [
+          "blush",
+          "blushing"
+        ],
+        "near": [
+          "wink"
+        ]
+      },
+      {
+        "emoji": "😍",
+        "w": "heart eyes",
+        "ph": "/ˈhɑːt aɪz/",
+        "pos": "n.",
+        "zh": "两眼放光（超喜欢）",
+        "ex": "I had heart eyes for that dress.",
+        "tip": "have a crush on 暗恋",
+        "accept": [
+          "heart eyes",
+          "crush",
+          "in love"
+        ],
+        "near": [
+          "blow a kiss"
+        ]
+      },
+      {
+        "emoji": "😘",
+        "w": "blow a kiss",
+        "ph": "/ˌbləʊ ə ˈkɪs/",
+        "pos": "phr.",
+        "zh": "飞吻",
+        "ex": "The toddler blew a kiss to her nan.",
+        "tip": "xoxo = hugs and kisses",
+        "accept": [
+          "blow a kiss",
+          "kiss",
+          "xoxo"
+        ],
+        "near": [
+          "heart eyes"
+        ]
+      },
+      {
+        "emoji": "😋",
+        "w": "yum",
+        "ph": "/jʌm/",
+        "pos": "interj.",
+        "zh": "好吃！",
+        "ex": "Yum — this pav is amazing!",
+        "tip": "yummy；澳洲也说 delish",
+        "accept": [
+          "yum",
+          "yummy",
+          "delish"
+        ],
+        "near": [
+          "cheeky"
+        ]
+      },
+      {
+        "emoji": "😛",
+        "w": "cheeky",
+        "ph": "/ˈtʃiːki/",
+        "pos": "adj.",
+        "zh": "调皮的，没大没小的",
+        "ex": "Don't be cheeky to your mum!",
+        "tip": "澳洲/英国常用；a cheeky beer = 偷偷喝一杯",
+        "accept": [
+          "cheeky",
+          "naughty"
+        ],
+        "near": [
+          "yum"
+        ]
+      },
+      {
+        "emoji": "😐",
+        "w": "poker face",
+        "ph": "/ˈpəʊkə feɪs/",
+        "pos": "n.",
+        "zh": "面无表情",
+        "ex": "He kept a poker face during the negotiation.",
+        "tip": "来自扑克牌：不让人看出底牌",
+        "accept": [
+          "poker face",
+          "straight face",
+          "deadpan"
+        ],
+        "near": [
+          "sarcastic"
+        ]
+      },
+      {
+        "emoji": "🙃",
+        "w": "sarcastic",
+        "ph": "/sɑːˈkæstɪk/",
+        "pos": "adj.",
+        "zh": "讽刺的，阴阳怪气的",
+        "ex": "\"Great, another meeting\" — she was being sarcastic.",
+        "tip": "sarcasm 名词",
+        "accept": [
+          "sarcastic",
+          "sarcasm",
+          "ironic"
+        ],
+        "near": [
+          "poker face"
+        ]
+      },
+      {
+        "emoji": "🥲",
+        "w": "bittersweet",
+        "ph": "/ˌbɪtəˈswiːt/",
+        "pos": "adj.",
+        "zh": "苦乐参半的",
+        "ex": "Leaving my old team was bittersweet.",
+        "tip": "smiling through tears 含泪微笑",
+        "accept": [
+          "bittersweet",
+          "happy-sad"
+        ],
+        "near": [
+          "blush"
+        ]
+      },
+      {
+        "emoji": "🥸",
+        "w": "incognito",
+        "ph": "/ˌɪnkɒɡˈniːtəʊ/",
+        "pos": "adj./adv.",
+        "zh": "隐姓埋名；隐身",
+        "ex": "The celebrity shopped incognito in sunnies and a cap.",
+        "tip": "浏览器“无痕模式”= incognito mode",
+        "accept": [
+          "incognito",
+          "in disguise",
+          "undercover"
+        ],
+        "near": [
+          "poker face"
+        ]
+      }
+    ]
   }
 ]
