@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T01:55:49+11:00",
+  "items": [
+    {
+      "category": "world",
+      "title_en": "Winter storm snarls America's busiest Christmas travel day",
+      "title_zh": "美国冬季风暴来袭，圣诞出行高峰日航班大面积延误",
+      "search_zh": "美国 圣诞 冬季风暴 暴风雪 航班延误 爱荷华州 明尼苏达州 AAA 超1亿人 出行高峰",
+      "summary_en": "A powerful winter storm disrupted Christmas travel across the United States on 23 December, which was expected to be the busiest travel day of the holiday season. Blizzard conditions in parts of the Midwest, including central Iowa and southern Minnesota, stranded drivers and caused dozens of crashes, while thousands of flights were delayed nationwide. The severe weather also produced a deadly tornado, and heavy rain and wind were forecast for the East Coast on Christmas Eve. The motoring group AAA expects well over 100 million Americans to travel over the year-end holidays.",
+      "summary_zh": "12月23日，一场强烈的冬季风暴打乱了美国各地的圣诞出行，而这一天原本预计是整个假期中出行最繁忙的一天。中西部部分地区出现暴风雪天气，包括爱荷华州中部和明尼苏达州南部，导致司机被困、发生数十起车祸，全国还有数千个航班延误。恶劣天气还引发了一场致命龙卷风，预计平安夜美国东海岸将迎来大雨和大风。美国汽车协会（AAA）预计，年底假期将有超过1亿美国人出行。",
+      "why_zh": "圣诞假期出行和天气是全世界都关心的话题，澳洲也有很多人这时候去美国旅行。“disrupted（打乱）”和“stranded（被困）”是旅行和天气新闻里非常常见的词。",
+      "image": "",
+      "image_credit": "",
+      "source": "AP (via NPR, NBC DFW, AOL); NBC News; The Weather Channel (weather.com); The National Desk; Hotel Dive",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+      "vocab": [
+        {
+          "word": "disrupted",
+          "phonetic": "/dɪsˈrʌptɪd/",
+          "pos": "v.",
+          "zh": "扰乱，打乱，使中断",
+          "example": "A powerful winter storm disrupted Christmas travel across the United States on 23 December, which was expected to be the busiest travel day of the holiday season."
+        },
+        {
+          "word": "stranded",
+          "phonetic": "/ˈstrændɪd/",
+          "pos": "v.",
+          "zh": "使困住，使滞留",
+          "example": "Blizzard conditions in parts of the Midwest, including central Iowa and southern Minnesota, stranded drivers and caused dozens of crashes, while thousands of flights were delayed nationwide."
+        }
+      ],
+      "explain": {
+        "one_liner": "美国最忙的圣诞出行日正好碰上大风雪，很多人回家过节的路变得很难走。",
+        "facts": [
+          {
+            "icon": "📅",
+            "name": "12月23日",
+            "text": "预计是今年美国假期出行最繁忙的一天，风暴正好在这天来袭。"
+          },
+          {
+            "icon": "🌨️",
+            "name": "中西部暴风雪",
+            "text": "爱荷华州中部和明尼苏达州南部等地，司机被困，发生数十起车祸。"
+          },
+          {
+            "icon": "✈️",
+            "name": "航班延误",
+            "text": "全国有数千个航班延误。"
+          },
+          {
+            "icon": "🌪️",
+            "name": "龙卷风",
+            "text": "恶劣天气还引发了一场致命龙卷风。"
+          },
+          {
+            "icon": "🌧️",
+            "name": "东海岸",
+            "text": "预计平安夜会有大雨和大风。"
+          },
+          {
+            "icon": "🚗",
+            "name": "AAA预测",
+            "text": "年底假期出行人数预计超过1亿。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "冬季风暴",
+            "b": "圣诞出行",
+            "type": "bad",
+            "label": "打乱了很多人的行程"
+          },
+          {
+            "a": "暴风雪",
+            "b": "航班延误和车祸",
+            "type": "cause",
+            "label": "导致道路和机场出问题"
+          },
+          {
+            "a": "节日出行高峰",
+            "b": "交通压力",
+            "type": "cause",
+            "label": "人多再加上坏天气，压力更大"
+          }
+        ],
+        "points": [
+          "风暴正好赶上美国最繁忙的圣诞出行日。",
+          "中西部暴风雪让司机被困，全国数千个航班延误。",
+          "平安夜东海岸还可能有大雨和大风。",
+          "AAA预计超过1亿美国人在假期出行。"
+        ],
+        "relevance": "节日出行高峰是航空公司、酒店和旅游品牌最重要的营销时段之一，坏天气一来，客服和危机沟通就变得非常关键。在澳洲做营销，可以留意这些品牌怎样在延误时安抚顾客、及时发布信息，这对你以后处理突发情况很有参考价值。",
+        "phrase": {
+          "en": "the busiest travel day",
+          "zh": "出行最繁忙的一天，出行高峰日"
+        }
+      }
+    },
+    {
+      "category": "china",
+      "title_en": "More than half of China's population now uses generative AI, report says",
+      "title_zh": "报告：我国网民达11.34亿，生成式人工智能用户超7亿",
+      "search_zh": "中国互联网络信息中心 网民规模 11.34亿 互联网普及率 80.7% 生成式人工智能用户 7.11亿 40岁以上",
+      "summary_en": "China had 1.134 billion internet users by September 2026, according to a report released on 23 December by the China Internet Network Information Center (CNNIC). That means 80.7 percent of the population is now online. The report also found that 711 million people were using generative AI tools, up 18.1 percent from the end of 2025 and equal to more than half of the country's population. Older users are joining in too, with people aged 40 and above making up 35.7 percent of AI users, 5.4 percentage points more than at the end of 2025.",
+      "summary_zh": "据中国互联网络信息中心（CNNIC）12月23日发布的报告，截至2026年9月，我国网民规模达到11.34亿人。这意味着80.7%的人口已经在上网。报告还显示，生成式人工智能用户达到7.11亿人，比2025年底增长18.1%，相当于全国人口的一半以上。年纪大一些的用户也在加入，40岁及以上的人占AI用户的35.7%，比2025年底提高了5.4个百分点。",
+      "why_zh": "AI正在改变中国人上网、购物和获取信息的方式，这和做营销的你关系很大。“generative（生成式的）”和“percentage points（百分点）”在科技和商业报告里经常出现。",
+      "image": "",
+      "image_credit": "",
+      "source": "Xinhua; China.org.cn; Malay Mail; TechNode; IBTimes; Daily AI Brief",
+      "url": "https://english.news.cn/20261223/b1d8bb0cda5c4e02a8a05c8e95d325ea/c.html",
+      "vocab": [
+        {
+          "word": "generative",
+          "phonetic": "/ˈdʒenərətɪv/",
+          "pos": "adj.",
+          "zh": "生成式的，能产生（内容）的",
+          "example": "The report also found that 711 million people were using generative AI tools, up 18.1 percent from the end of 2025 and equal to more than half of the country's population."
+        },
+        {
+          "word": "percentage points",
+          "phonetic": "/pəˈsentɪdʒ pɔɪnts/",
+          "pos": "n.",
+          "zh": "百分点",
+          "example": "Older users are joining in too, with people aged 40 and above making up 35.7 percent of AI users, 5.4 percentage points more than at the end of 2025."
+        }
+      ],
+      "explain": {
+        "one_liner": "中国上网的人越来越多，而且已经有超过一半的人在用AI工具了。",
+        "facts": [
+          {
+            "icon": "🏛️",
+            "name": "中国互联网络信息中心",
+            "text": "简称CNNIC，12月23日发布了这份报告。"
+          },
+          {
+            "icon": "🌐",
+            "name": "11.34亿网民",
+            "text": "截至2026年9月的网民规模，互联网普及率80.7%。"
+          },
+          {
+            "icon": "🤖",
+            "name": "7.11亿AI用户",
+            "text": "生成式人工智能用户，比2025年底增长18.1%，超过全国人口一半。"
+          },
+          {
+            "icon": "👩‍🦳",
+            "name": "40岁及以上",
+            "text": "占AI用户的35.7%，比2025年底提高5.4个百分点。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "互联网普及",
+            "b": "AI使用",
+            "type": "cause",
+            "label": "上网的人多了，用AI的人也多了"
+          },
+          {
+            "a": "40岁及以上人群",
+            "b": "生成式AI",
+            "type": "good",
+            "label": "越来越多年长用户开始使用"
+          },
+          {
+            "a": "2026年9月",
+            "b": "2025年底",
+            "type": "neutral",
+            "label": "AI用户增长18.1%"
+          }
+        ],
+        "points": [
+          "截至2026年9月，我国网民达11.34亿人。",
+          "互联网普及率为80.7%。",
+          "生成式AI用户达7.11亿人，超过全国人口一半。",
+          "40岁及以上用户的占比在上升。"
+        ],
+        "relevance": "越来越多中国消费者用AI来找信息、做比较，这会改变品牌被“看见”的方式。在澳洲做营销，如果你的客户是华人或中国游客，就要想一想：当他们问AI“澳洲买什么好”时，你的品牌会不会出现在答案里？",
+        "phrase": {
+          "en": "join in",
+          "zh": "加入，参与进来"
+        }
+      }
+    },
+    {
+      "category": "australia",
+      "title_en": "Sydney Fish Market holds first Christmas seafood marathon at new home",
+      "title_zh": "悉尼鱼市场在新址迎来首个圣诞“36小时海鲜马拉松”",
+      "search_zh": "悉尼鱼市场 36小时海鲜马拉松 黑瓦特尔湾 新鱼市场 圣诞 大虾 生蚝",
+      "summary_en": "Sydney Fish Market held its famous 36-Hour Seafood Marathon this week, the first since the market moved to its new home at Blackwattle Bay in January 2026. Fishmongers began trading non-stop at 5am on 23 December and were due to close at 5pm on Christmas Eve. Organisers expected more than 100,000 visitors to come through the doors during the event. Prawns are traditionally the best-selling item, and oysters are also a popular choice for Christmas meals.",
+      "summary_zh": "悉尼鱼市场本周举行了著名的“36小时海鲜马拉松”，这是市场于2026年1月搬到黑瓦特尔湾（Blackwattle Bay）新址后的第一次。鱼贩们从12月23日早上5点开始不间断营业，计划在平安夜下午5点结束。主办方预计活动期间将有超过10万名顾客前来。大虾历来是卖得最好的海鲜，生蚝也是圣诞大餐的热门选择。",
+      "why_zh": "在澳洲，圣诞节吃海鲜是很多家庭的传统，悉尼鱼市场的通宵营业每年都上新闻。“non-stop（不间断的）”和“traditionally（传统上，历来）”在日常英语里都很实用。",
+      "image": "",
+      "image_credit": "",
+      "source": "Australian Traveller; Time Out Sydney; The Daily Scrum News; SBS News/AAP; Sydney Fish Market",
+      "url": "https://www.australiantraveller.com/nsw/sydney/sydney-fish-market-christmas-marathon/",
+      "vocab": [
+        {
+          "word": "non-stop",
+          "phonetic": "/ˌnɒnˈstɒp/",
+          "pos": "adv.",
+          "zh": "不间断地，连续不停地",
+          "example": "Fishmongers began trading non-stop at 5am on 23 December and were due to close at 5pm on Christmas Eve."
+        },
+        {
+          "word": "traditionally",
+          "phonetic": "/trəˈdɪʃənəli/",
+          "pos": "adv.",
+          "zh": "传统上，历来",
+          "example": "Prawns are traditionally the best-selling item, and oysters are also a popular choice for Christmas meals."
+        }
+      ],
+      "explain": {
+        "one_liner": "悉尼人圣诞前一口气营业36小时的海鲜大集市，今年第一次在新鱼市场举行。",
+        "facts": [
+          {
+            "icon": "🐟",
+            "name": "36小时海鲜马拉松",
+            "text": "悉尼鱼市场每年圣诞前的通宵营业活动。"
+          },
+          {
+            "icon": "🏗️",
+            "name": "黑瓦特尔湾新址",
+            "text": "鱼市场2026年1月搬到这里，这是新址的第一次海鲜马拉松。"
+          },
+          {
+            "icon": "⏰",
+            "name": "营业时间",
+            "text": "12月23日早上5点开始，计划平安夜下午5点结束。"
+          },
+          {
+            "icon": "👥",
+            "name": "10万多人",
+            "text": "主办方预计的到访人数。"
+          },
+          {
+            "icon": "🦐",
+            "name": "大虾和生蚝",
+            "text": "大虾历来卖得最好，生蚝也很受欢迎。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "圣诞节",
+            "b": "海鲜需求",
+            "type": "cause",
+            "label": "很多家庭圣诞要吃海鲜"
+          },
+          {
+            "a": "新鱼市场",
+            "b": "海鲜马拉松",
+            "type": "good",
+            "label": "第一次在新址举办"
+          },
+          {
+            "a": "大虾",
+            "b": "圣诞大餐",
+            "type": "neutral",
+            "label": "最受欢迎的选择"
+          }
+        ],
+        "points": [
+          "海鲜马拉松今年第一次在黑瓦特尔湾新址举行。",
+          "从12月23日早上5点一直营业到平安夜下午5点。",
+          "预计有超过10万人到访。",
+          "大虾是最畅销的海鲜。"
+        ],
+        "relevance": "“36小时海鲜马拉松”本身就是一个成功的活动品牌，把一次促销变成了悉尼的圣诞传统。做营销的人可以学习它怎样用一个简单好记的名字和固定时间，年年吸引媒体报道和大量顾客。",
+        "phrase": {
+          "en": "come through the doors",
+          "zh": "（顾客）上门，光顾"
+        }
+      }
+    }
+  ]
+}

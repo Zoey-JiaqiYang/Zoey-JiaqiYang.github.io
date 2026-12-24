@@ -1,215 +1,276 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T01:55:00+11:00",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T01:55:49+11:00",
   "items": [
     {
-      "category": "china",
-      "title_en": "China's parcel deliveries top 200 billion in a year for the first time",
-      "title_zh": "我国快递年业务量首次突破2000亿件",
-      "search_zh": "快递年业务量 首次突破2000亿件 国家邮政局 第2000亿件快件 顺丰 算力服务器 乌兰察布",
-      "summary_en": "China's annual express delivery volume has passed 200 billion parcels for the first time, according to data from the State Post Bureau released on 22 December. The milestone was reached on 21 December, and this year's total has already gone beyond the figure for the whole of 2025. The 200 billionth parcel was a computing server carried by SF Express from Hangzhou to Ulanqab in Inner Mongolia. Volume first topped 100 billion parcels in 2021, which means the industry has doubled in size in about five years.",
-      "summary_zh": "据国家邮政局12月22日发布的数据，我国快递年业务量首次突破2000亿件。这一里程碑在12月21日达成，今年的业务量已经超过了2025年全年的总量。第2000亿件快件是一台算力服务器，由顺丰从杭州运往内蒙古乌兰察布。我国快递业务量在2021年首次突破1000亿件，也就是说，这个行业大约用了五年时间规模翻了一番。",
-      "why_zh": "网购和快递是每个人生活的一部分，这个数字也反映了中国电商的规模有多大。“milestone（里程碑）”和“doubled（翻了一番）”在商业报道和营销汇报里都非常常用。",
+      "category": "world",
+      "title_en": "Winter storm snarls America's busiest Christmas travel day",
+      "title_zh": "美国冬季风暴来袭，圣诞出行高峰日航班大面积延误",
+      "search_zh": "美国 圣诞 冬季风暴 暴风雪 航班延误 爱荷华州 明尼苏达州 AAA 超1亿人 出行高峰",
+      "summary_en": "A powerful winter storm disrupted Christmas travel across the United States on 23 December, which was expected to be the busiest travel day of the holiday season. Blizzard conditions in parts of the Midwest, including central Iowa and southern Minnesota, stranded drivers and caused dozens of crashes, while thousands of flights were delayed nationwide. The severe weather also produced a deadly tornado, and heavy rain and wind were forecast for the East Coast on Christmas Eve. The motoring group AAA expects well over 100 million Americans to travel over the year-end holidays.",
+      "summary_zh": "12月23日，一场强烈的冬季风暴打乱了美国各地的圣诞出行，而这一天原本预计是整个假期中出行最繁忙的一天。中西部部分地区出现暴风雪天气，包括爱荷华州中部和明尼苏达州南部，导致司机被困、发生数十起车祸，全国还有数千个航班延误。恶劣天气还引发了一场致命龙卷风，预计平安夜美国东海岸将迎来大雨和大风。美国汽车协会（AAA）预计，年底假期将有超过1亿美国人出行。",
+      "why_zh": "圣诞假期出行和天气是全世界都关心的话题，澳洲也有很多人这时候去美国旅行。“disrupted（打乱）”和“stranded（被困）”是旅行和天气新闻里非常常见的词。",
       "image": "",
       "image_credit": "",
-      "source": "Xinhua (news.cn); Guangming Online (gmw.cn); The Paper; Global Times; China.org.cn; People's Daily Online",
-      "url": "https://www.news.cn/fortune/20261222/67aaa183ca214933b8953094c214a1f7/c.html",
+      "source": "AP (via NPR, NBC DFW, AOL); NBC News; The Weather Channel (weather.com); The National Desk; Hotel Dive",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
       "vocab": [
         {
-          "word": "milestone",
-          "phonetic": "/ˈmaɪlstəʊn/",
-          "pos": "n.",
-          "zh": "里程碑，重要阶段",
-          "example": "The milestone was reached on 21 December, and this year's total has already gone beyond the figure for the whole of 2025."
+          "word": "disrupted",
+          "phonetic": "/dɪsˈrʌptɪd/",
+          "pos": "v.",
+          "zh": "扰乱，打乱，使中断",
+          "example": "A powerful winter storm disrupted Christmas travel across the United States on 23 December, which was expected to be the busiest travel day of the holiday season."
         },
         {
-          "word": "doubled",
-          "phonetic": "/ˈdʌbld/",
+          "word": "stranded",
+          "phonetic": "/ˈstrændɪd/",
           "pos": "v.",
-          "zh": "翻倍，增加一倍",
-          "example": "Volume first topped 100 billion parcels in 2021, which means the industry has doubled in size in about five years."
+          "zh": "使困住，使滞留",
+          "example": "Blizzard conditions in parts of the Midwest, including central Iowa and southern Minnesota, stranded drivers and caused dozens of crashes, while thousands of flights were delayed nationwide."
         }
       ],
       "explain": {
-        "one_liner": "今年中国的快递已经送出了超过2000亿件，比去年一整年还多。",
+        "one_liner": "美国最忙的圣诞出行日正好碰上大风雪，很多人回家过节的路变得很难走。",
         "facts": [
           {
-            "icon": "📦",
-            "name": "2000亿件",
-            "text": "我国快递年业务量第一次突破这个数字。"
-          },
-          {
             "icon": "📅",
-            "name": "12月21日",
-            "text": "达成这个里程碑的日子，数据在12月22日公布。"
+            "name": "12月23日",
+            "text": "预计是今年美国假期出行最繁忙的一天，风暴正好在这天来袭。"
           },
           {
-            "icon": "🏤",
-            "name": "国家邮政局",
-            "text": "发布这项数据的机构。"
+            "icon": "🌨️",
+            "name": "中西部暴风雪",
+            "text": "爱荷华州中部和明尼苏达州南部等地，司机被困，发生数十起车祸。"
           },
           {
-            "icon": "🖥️",
-            "name": "第2000亿件",
-            "text": "一台算力服务器，由顺丰从杭州运往内蒙古乌兰察布。"
+            "icon": "✈️",
+            "name": "航班延误",
+            "text": "全国有数千个航班延误。"
           },
           {
-            "icon": "📈",
-            "name": "五年翻倍",
-            "text": "2021年首次突破1000亿件，大约五年后到了2000亿件。"
+            "icon": "🌪️",
+            "name": "龙卷风",
+            "text": "恶劣天气还引发了一场致命龙卷风。"
+          },
+          {
+            "icon": "🌧️",
+            "name": "东海岸",
+            "text": "预计平安夜会有大雨和大风。"
+          },
+          {
+            "icon": "🚗",
+            "name": "AAA预测",
+            "text": "年底假期出行人数预计超过1亿。"
           }
         ],
         "relations": [
           {
-            "a": "网购和电商",
-            "b": "快递业务量",
+            "a": "冬季风暴",
+            "b": "圣诞出行",
+            "type": "bad",
+            "label": "打乱了很多人的行程"
+          },
+          {
+            "a": "暴风雪",
+            "b": "航班延误和车祸",
             "type": "cause",
-            "label": "推动快递量不断增长"
+            "label": "导致道路和机场出问题"
           },
           {
-            "a": "顺丰",
-            "b": "第2000亿件快件",
-            "type": "neutral",
-            "label": "负责承运"
-          },
-          {
-            "a": "2026年",
-            "b": "2025年",
-            "type": "good",
-            "label": "今年总量已超过去年全年"
+            "a": "节日出行高峰",
+            "b": "交通压力",
+            "type": "cause",
+            "label": "人多再加上坏天气，压力更大"
           }
         ],
         "points": [
-          "我国快递年业务量首次突破2000亿件。",
-          "今年的总量已经超过2025年全年。",
-          "第2000亿件是从杭州运往乌兰察布的算力服务器。",
-          "从1000亿到2000亿，大约只用了五年。"
+          "风暴正好赶上美国最繁忙的圣诞出行日。",
+          "中西部暴风雪让司机被困，全国数千个航班延误。",
+          "平安夜东海岸还可能有大雨和大风。",
+          "AAA预计超过1亿美国人在假期出行。"
         ],
-        "relevance": "快递量是电商活跃程度的“温度计”。在澳洲做营销，如果你的品牌想卖到中国，或者面向习惯网购的华人客户，就要知道中国消费者对配送速度和体验的期待非常高。这个“第2000亿件”的故事本身也是很好的品牌传播案例，值得学习怎样把一个数字讲成故事。",
+        "relevance": "节日出行高峰是航空公司、酒店和旅游品牌最重要的营销时段之一，坏天气一来，客服和危机沟通就变得非常关键。在澳洲做营销，可以留意这些品牌怎样在延误时安抚顾客、及时发布信息，这对你以后处理突发情况很有参考价值。",
         "phrase": {
-          "en": "pass a milestone",
-          "zh": "达到一个里程碑，跨过一个重要节点"
+          "en": "the busiest travel day",
+          "zh": "出行最繁忙的一天，出行高峰日"
+        }
+      }
+    },
+    {
+      "category": "china",
+      "title_en": "More than half of China's population now uses generative AI, report says",
+      "title_zh": "报告：我国网民达11.34亿，生成式人工智能用户超7亿",
+      "search_zh": "中国互联网络信息中心 网民规模 11.34亿 互联网普及率 80.7% 生成式人工智能用户 7.11亿 40岁以上",
+      "summary_en": "China had 1.134 billion internet users by September 2026, according to a report released on 23 December by the China Internet Network Information Center (CNNIC). That means 80.7 percent of the population is now online. The report also found that 711 million people were using generative AI tools, up 18.1 percent from the end of 2025 and equal to more than half of the country's population. Older users are joining in too, with people aged 40 and above making up 35.7 percent of AI users, 5.4 percentage points more than at the end of 2025.",
+      "summary_zh": "据中国互联网络信息中心（CNNIC）12月23日发布的报告，截至2026年9月，我国网民规模达到11.34亿人。这意味着80.7%的人口已经在上网。报告还显示，生成式人工智能用户达到7.11亿人，比2025年底增长18.1%，相当于全国人口的一半以上。年纪大一些的用户也在加入，40岁及以上的人占AI用户的35.7%，比2025年底提高了5.4个百分点。",
+      "why_zh": "AI正在改变中国人上网、购物和获取信息的方式，这和做营销的你关系很大。“generative（生成式的）”和“percentage points（百分点）”在科技和商业报告里经常出现。",
+      "image": "",
+      "image_credit": "",
+      "source": "Xinhua; China.org.cn; Malay Mail; TechNode; IBTimes; Daily AI Brief",
+      "url": "https://english.news.cn/20261223/b1d8bb0cda5c4e02a8a05c8e95d325ea/c.html",
+      "vocab": [
+        {
+          "word": "generative",
+          "phonetic": "/ˈdʒenərətɪv/",
+          "pos": "adj.",
+          "zh": "生成式的，能产生（内容）的",
+          "example": "The report also found that 711 million people were using generative AI tools, up 18.1 percent from the end of 2025 and equal to more than half of the country's population."
+        },
+        {
+          "word": "percentage points",
+          "phonetic": "/pəˈsentɪdʒ pɔɪnts/",
+          "pos": "n.",
+          "zh": "百分点",
+          "example": "Older users are joining in too, with people aged 40 and above making up 35.7 percent of AI users, 5.4 percentage points more than at the end of 2025."
+        }
+      ],
+      "explain": {
+        "one_liner": "中国上网的人越来越多，而且已经有超过一半的人在用AI工具了。",
+        "facts": [
+          {
+            "icon": "🏛️",
+            "name": "中国互联网络信息中心",
+            "text": "简称CNNIC，12月23日发布了这份报告。"
+          },
+          {
+            "icon": "🌐",
+            "name": "11.34亿网民",
+            "text": "截至2026年9月的网民规模，互联网普及率80.7%。"
+          },
+          {
+            "icon": "🤖",
+            "name": "7.11亿AI用户",
+            "text": "生成式人工智能用户，比2025年底增长18.1%，超过全国人口一半。"
+          },
+          {
+            "icon": "👩‍🦳",
+            "name": "40岁及以上",
+            "text": "占AI用户的35.7%，比2025年底提高5.4个百分点。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "互联网普及",
+            "b": "AI使用",
+            "type": "cause",
+            "label": "上网的人多了，用AI的人也多了"
+          },
+          {
+            "a": "40岁及以上人群",
+            "b": "生成式AI",
+            "type": "good",
+            "label": "越来越多年长用户开始使用"
+          },
+          {
+            "a": "2026年9月",
+            "b": "2025年底",
+            "type": "neutral",
+            "label": "AI用户增长18.1%"
+          }
+        ],
+        "points": [
+          "截至2026年9月，我国网民达11.34亿人。",
+          "互联网普及率为80.7%。",
+          "生成式AI用户达7.11亿人，超过全国人口一半。",
+          "40岁及以上用户的占比在上升。"
+        ],
+        "relevance": "越来越多中国消费者用AI来找信息、做比较，这会改变品牌被“看见”的方式。在澳洲做营销，如果你的客户是华人或中国游客，就要想一想：当他们问AI“澳洲买什么好”时，你的品牌会不会出现在答案里？",
+        "phrase": {
+          "en": "join in",
+          "zh": "加入，参与进来"
         }
       }
     },
     {
       "category": "australia",
-      "title_en": "Cummins 'good to go' for Boxing Day Test as Australia trail New Zealand",
-      "title_zh": "节礼日板球赛前瞻：康明斯有望复出，澳洲0比1落后新西兰",
-      "search_zh": "节礼日板球测试赛 康明斯 墨尔本板球场 新西兰 1比0 斯塔克 伤缺 阿德莱德 77分",
-      "summary_en": "Australia captain Pat Cummins says he \"should be good to go\" for the Boxing Day Test against New Zealand, which starts at the MCG on 26 December. Cummins missed the second Test in Adelaide with a shoulder injury, and fast bowler Josh Hazlewood is also trying to prove his fitness after a lower-back problem. Mitchell Starc, however, has been ruled out of the Melbourne match with a hamstring injury. New Zealand lead the four-Test series 1-0 after beating Australia by 77 runs in Adelaide, their first Test win on Australian soil since 2011.",
-      "summary_zh": "澳大利亚队长帕特·康明斯表示，他“应该可以上场”参加对阵新西兰的节礼日板球测试赛，比赛将于12月26日在墨尔本板球场开打。康明斯因肩伤缺席了在阿德莱德举行的第二场测试赛，快投手乔什·黑兹尔伍德在下背部伤病之后也正努力证明自己的状态。不过，米切尔·斯塔克因腿筋伤势已被确定无缘墨尔本这场比赛。新西兰在阿德莱德以77分的优势击败澳大利亚，在四场测试赛系列赛中以1比0领先，这是他们自2011年以来首次在澳大利亚本土赢下测试赛。",
-      "why_zh": "节礼日板球赛是澳洲圣诞假期的传统，很多同事和客户都会聊。“ruled out（被排除，无法参加）”和“fitness（身体状态）”是体育新闻里的高频词。",
+      "title_en": "Sydney Fish Market holds first Christmas seafood marathon at new home",
+      "title_zh": "悉尼鱼市场在新址迎来首个圣诞“36小时海鲜马拉松”",
+      "search_zh": "悉尼鱼市场 36小时海鲜马拉松 黑瓦特尔湾 新鱼市场 圣诞 大虾 生蚝",
+      "summary_en": "Sydney Fish Market held its famous 36-Hour Seafood Marathon this week, the first since the market moved to its new home at Blackwattle Bay in January 2026. Fishmongers began trading non-stop at 5am on 23 December and were due to close at 5pm on Christmas Eve. Organisers expected more than 100,000 visitors to come through the doors during the event. Prawns are traditionally the best-selling item, and oysters are also a popular choice for Christmas meals.",
+      "summary_zh": "悉尼鱼市场本周举行了著名的“36小时海鲜马拉松”，这是市场于2026年1月搬到黑瓦特尔湾（Blackwattle Bay）新址后的第一次。鱼贩们从12月23日早上5点开始不间断营业，计划在平安夜下午5点结束。主办方预计活动期间将有超过10万名顾客前来。大虾历来是卖得最好的海鲜，生蚝也是圣诞大餐的热门选择。",
+      "why_zh": "在澳洲，圣诞节吃海鲜是很多家庭的传统，悉尼鱼市场的通宵营业每年都上新闻。“non-stop（不间断的）”和“traditionally（传统上，历来）”在日常英语里都很实用。",
       "image": "",
       "image_credit": "",
-      "source": "ABC News; ANI; Yahoo Sports; ESPNcricinfo; Al Jazeera; 1News",
-      "url": "https://www.abc.net.au/news/2026-12-22/australia-pat-cummins-boxing-day-test-new-zealand-melbourne/107528464",
+      "source": "Australian Traveller; Time Out Sydney; The Daily Scrum News; SBS News/AAP; Sydney Fish Market",
+      "url": "https://www.australiantraveller.com/nsw/sydney/sydney-fish-market-christmas-marathon/",
       "vocab": [
         {
-          "word": "fitness",
-          "phonetic": "/ˈfɪtnəs/",
-          "pos": "n.",
-          "zh": "（运动员的）身体状态，健康状况",
-          "example": "Cummins missed the second Test in Adelaide with a shoulder injury, and fast bowler Josh Hazlewood is also trying to prove his fitness after a lower-back problem."
+          "word": "non-stop",
+          "phonetic": "/ˌnɒnˈstɒp/",
+          "pos": "adv.",
+          "zh": "不间断地，连续不停地",
+          "example": "Fishmongers began trading non-stop at 5am on 23 December and were due to close at 5pm on Christmas Eve."
         },
         {
-          "word": "ruled out",
-          "phonetic": "/ruːld aʊt/",
-          "pos": "phr. v.",
-          "zh": "被排除（在外），确定无法参加",
-          "example": "Mitchell Starc, however, has been ruled out of the Melbourne match with a hamstring injury."
+          "word": "traditionally",
+          "phonetic": "/trəˈdɪʃənəli/",
+          "pos": "adv.",
+          "zh": "传统上，历来",
+          "example": "Prawns are traditionally the best-selling item, and oysters are also a popular choice for Christmas meals."
         }
       ],
       "explain": {
-        "one_liner": "澳洲在系列赛里暂时落后，队长康明斯说自己能赶上节礼日这场关键比赛。",
+        "one_liner": "悉尼人圣诞前一口气营业36小时的海鲜大集市，今年第一次在新鱼市场举行。",
         "facts": [
           {
-            "icon": "🏏",
-            "name": "节礼日测试赛",
-            "text": "12月26日在墨尔本板球场（MCG）开打的板球比赛。"
+            "icon": "🐟",
+            "name": "36小时海鲜马拉松",
+            "text": "悉尼鱼市场每年圣诞前的通宵营业活动。"
           },
           {
-            "icon": "🧢",
-            "name": "帕特·康明斯",
-            "text": "澳洲队长，因肩伤缺席阿德莱德比赛，说自己“应该可以上场”。"
+            "icon": "🏗️",
+            "name": "黑瓦特尔湾新址",
+            "text": "鱼市场2026年1月搬到这里，这是新址的第一次海鲜马拉松。"
           },
           {
-            "icon": "💪",
-            "name": "黑兹尔伍德",
-            "text": "快投手，下背部伤后正在证明自己的状态。"
+            "icon": "⏰",
+            "name": "营业时间",
+            "text": "12月23日早上5点开始，计划平安夜下午5点结束。"
           },
           {
-            "icon": "🚑",
-            "name": "斯塔克",
-            "text": "因腿筋伤势无缘墨尔本这场比赛。"
+            "icon": "👥",
+            "name": "10万多人",
+            "text": "主办方预计的到访人数。"
           },
           {
-            "icon": "🥝",
-            "name": "新西兰",
-            "text": "在阿德莱德赢了77分，四场系列赛1比0领先。"
+            "icon": "🦐",
+            "name": "大虾和生蚝",
+            "text": "大虾历来卖得最好，生蚝也很受欢迎。"
           }
         ],
         "relations": [
           {
-            "a": "新西兰",
-            "b": "澳大利亚",
-            "type": "bad",
-            "label": "阿德莱德一战击败澳洲"
-          },
-          {
-            "a": "肩伤",
-            "b": "康明斯",
+            "a": "圣诞节",
+            "b": "海鲜需求",
             "type": "cause",
-            "label": "让他缺席了第二场测试赛"
+            "label": "很多家庭圣诞要吃海鲜"
           },
           {
-            "a": "康明斯复出",
-            "b": "澳洲队",
+            "a": "新鱼市场",
+            "b": "海鲜马拉松",
             "type": "good",
-            "label": "有助于扳平系列赛"
+            "label": "第一次在新址举办"
+          },
+          {
+            "a": "大虾",
+            "b": "圣诞大餐",
+            "type": "neutral",
+            "label": "最受欢迎的选择"
           }
         ],
         "points": [
-          "节礼日测试赛12月26日在墨尔本开打。",
-          "康明斯说自己应该可以上场。",
-          "斯塔克因腿筋伤势缺阵。",
-          "新西兰1比0领先，这是他们2011年以来首次在澳洲赢下测试赛。"
+          "海鲜马拉松今年第一次在黑瓦特尔湾新址举行。",
+          "从12月23日早上5点一直营业到平安夜下午5点。",
+          "预计有超过10万人到访。",
+          "大虾是最畅销的海鲜。"
         ],
-        "relevance": "节礼日板球赛是澳洲夏天最受关注的体育活动之一，很多品牌会在这段时间投放广告、做促销。了解比赛背景，能让你在圣诞假期和同事、客户聊天时更有话题；做营销的人也可以观察赞助商怎样借这类大赛做传播。",
+        "relevance": "“36小时海鲜马拉松”本身就是一个成功的活动品牌，把一次促销变成了悉尼的圣诞传统。做营销的人可以学习它怎样用一个简单好记的名字和固定时间，年年吸引媒体报道和大量顾客。",
         "phrase": {
-          "en": "good to go",
-          "zh": "准备就绪，可以出发/上场了"
+          "en": "come through the doors",
+          "zh": "（顾客）上门，光顾"
         }
       }
-    },
-    {
-      "category": "entertainment",
-      "title_en": "Zhao Liying, Song Jia named vice-presidents of TV actors' committee",
-      "title_zh": "赵丽颖、宋佳获聘中国视协演员工作委员会副会长",
-      "search_zh": "赵丽颖 宋佳 中国视协演员工作委员会 副会长 刘劲 会长 陈宝国 名誉会长 张艺兴",
-      "summary_en": "The Actors Work Committee of the China Television Artists Association held its leadership reshuffle in Beijing on 22 December, and actress Zhao Liying was appointed as one of its vice-presidents. Actor Liu Jin became the committee's new president, while veteran actor Chen Baoguo was named honorary president. A total of 19 people were appointed vice-presidents, including actress Song Jia, and singer and actor Zhang Yixing also received a new role. The appointments quickly became a trending topic on Chinese social media, with many fans congratulating the stars on their new titles.",
-      "summary_zh": "12月22日，中国电视艺术家协会演员工作委员会在北京举行换届会议，演员赵丽颖获聘为副会长之一。演员刘劲出任新一届会长，老戏骨陈宝国被聘为名誉会长。本次共有19人获聘为副会长，其中包括演员宋佳，歌手兼演员张艺兴也获聘了新职务。这些任命很快在中国社交媒体上引发热议，许多粉丝纷纷祝贺明星们获得新身份。",
-      "why_zh": "明星获得行业协会职务，是近来微博上的热门话题。“reshuffle（改组，调整）”和“honorary（名誉的）”在新闻和职场英语中都会用到。",
-      "image": "",
-      "image_credit": "",
-      "source": "The Paper; Sina Finance; Sohu",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34771024",
-      "vocab": [
-        {
-          "word": "reshuffle",
-          "phonetic": "/ˌriːˈʃʌfl/",
-          "pos": "n.",
-          "zh": "（人员）改组，调整",
-          "example": "The Actors Work Committee of the China Television Artists Association held its leadership reshuffle in Beijing on 22 December, and actress Zhao Liying was appointed as one of its vice-presidents."
-        },
-        {
-          "word": "honorary",
-          "phonetic": "/ˈɒnərəri/",
-          "pos": "adj.",
-          "zh": "名誉的，荣誉的",
-          "example": "Actor Liu Jin became the committee's new president, while veteran actor Chen Baoguo was named honorary president."
-        }
-      ]
     }
   ]
 }
