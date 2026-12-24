@@ -13799,5 +13799,213 @@
         ]
       }
     ]
+  },
+  {
+    "id": "icons-symbols",
+    "added": "2026-12-25",
+    "name": "符号与图标",
+    "icon": "🔣",
+    "prompt": "这个图标什么意思？",
+    "items": [
+      {
+        "emoji": "🚫",
+        "w": "banned",
+        "ph": "/bænd/",
+        "pos": "adj.",
+        "zh": "被禁止的",
+        "ex": "Fireworks are banned for the public in NSW.",
+        "tip": "ban 动词/名词；prohibited 更正式",
+        "accept": [
+          "banned",
+          "prohibited",
+          "not allowed"
+        ],
+        "near": [
+          "cross out"
+        ]
+      },
+      {
+        "emoji": "❌",
+        "w": "cross out",
+        "ph": "/ˌkrɒs ˈaʊt/",
+        "pos": "phr.",
+        "zh": "划掉",
+        "ex": "Cross out the items you've already bought.",
+        "tip": "tick off 打勾划掉（已完成）",
+        "accept": [
+          "cross out",
+          "strike out"
+        ],
+        "near": [
+          "banned"
+        ]
+      },
+      {
+        "emoji": "☢️",
+        "w": "radioactive",
+        "ph": "/ˌreɪdiəʊˈæktɪv/",
+        "pos": "adj.",
+        "zh": "有放射性的",
+        "ex": "The brand became radioactive after the scandal.",
+        "tip": "比喻：没人敢碰（营销圈常用）",
+        "accept": [
+          "radioactive",
+          "toxic"
+        ],
+        "near": [
+          "biohazard"
+        ]
+      },
+      {
+        "emoji": "☣️",
+        "w": "biohazard",
+        "ph": "/ˈbaɪəʊhæzəd/",
+        "pos": "n.",
+        "zh": "生物危害",
+        "ex": "Used needles go in the biohazard bin.",
+        "tip": "hazard 危险",
+        "accept": [
+          "biohazard",
+          "biological hazard"
+        ],
+        "near": [
+          "radioactive"
+        ]
+      },
+      {
+        "emoji": "🆒",
+        "w": "cool",
+        "ph": "/kuːl/",
+        "pos": "adj.",
+        "zh": "酷；没问题",
+        "ex": "\"I'll be ten minutes late.\" \"That's cool.\"",
+        "tip": "That's cool = 没关系",
+        "accept": [
+          "cool",
+          "that's cool"
+        ],
+        "near": [
+          "okey-dokey"
+        ]
+      },
+      {
+        "emoji": "🆙",
+        "w": "level up",
+        "ph": "/ˌlevl ˈʌp/",
+        "pos": "phr.",
+        "zh": "升级，提升水平",
+        "ex": "This course helped me level up my Excel skills.",
+        "tip": "游戏用语进入日常",
+        "accept": [
+          "level up",
+          "upskill",
+          "step up"
+        ],
+        "near": [
+          "cool"
+        ]
+      },
+      {
+        "emoji": "🔰",
+        "w": "L-plates",
+        "ph": "/ˈel pleɪts/",
+        "pos": "n.",
+        "zh": "实习驾照牌（L牌）",
+        "ex": "She's still on her L-plates.",
+        "tip": "澳洲：L 学车，P 试用（P-plates）",
+        "accept": [
+          "L-plates",
+          "L plates",
+          "learner",
+          "learner's permit"
+        ],
+        "near": [
+          "name tag"
+        ]
+      },
+      {
+        "emoji": "⁉️",
+        "w": "what the",
+        "ph": "/ˌwɒt ðə/",
+        "pos": "interj.",
+        "zh": "什么鬼？！",
+        "ex": "What the — who ate all the prawns?!",
+        "tip": "口语惊讶，后面常省略",
+        "accept": [
+          "what the",
+          "what?!",
+          "you're kidding"
+        ],
+        "near": [
+          "cross out"
+        ]
+      },
+      {
+        "emoji": "📛",
+        "w": "name tag",
+        "ph": "/ˈneɪm tæɡ/",
+        "pos": "n.",
+        "zh": "名牌，胸牌",
+        "ex": "Grab a name tag at the front desk.",
+        "tip": "name badge 也行",
+        "accept": [
+          "name tag",
+          "name badge",
+          "lanyard"
+        ],
+        "near": [
+          "L-plates"
+        ]
+      },
+      {
+        "emoji": "🔅",
+        "w": "dim",
+        "ph": "/dɪm/",
+        "pos": "adj./v.",
+        "zh": "昏暗的；调暗",
+        "ex": "Can you dim the lights for the presentation?",
+        "tip": "dim-witted 迟钝",
+        "accept": [
+          "dim",
+          "dimmer"
+        ],
+        "near": [
+          "brightness"
+        ]
+      },
+      {
+        "emoji": "🔆",
+        "w": "brightness",
+        "ph": "/ˈbraɪtnəs/",
+        "pos": "n.",
+        "zh": "亮度",
+        "ex": "Turn your screen brightness down at night.",
+        "tip": "bright 形容词",
+        "accept": [
+          "brightness",
+          "bright"
+        ],
+        "near": [
+          "dim"
+        ]
+      },
+      {
+        "emoji": "🆗",
+        "w": "okey-dokey",
+        "ph": "/ˌəʊki ˈdəʊki/",
+        "pos": "interj.",
+        "zh": "好嘞，没问题",
+        "ex": "Okey-dokey, I'll book the table.",
+        "tip": "口语可爱版 OK；也拼 okie-dokie",
+        "accept": [
+          "okey-dokey",
+          "okie-dokie",
+          "OK"
+        ],
+        "near": [
+          "cool"
+        ]
+      }
+    ]
   }
 ]
