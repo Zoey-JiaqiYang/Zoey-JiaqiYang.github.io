@@ -14007,5 +14007,205 @@
         ]
       }
     ]
+  },
+  {
+    "id": "fruit-veg-aussie",
+    "added": "2026-12-26",
+    "name": "超市果蔬",
+    "icon": "🥕",
+    "prompt": "这个东西叫什么？",
+    "items": [
+      {
+        "emoji": "🍆",
+        "w": "eggplant",
+        "ph": "/ˈeɡplɑːnt/",
+        "pos": "n.",
+        "zh": "茄子",
+        "ex": "Grab an eggplant for the curry.",
+        "tip": "澳/美说 eggplant，英国说 aubergine",
+        "accept": [
+          "eggplant",
+          "aubergine"
+        ],
+        "near": [
+          "Lebanese cucumber"
+        ]
+      },
+      {
+        "emoji": "🥒",
+        "w": "Lebanese cucumber",
+        "ph": "/ˌlebəniːz ˈkjuːkʌmbə/",
+        "pos": "n.",
+        "zh": "小黄瓜",
+        "ex": "Lebanese cucumbers are great in salads.",
+        "tip": "澳洲超市常见的短黄瓜",
+        "accept": [
+          "Lebanese cucumber",
+          "cucumber",
+          "cuke"
+        ],
+        "near": [
+          "eggplant"
+        ]
+      },
+      {
+        "emoji": "🥦",
+        "w": "broccolini",
+        "ph": "/ˌbrɒkəˈliːni/",
+        "pos": "n.",
+        "zh": "西兰苔（芥蓝花）",
+        "ex": "Steam the broccolini for two minutes.",
+        "tip": "broccoli 西兰花；broccolini 细长版",
+        "accept": [
+          "broccolini",
+          "broccoli"
+        ],
+        "near": [
+          "eggplant"
+        ]
+      },
+      {
+        "emoji": "🍑",
+        "w": "stone fruit",
+        "ph": "/ˈstəʊn fruːt/",
+        "pos": "n.",
+        "zh": "核果（桃李杏）",
+        "ex": "Summer is stone fruit season in Australia.",
+        "tip": "peach / plum / apricot / nectarine 都算",
+        "accept": [
+          "stone fruit",
+          "nectarine"
+        ],
+        "near": [
+          "mandarin"
+        ]
+      },
+      {
+        "emoji": "🍊",
+        "w": "mandarin",
+        "ph": "/ˈmændərɪn/",
+        "pos": "n.",
+        "zh": "橘子；普通话",
+        "ex": "Kids love mandarins in their lunchbox.",
+        "tip": "大写 Mandarin = 普通话",
+        "accept": [
+          "mandarin",
+          "tangerine"
+        ],
+        "near": [
+          "stone fruit"
+        ]
+      },
+      {
+        "emoji": "🍓",
+        "w": "punnet",
+        "ph": "/ˈpʌnɪt/",
+        "pos": "n.",
+        "zh": "（装莓果的）小盒",
+        "ex": "Strawberries are $3 a punnet this week.",
+        "tip": "澳/英说法；美国说 basket/container",
+        "accept": [
+          "punnet",
+          "box of strawberries"
+        ],
+        "near": [
+          "bunch"
+        ]
+      },
+      {
+        "emoji": "🍇",
+        "w": "bunch",
+        "ph": "/bʌntʃ/",
+        "pos": "n.",
+        "zh": "一串",
+        "ex": "Can you grab a bunch of grapes?",
+        "tip": "a bunch of bananas / flowers 也用",
+        "accept": [
+          "bunch",
+          "bunch of grapes"
+        ],
+        "near": [
+          "punnet"
+        ]
+      },
+      {
+        "emoji": "🍏",
+        "w": "Granny Smith",
+        "ph": "/ˌɡræni ˈsmɪθ/",
+        "pos": "n.",
+        "zh": "青苹果（澳洲品种）",
+        "ex": "Granny Smiths are best for apple pie.",
+        "tip": "起源于悉尼的品种",
+        "accept": [
+          "Granny Smith",
+          "green apple"
+        ],
+        "near": [
+          "Pink Lady"
+        ]
+      },
+      {
+        "emoji": "🍎",
+        "w": "Pink Lady",
+        "ph": "/ˌpɪŋk ˈleɪdi/",
+        "pos": "n.",
+        "zh": "粉红佳人苹果",
+        "ex": "Pink Lady apples were bred in WA.",
+        "tip": "澳洲西澳培育的品种",
+        "accept": [
+          "Pink Lady",
+          "red apple"
+        ],
+        "near": [
+          "Granny Smith"
+        ]
+      },
+      {
+        "emoji": "🌰",
+        "w": "chestnut",
+        "ph": "/ˈtʃesnʌt/",
+        "pos": "n.",
+        "zh": "栗子",
+        "ex": "Roasted chestnuts are a winter treat.",
+        "tip": "糖炒栗子 = sugar-roasted chestnuts",
+        "accept": [
+          "chestnut",
+          "chestnuts"
+        ],
+        "near": [
+          "kidney beans"
+        ]
+      },
+      {
+        "emoji": "🫘",
+        "w": "kidney beans",
+        "ph": "/ˈkɪdni biːnz/",
+        "pos": "n.",
+        "zh": "红腰豆",
+        "ex": "Add a tin of kidney beans to the chilli.",
+        "tip": "tin 澳洲说法=罐头（美 can）",
+        "accept": [
+          "kidney beans",
+          "red beans"
+        ],
+        "near": []
+      },
+      {
+        "emoji": "🫐",
+        "w": "blueberries",
+        "ph": "/ˈbluːbəriz/",
+        "pos": "n.",
+        "zh": "蓝莓",
+        "ex": "Blueberries are on special at Coles.",
+        "tip": "on special 澳洲说法=特价",
+        "accept": [
+          "blueberries",
+          "blueberry"
+        ],
+        "near": [
+          "punnet"
+        ]
+      }
+    ]
   }
 ]
