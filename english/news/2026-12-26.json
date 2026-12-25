@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T01:57:09+11:00",
+  "items": [
+    {
+      "category": "markets",
+      "title_en": "Australians tipped to spend a record $1.64 billion in Boxing Day sales",
+      "title_zh": "澳洲节礼日大促预计消费创纪录，达16.4亿澳元",
+      "search_zh": "节礼日 大促 澳大利亚零售委员会 Roy Morgan 16.4亿澳元 增长3.6% 通胀4.9% 家居用品 食品",
+      "summary_en": "Australians are expected to spend a record $1.64 billion in today's Boxing Day sales, according to a forecast by the Australian Retail Council and Roy Morgan. That would be 3.6 per cent, or $57 million, more than last year, but the growth is still below the annual inflation rate of 4.9 per cent, a sign that higher living costs are squeezing household budgets. Household goods are tipped to attract the biggest share of spending at $499 million, followed by food at $394 million. Across the whole week from Christmas Day to New Year's Eve, retail spending is forecast to exceed $4 billion, up 4.2 per cent on a year earlier.",
+      "summary_zh": "据澳大利亚零售委员会（Australian Retail Council）和Roy Morgan的预测，澳洲人今天将在节礼日大促中花费创纪录的16.4亿澳元。这比去年多3.6%，即多出5700万澳元，但增速仍低于4.9%的年通胀率，说明生活成本上涨正在挤压家庭预算。家居用品预计将占最大份额，达4.99亿澳元，其次是食品，为3.94亿澳元。从圣诞节到除夕的整整一周里，零售消费预计将超过40亿澳元，比去年同期增长4.2%。",
+      "why_zh": "节礼日大促是澳洲一年中最重要的购物日之一，和你的生活、工作都息息相关。“squeezing（挤压）”和“tipped to（被看好会、预计会）”是财经新闻里很常用的表达。",
+      "image": "",
+      "image_credit": "",
+      "source": "news.com.au (News24); Kalkine Media; Proactive Investors; Archyde; Head Topics; Australian Retail Council / Roy Morgan forecast",
+      "url": "https://www.news24.com.au/news/australia/retailers-eye-boxing-day-jackpot-with-australians-forecast-to-spend-164bn-as-shoppers-hunt-for-bargains/news-story/007691184384356b6d1002c38cec130d",
+      "vocab": [
+        {
+          "word": "squeezing",
+          "phonetic": "/ˈskwiːzɪŋ/",
+          "pos": "v.",
+          "zh": "挤压；使（预算、利润等）紧张",
+          "example": "That would be 3.6 per cent, or $57 million, more than last year, but the growth is still below the annual inflation rate of 4.9 per cent, a sign that higher living costs are squeezing household budgets."
+        },
+        {
+          "word": "tipped",
+          "phonetic": "/tɪpt/",
+          "pos": "v.",
+          "zh": "（be tipped to）被预测会，被看好会",
+          "example": "Household goods are tipped to attract the biggest share of spending at $499 million, followed by food at $394 million."
+        }
+      ],
+      "explain": {
+        "one_liner": "今天是节礼日，澳洲人预计会花掉创纪录的一大笔钱，但扣除涨价因素，其实没多买多少。",
+        "facts": [
+          {
+            "icon": "🏪",
+            "name": "澳大利亚零售委员会",
+            "text": "澳洲零售行业组织，和调查公司Roy Morgan一起发布了这份预测。"
+          },
+          {
+            "icon": "💰",
+            "name": "16.4亿澳元",
+            "text": "节礼日当天的预计消费额，是历史新高。"
+          },
+          {
+            "icon": "📈",
+            "name": "增长3.6%",
+            "text": "比去年多5700万澳元，但低于4.9%的年通胀率。"
+          },
+          {
+            "icon": "🛋️",
+            "name": "家居用品和食品",
+            "text": "家居用品预计4.99亿澳元，食品3.94亿澳元，是最大的两类。"
+          },
+          {
+            "icon": "📅",
+            "name": "圣诞到除夕一周",
+            "text": "零售消费预计超过40亿澳元，同比增长4.2%。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "生活成本上涨",
+            "b": "家庭预算",
+            "type": "bad",
+            "label": "让大家手头更紧"
+          },
+          {
+            "a": "消费增长3.6%",
+            "b": "通胀4.9%",
+            "type": "neutral",
+            "label": "花的钱多了，但没跑赢涨价"
+          },
+          {
+            "a": "节礼日大促",
+            "b": "零售商",
+            "type": "good",
+            "label": "带来一年中重要的销售额"
+          }
+        ],
+        "points": [
+          "节礼日消费预计达到创纪录的16.4亿澳元。",
+          "增速3.6%，低于4.9%的通胀率，说明真实购买力其实很紧。",
+          "家居用品和食品是花钱最多的两类。",
+          "圣诞到除夕这一周的零售消费预计超过40亿澳元。"
+        ],
+        "relevance": "“名义上创纪录、实际上没跑赢通胀”是理解今年澳洲消费者的关键：大家还在买，但更看重性价比。做营销时，与其单纯强调打折，不如讲清楚“值不值”，尤其是家居和食品这类最受关注的品类。",
+        "phrase": {
+          "en": "household budgets",
+          "zh": "家庭预算，家里的开支"
+        }
+      }
+    },
+    {
+      "category": "world",
+      "title_en": "US box office passes $10 billion for the first time since 2019",
+      "title_zh": "北美年度票房自2019年以来首破100亿美元，圣诞档冲击纪录",
+      "search_zh": "北美票房 突破100亿美元 2019年以来首次 复仇者联盟：毁灭日 沙丘3 圣诞档 票房纪录 勇敢者游戏",
+      "summary_en": "Box office takings in the United States and Canada passed $10 billion for the year on 22 December, the first time the annual total has reached that level since 2019. The milestone was driven by Avengers: Doomsday and Dune: Part Three, which opened on the same weekend and produced the biggest domestic box office weekend on record. Avengers: Doomsday alone took about $365 million in North America in its first three days, a record opening. Industry forecasters say the Christmas weekend could now beat the holiday record of $296.7 million set in 2015, with Jumanji: Open World also opening on Christmas Day.",
+      "summary_zh": "12月22日，美国和加拿大今年的电影票房突破了100亿美元，这是自2019年以来年度总票房首次达到这一水平。推动这一里程碑的是《复仇者联盟：毁灭日》（Avengers: Doomsday）和《沙丘3》（Dune: Part Three），两部影片在同一个周末上映，创下了北美本土票房最高的周末纪录。仅《复仇者联盟：毁灭日》一部影片在北美上映头三天就收入约3.65亿美元，创下首映纪录。业内预测人士表示，今年的圣诞周末有望打破2015年创下的2.967亿美元假日纪录，《勇敢者游戏：开放世界》（Jumanji: Open World）也在圣诞节当天上映。",
+      "why_zh": "电影院人气回升是全球娱乐和消费行业的好消息，这些大片在澳洲也正在热映。“milestone（里程碑）”和“takings（收入，营业额）”在商业新闻里很常见。",
+      "image": "",
+      "image_credit": "",
+      "source": "Axios; The Washington Times; Anadolu Agency; Deadline; Variety; Gold Derby; Boxoffice Pro",
+      "url": "https://www.axios.com/2026/12/22/hollywood-domestic-box-office-10-billion",
+      "vocab": [
+        {
+          "word": "takings",
+          "phonetic": "/ˈteɪkɪŋz/",
+          "pos": "n.",
+          "zh": "收入，进账（常指营业收入）",
+          "example": "Box office takings in the United States and Canada passed $10 billion for the year on 22 December, the first time the annual total has reached that level since 2019."
+        },
+        {
+          "word": "milestone",
+          "phonetic": "/ˈmaɪlstəʊn/",
+          "pos": "n.",
+          "zh": "里程碑，重要关口",
+          "example": "The milestone was driven by Avengers: Doomsday and Dune: Part Three, which opened on the same weekend and produced the biggest domestic box office weekend on record."
+        }
+      ],
+      "explain": {
+        "one_liner": "美国人又回到电影院了，今年票房是疫情以来第一次突破100亿美元。",
+        "facts": [
+          {
+            "icon": "🎬",
+            "name": "100亿美元",
+            "text": "美国和加拿大今年的总票房，12月22日突破，是2019年以来第一次。"
+          },
+          {
+            "icon": "🦸",
+            "name": "《复仇者联盟：毁灭日》",
+            "text": "上映头三天北美收入约3.65亿美元，创首映纪录。"
+          },
+          {
+            "icon": "🏜️",
+            "name": "《沙丘3》",
+            "text": "和《复联》同一个周末上映，两部一起创下最高周末票房纪录。"
+          },
+          {
+            "icon": "🎄",
+            "name": "圣诞周末",
+            "text": "有望打破2015年创下的2.967亿美元假日纪录。"
+          },
+          {
+            "icon": "🎲",
+            "name": "《勇敢者游戏：开放世界》",
+            "text": "圣诞节当天上映的新片。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "两部大片同周上映",
+            "b": "年度票房破100亿",
+            "type": "cause",
+            "label": "一起把总票房推过关口"
+          },
+          {
+            "a": "电影院",
+            "b": "观众",
+            "type": "good",
+            "label": "观众回到了影院"
+          },
+          {
+            "a": "2026年",
+            "b": "2019年",
+            "type": "neutral",
+            "label": "2019年以来第一次达到这个水平"
+          }
+        ],
+        "points": [
+          "北美年度票房自2019年以来首次突破100亿美元。",
+          "《复联：毁灭日》和《沙丘3》同周上映，创下最高周末票房。",
+          "《复联：毁灭日》首映约3.65亿美元，是新纪录。",
+          "今年圣诞周末可能打破2015年的假日票房纪录。"
+        ],
+        "relevance": "两部大片同一天上映反而“一起赢”，说明大事件能把整个市场带热，这和营销里的“借势”很像。在澳洲做营销，可以留意品牌怎样借热门电影做联名、做社交话题，抓住大家假期去看电影的时机。",
+        "phrase": {
+          "en": "for the first time since",
+          "zh": "自……以来第一次"
+        }
+      }
+    },
+    {
+      "category": "australia",
+      "title_en": "Sydney to Hobart fleet prepares for a tricky Boxing Day start",
+      "title_zh": "第81届悉尼—霍巴特帆船赛定于今天下午起航，风向多变海况颠簸",
+      "search_zh": "悉尼霍巴特帆船赛 第81届 节礼日 下午1点 悉尼港 气象局 雷暴 Tribeca LOYAL 冲线荣誉",
+      "summary_en": "The 81st Sydney to Hobart Yacht Race is due to start on Sydney Harbour at 1pm AEDT today, Boxing Day. At a briefing on Christmas Eve, the Bureau of Meteorology warned of changeable winds for the start, with showers and possible thunderstorms. However, forecasters said a low-pressure system off the New South Wales coast could change the wind direction, and crews should expect rough seas offshore. The supermaxi Tribeca LOYAL is the favourite to be first across the finish line in Hobart, a prize known as line honours.",
+      "summary_zh": "第81届悉尼—霍巴特帆船赛定于今天（节礼日）澳洲东部夏令时下午1点在悉尼港起航。在平安夜举行的简报会上，澳洲气象局提醒起航时风向多变，并伴有阵雨，可能出现雷暴。不过，预报员表示，新南威尔士州沿海的一个低压系统可能会改变风向，船员们在外海要做好迎接大浪的准备。超级大帆船Tribeca LOYAL被看好最先冲过霍巴特终点线，这一荣誉被称为“冲线荣誉”（line honours）。",
+      "why_zh": "悉尼—霍巴特帆船赛是澳洲节礼日最有名的传统之一，很多人会到悉尼港边或者在电视上看起航。“thunderstorms（雷暴）”和“line honours（冲线荣誉）”是天气和帆船新闻里的常用词。",
+      "image": "",
+      "image_credit": "",
+      "source": "Rolex Sydney Hobart (Cruising Yacht Club of Australia); Sail-World; Live Sail Die; Nacionale; Picklebet; Australian Sailing",
+      "url": "https://rolexsydneyhobart.com/race/2026/news/pre-race/easterlies-possible-for-rolex-sydney-hobart-start/",
+      "vocab": [
+        {
+          "word": "thunderstorms",
+          "phonetic": "/ˈθʌndəstɔːmz/",
+          "pos": "n.",
+          "zh": "雷暴，雷雨",
+          "example": "At a briefing on Christmas Eve, the Bureau of Meteorology warned of changeable winds for the start, with showers and possible thunderstorms."
+        },
+        {
+          "word": "line honours",
+          "phonetic": "/laɪn ˈɒnəz/",
+          "pos": "n.",
+          "zh": "（帆船赛）冲线荣誉，第一个到达终点",
+          "example": "The supermaxi Tribeca LOYAL is the favourite to be first across the finish line in Hobart, a prize known as line honours."
+        }
+      ],
+      "explain": {
+        "one_liner": "澳洲最有名的远洋帆船赛今天下午从悉尼港出发，天气有点难捉摸。",
+        "facts": [
+          {
+            "icon": "⛵",
+            "name": "悉尼—霍巴特帆船赛",
+            "text": "今年是第81届，每年节礼日从悉尼港出发，终点是塔斯马尼亚的霍巴特。"
+          },
+          {
+            "icon": "🕐",
+            "name": "下午1点",
+            "text": "按澳洲东部夏令时，今天下午1点起航。"
+          },
+          {
+            "icon": "🌦️",
+            "name": "气象局预测",
+            "text": "平安夜简报说起航时风向多变，有阵雨，可能有雷暴。"
+          },
+          {
+            "icon": "🌀",
+            "name": "低压系统",
+            "text": "新州沿海的低压可能改变风向，外海浪大。"
+          },
+          {
+            "icon": "🏆",
+            "name": "Tribeca LOYAL",
+            "text": "超级大帆船，被看好拿冲线荣誉。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "低压系统",
+            "b": "风向",
+            "type": "cause",
+            "label": "可能让风向发生变化"
+          },
+          {
+            "a": "大浪",
+            "b": "参赛船员",
+            "type": "bad",
+            "label": "让比赛更辛苦"
+          },
+          {
+            "a": "Tribeca LOYAL",
+            "b": "冲线荣誉",
+            "type": "good",
+            "label": "被看好第一个到终点"
+          }
+        ],
+        "points": [
+          "第81届比赛定于今天下午1点从悉尼港起航。",
+          "气象局提醒起航时风向多变，可能有阵雨和雷暴。",
+          "低压系统可能改变风向，外海浪大。",
+          "Tribeca LOYAL被看好拿冲线荣誉。"
+        ],
+        "relevance": "这场比赛的正式名称里就有赞助商Rolex，参赛船也常用赞助商命名（比如Tribeca LOYAL），是体育赞助营销的经典案例。在澳洲做营销，可以观察品牌怎样借助这样的全国性节日传统，提高曝光和好感度。",
+        "phrase": {
+          "en": "be due to",
+          "zh": "预定，按计划将要"
+        }
+      }
+    }
+  ]
+}

@@ -1,274 +1,274 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T01:55:49+11:00",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T01:57:09+11:00",
   "items": [
     {
-      "category": "world",
-      "title_en": "Winter storm snarls America's busiest Christmas travel day",
-      "title_zh": "美国冬季风暴来袭，圣诞出行高峰日航班大面积延误",
-      "search_zh": "美国 圣诞 冬季风暴 暴风雪 航班延误 爱荷华州 明尼苏达州 AAA 超1亿人 出行高峰",
-      "summary_en": "A powerful winter storm disrupted Christmas travel across the United States on 23 December, which was expected to be the busiest travel day of the holiday season. Blizzard conditions in parts of the Midwest, including central Iowa and southern Minnesota, stranded drivers and caused dozens of crashes, while thousands of flights were delayed nationwide. The severe weather also produced a deadly tornado, and heavy rain and wind were forecast for the East Coast on Christmas Eve. The motoring group AAA expects well over 100 million Americans to travel over the year-end holidays.",
-      "summary_zh": "12月23日，一场强烈的冬季风暴打乱了美国各地的圣诞出行，而这一天原本预计是整个假期中出行最繁忙的一天。中西部部分地区出现暴风雪天气，包括爱荷华州中部和明尼苏达州南部，导致司机被困、发生数十起车祸，全国还有数千个航班延误。恶劣天气还引发了一场致命龙卷风，预计平安夜美国东海岸将迎来大雨和大风。美国汽车协会（AAA）预计，年底假期将有超过1亿美国人出行。",
-      "why_zh": "圣诞假期出行和天气是全世界都关心的话题，澳洲也有很多人这时候去美国旅行。“disrupted（打乱）”和“stranded（被困）”是旅行和天气新闻里非常常见的词。",
+      "category": "markets",
+      "title_en": "Australians tipped to spend a record $1.64 billion in Boxing Day sales",
+      "title_zh": "澳洲节礼日大促预计消费创纪录，达16.4亿澳元",
+      "search_zh": "节礼日 大促 澳大利亚零售委员会 Roy Morgan 16.4亿澳元 增长3.6% 通胀4.9% 家居用品 食品",
+      "summary_en": "Australians are expected to spend a record $1.64 billion in today's Boxing Day sales, according to a forecast by the Australian Retail Council and Roy Morgan. That would be 3.6 per cent, or $57 million, more than last year, but the growth is still below the annual inflation rate of 4.9 per cent, a sign that higher living costs are squeezing household budgets. Household goods are tipped to attract the biggest share of spending at $499 million, followed by food at $394 million. Across the whole week from Christmas Day to New Year's Eve, retail spending is forecast to exceed $4 billion, up 4.2 per cent on a year earlier.",
+      "summary_zh": "据澳大利亚零售委员会（Australian Retail Council）和Roy Morgan的预测，澳洲人今天将在节礼日大促中花费创纪录的16.4亿澳元。这比去年多3.6%，即多出5700万澳元，但增速仍低于4.9%的年通胀率，说明生活成本上涨正在挤压家庭预算。家居用品预计将占最大份额，达4.99亿澳元，其次是食品，为3.94亿澳元。从圣诞节到除夕的整整一周里，零售消费预计将超过40亿澳元，比去年同期增长4.2%。",
+      "why_zh": "节礼日大促是澳洲一年中最重要的购物日之一，和你的生活、工作都息息相关。“squeezing（挤压）”和“tipped to（被看好会、预计会）”是财经新闻里很常用的表达。",
       "image": "",
       "image_credit": "",
-      "source": "AP (via NPR, NBC DFW, AOL); NBC News; The Weather Channel (weather.com); The National Desk; Hotel Dive",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+      "source": "news.com.au (News24); Kalkine Media; Proactive Investors; Archyde; Head Topics; Australian Retail Council / Roy Morgan forecast",
+      "url": "https://www.news24.com.au/news/australia/retailers-eye-boxing-day-jackpot-with-australians-forecast-to-spend-164bn-as-shoppers-hunt-for-bargains/news-story/007691184384356b6d1002c38cec130d",
       "vocab": [
         {
-          "word": "disrupted",
-          "phonetic": "/dɪsˈrʌptɪd/",
+          "word": "squeezing",
+          "phonetic": "/ˈskwiːzɪŋ/",
           "pos": "v.",
-          "zh": "扰乱，打乱，使中断",
-          "example": "A powerful winter storm disrupted Christmas travel across the United States on 23 December, which was expected to be the busiest travel day of the holiday season."
+          "zh": "挤压；使（预算、利润等）紧张",
+          "example": "That would be 3.6 per cent, or $57 million, more than last year, but the growth is still below the annual inflation rate of 4.9 per cent, a sign that higher living costs are squeezing household budgets."
         },
         {
-          "word": "stranded",
-          "phonetic": "/ˈstrændɪd/",
+          "word": "tipped",
+          "phonetic": "/tɪpt/",
           "pos": "v.",
-          "zh": "使困住，使滞留",
-          "example": "Blizzard conditions in parts of the Midwest, including central Iowa and southern Minnesota, stranded drivers and caused dozens of crashes, while thousands of flights were delayed nationwide."
+          "zh": "（be tipped to）被预测会，被看好会",
+          "example": "Household goods are tipped to attract the biggest share of spending at $499 million, followed by food at $394 million."
         }
       ],
       "explain": {
-        "one_liner": "美国最忙的圣诞出行日正好碰上大风雪，很多人回家过节的路变得很难走。",
+        "one_liner": "今天是节礼日，澳洲人预计会花掉创纪录的一大笔钱，但扣除涨价因素，其实没多买多少。",
         "facts": [
           {
+            "icon": "🏪",
+            "name": "澳大利亚零售委员会",
+            "text": "澳洲零售行业组织，和调查公司Roy Morgan一起发布了这份预测。"
+          },
+          {
+            "icon": "💰",
+            "name": "16.4亿澳元",
+            "text": "节礼日当天的预计消费额，是历史新高。"
+          },
+          {
+            "icon": "📈",
+            "name": "增长3.6%",
+            "text": "比去年多5700万澳元，但低于4.9%的年通胀率。"
+          },
+          {
+            "icon": "🛋️",
+            "name": "家居用品和食品",
+            "text": "家居用品预计4.99亿澳元，食品3.94亿澳元，是最大的两类。"
+          },
+          {
             "icon": "📅",
-            "name": "12月23日",
-            "text": "预计是今年美国假期出行最繁忙的一天，风暴正好在这天来袭。"
-          },
-          {
-            "icon": "🌨️",
-            "name": "中西部暴风雪",
-            "text": "爱荷华州中部和明尼苏达州南部等地，司机被困，发生数十起车祸。"
-          },
-          {
-            "icon": "✈️",
-            "name": "航班延误",
-            "text": "全国有数千个航班延误。"
-          },
-          {
-            "icon": "🌪️",
-            "name": "龙卷风",
-            "text": "恶劣天气还引发了一场致命龙卷风。"
-          },
-          {
-            "icon": "🌧️",
-            "name": "东海岸",
-            "text": "预计平安夜会有大雨和大风。"
-          },
-          {
-            "icon": "🚗",
-            "name": "AAA预测",
-            "text": "年底假期出行人数预计超过1亿。"
+            "name": "圣诞到除夕一周",
+            "text": "零售消费预计超过40亿澳元，同比增长4.2%。"
           }
         ],
         "relations": [
           {
-            "a": "冬季风暴",
-            "b": "圣诞出行",
+            "a": "生活成本上涨",
+            "b": "家庭预算",
             "type": "bad",
-            "label": "打乱了很多人的行程"
+            "label": "让大家手头更紧"
           },
           {
-            "a": "暴风雪",
-            "b": "航班延误和车祸",
-            "type": "cause",
-            "label": "导致道路和机场出问题"
+            "a": "消费增长3.6%",
+            "b": "通胀4.9%",
+            "type": "neutral",
+            "label": "花的钱多了，但没跑赢涨价"
           },
           {
-            "a": "节日出行高峰",
-            "b": "交通压力",
-            "type": "cause",
-            "label": "人多再加上坏天气，压力更大"
+            "a": "节礼日大促",
+            "b": "零售商",
+            "type": "good",
+            "label": "带来一年中重要的销售额"
           }
         ],
         "points": [
-          "风暴正好赶上美国最繁忙的圣诞出行日。",
-          "中西部暴风雪让司机被困，全国数千个航班延误。",
-          "平安夜东海岸还可能有大雨和大风。",
-          "AAA预计超过1亿美国人在假期出行。"
+          "节礼日消费预计达到创纪录的16.4亿澳元。",
+          "增速3.6%，低于4.9%的通胀率，说明真实购买力其实很紧。",
+          "家居用品和食品是花钱最多的两类。",
+          "圣诞到除夕这一周的零售消费预计超过40亿澳元。"
         ],
-        "relevance": "节日出行高峰是航空公司、酒店和旅游品牌最重要的营销时段之一，坏天气一来，客服和危机沟通就变得非常关键。在澳洲做营销，可以留意这些品牌怎样在延误时安抚顾客、及时发布信息，这对你以后处理突发情况很有参考价值。",
+        "relevance": "“名义上创纪录、实际上没跑赢通胀”是理解今年澳洲消费者的关键：大家还在买，但更看重性价比。做营销时，与其单纯强调打折，不如讲清楚“值不值”，尤其是家居和食品这类最受关注的品类。",
         "phrase": {
-          "en": "the busiest travel day",
-          "zh": "出行最繁忙的一天，出行高峰日"
+          "en": "household budgets",
+          "zh": "家庭预算，家里的开支"
         }
       }
     },
     {
-      "category": "china",
-      "title_en": "More than half of China's population now uses generative AI, report says",
-      "title_zh": "报告：我国网民达11.34亿，生成式人工智能用户超7亿",
-      "search_zh": "中国互联网络信息中心 网民规模 11.34亿 互联网普及率 80.7% 生成式人工智能用户 7.11亿 40岁以上",
-      "summary_en": "China had 1.134 billion internet users by September 2026, according to a report released on 23 December by the China Internet Network Information Center (CNNIC). That means 80.7 percent of the population is now online. The report also found that 711 million people were using generative AI tools, up 18.1 percent from the end of 2025 and equal to more than half of the country's population. Older users are joining in too, with people aged 40 and above making up 35.7 percent of AI users, 5.4 percentage points more than at the end of 2025.",
-      "summary_zh": "据中国互联网络信息中心（CNNIC）12月23日发布的报告，截至2026年9月，我国网民规模达到11.34亿人。这意味着80.7%的人口已经在上网。报告还显示，生成式人工智能用户达到7.11亿人，比2025年底增长18.1%，相当于全国人口的一半以上。年纪大一些的用户也在加入，40岁及以上的人占AI用户的35.7%，比2025年底提高了5.4个百分点。",
-      "why_zh": "AI正在改变中国人上网、购物和获取信息的方式，这和做营销的你关系很大。“generative（生成式的）”和“percentage points（百分点）”在科技和商业报告里经常出现。",
+      "category": "world",
+      "title_en": "US box office passes $10 billion for the first time since 2019",
+      "title_zh": "北美年度票房自2019年以来首破100亿美元，圣诞档冲击纪录",
+      "search_zh": "北美票房 突破100亿美元 2019年以来首次 复仇者联盟：毁灭日 沙丘3 圣诞档 票房纪录 勇敢者游戏",
+      "summary_en": "Box office takings in the United States and Canada passed $10 billion for the year on 22 December, the first time the annual total has reached that level since 2019. The milestone was driven by Avengers: Doomsday and Dune: Part Three, which opened on the same weekend and produced the biggest domestic box office weekend on record. Avengers: Doomsday alone took about $365 million in North America in its first three days, a record opening. Industry forecasters say the Christmas weekend could now beat the holiday record of $296.7 million set in 2015, with Jumanji: Open World also opening on Christmas Day.",
+      "summary_zh": "12月22日，美国和加拿大今年的电影票房突破了100亿美元，这是自2019年以来年度总票房首次达到这一水平。推动这一里程碑的是《复仇者联盟：毁灭日》（Avengers: Doomsday）和《沙丘3》（Dune: Part Three），两部影片在同一个周末上映，创下了北美本土票房最高的周末纪录。仅《复仇者联盟：毁灭日》一部影片在北美上映头三天就收入约3.65亿美元，创下首映纪录。业内预测人士表示，今年的圣诞周末有望打破2015年创下的2.967亿美元假日纪录，《勇敢者游戏：开放世界》（Jumanji: Open World）也在圣诞节当天上映。",
+      "why_zh": "电影院人气回升是全球娱乐和消费行业的好消息，这些大片在澳洲也正在热映。“milestone（里程碑）”和“takings（收入，营业额）”在商业新闻里很常见。",
       "image": "",
       "image_credit": "",
-      "source": "Xinhua; China.org.cn; Malay Mail; TechNode; IBTimes; Daily AI Brief",
-      "url": "https://english.news.cn/20261223/b1d8bb0cda5c4e02a8a05c8e95d325ea/c.html",
+      "source": "Axios; The Washington Times; Anadolu Agency; Deadline; Variety; Gold Derby; Boxoffice Pro",
+      "url": "https://www.axios.com/2026/12/22/hollywood-domestic-box-office-10-billion",
       "vocab": [
         {
-          "word": "generative",
-          "phonetic": "/ˈdʒenərətɪv/",
-          "pos": "adj.",
-          "zh": "生成式的，能产生（内容）的",
-          "example": "The report also found that 711 million people were using generative AI tools, up 18.1 percent from the end of 2025 and equal to more than half of the country's population."
+          "word": "takings",
+          "phonetic": "/ˈteɪkɪŋz/",
+          "pos": "n.",
+          "zh": "收入，进账（常指营业收入）",
+          "example": "Box office takings in the United States and Canada passed $10 billion for the year on 22 December, the first time the annual total has reached that level since 2019."
         },
         {
-          "word": "percentage points",
-          "phonetic": "/pəˈsentɪdʒ pɔɪnts/",
+          "word": "milestone",
+          "phonetic": "/ˈmaɪlstəʊn/",
           "pos": "n.",
-          "zh": "百分点",
-          "example": "Older users are joining in too, with people aged 40 and above making up 35.7 percent of AI users, 5.4 percentage points more than at the end of 2025."
+          "zh": "里程碑，重要关口",
+          "example": "The milestone was driven by Avengers: Doomsday and Dune: Part Three, which opened on the same weekend and produced the biggest domestic box office weekend on record."
         }
       ],
       "explain": {
-        "one_liner": "中国上网的人越来越多，而且已经有超过一半的人在用AI工具了。",
+        "one_liner": "美国人又回到电影院了，今年票房是疫情以来第一次突破100亿美元。",
         "facts": [
           {
-            "icon": "🏛️",
-            "name": "中国互联网络信息中心",
-            "text": "简称CNNIC，12月23日发布了这份报告。"
+            "icon": "🎬",
+            "name": "100亿美元",
+            "text": "美国和加拿大今年的总票房，12月22日突破，是2019年以来第一次。"
           },
           {
-            "icon": "🌐",
-            "name": "11.34亿网民",
-            "text": "截至2026年9月的网民规模，互联网普及率80.7%。"
+            "icon": "🦸",
+            "name": "《复仇者联盟：毁灭日》",
+            "text": "上映头三天北美收入约3.65亿美元，创首映纪录。"
           },
           {
-            "icon": "🤖",
-            "name": "7.11亿AI用户",
-            "text": "生成式人工智能用户，比2025年底增长18.1%，超过全国人口一半。"
+            "icon": "🏜️",
+            "name": "《沙丘3》",
+            "text": "和《复联》同一个周末上映，两部一起创下最高周末票房纪录。"
           },
           {
-            "icon": "👩‍🦳",
-            "name": "40岁及以上",
-            "text": "占AI用户的35.7%，比2025年底提高5.4个百分点。"
+            "icon": "🎄",
+            "name": "圣诞周末",
+            "text": "有望打破2015年创下的2.967亿美元假日纪录。"
+          },
+          {
+            "icon": "🎲",
+            "name": "《勇敢者游戏：开放世界》",
+            "text": "圣诞节当天上映的新片。"
           }
         ],
         "relations": [
           {
-            "a": "互联网普及",
-            "b": "AI使用",
+            "a": "两部大片同周上映",
+            "b": "年度票房破100亿",
             "type": "cause",
-            "label": "上网的人多了，用AI的人也多了"
+            "label": "一起把总票房推过关口"
           },
           {
-            "a": "40岁及以上人群",
-            "b": "生成式AI",
+            "a": "电影院",
+            "b": "观众",
             "type": "good",
-            "label": "越来越多年长用户开始使用"
+            "label": "观众回到了影院"
           },
           {
-            "a": "2026年9月",
-            "b": "2025年底",
+            "a": "2026年",
+            "b": "2019年",
             "type": "neutral",
-            "label": "AI用户增长18.1%"
+            "label": "2019年以来第一次达到这个水平"
           }
         ],
         "points": [
-          "截至2026年9月，我国网民达11.34亿人。",
-          "互联网普及率为80.7%。",
-          "生成式AI用户达7.11亿人，超过全国人口一半。",
-          "40岁及以上用户的占比在上升。"
+          "北美年度票房自2019年以来首次突破100亿美元。",
+          "《复联：毁灭日》和《沙丘3》同周上映，创下最高周末票房。",
+          "《复联：毁灭日》首映约3.65亿美元，是新纪录。",
+          "今年圣诞周末可能打破2015年的假日票房纪录。"
         ],
-        "relevance": "越来越多中国消费者用AI来找信息、做比较，这会改变品牌被“看见”的方式。在澳洲做营销，如果你的客户是华人或中国游客，就要想一想：当他们问AI“澳洲买什么好”时，你的品牌会不会出现在答案里？",
+        "relevance": "两部大片同一天上映反而“一起赢”，说明大事件能把整个市场带热，这和营销里的“借势”很像。在澳洲做营销，可以留意品牌怎样借热门电影做联名、做社交话题，抓住大家假期去看电影的时机。",
         "phrase": {
-          "en": "join in",
-          "zh": "加入，参与进来"
+          "en": "for the first time since",
+          "zh": "自……以来第一次"
         }
       }
     },
     {
       "category": "australia",
-      "title_en": "Sydney Fish Market holds first Christmas seafood marathon at new home",
-      "title_zh": "悉尼鱼市场在新址迎来首个圣诞“36小时海鲜马拉松”",
-      "search_zh": "悉尼鱼市场 36小时海鲜马拉松 黑瓦特尔湾 新鱼市场 圣诞 大虾 生蚝",
-      "summary_en": "Sydney Fish Market held its famous 36-Hour Seafood Marathon this week, the first since the market moved to its new home at Blackwattle Bay in January 2026. Fishmongers began trading non-stop at 5am on 23 December and were due to close at 5pm on Christmas Eve. Organisers expected more than 100,000 visitors to come through the doors during the event. Prawns are traditionally the best-selling item, and oysters are also a popular choice for Christmas meals.",
-      "summary_zh": "悉尼鱼市场本周举行了著名的“36小时海鲜马拉松”，这是市场于2026年1月搬到黑瓦特尔湾（Blackwattle Bay）新址后的第一次。鱼贩们从12月23日早上5点开始不间断营业，计划在平安夜下午5点结束。主办方预计活动期间将有超过10万名顾客前来。大虾历来是卖得最好的海鲜，生蚝也是圣诞大餐的热门选择。",
-      "why_zh": "在澳洲，圣诞节吃海鲜是很多家庭的传统，悉尼鱼市场的通宵营业每年都上新闻。“non-stop（不间断的）”和“traditionally（传统上，历来）”在日常英语里都很实用。",
+      "title_en": "Sydney to Hobart fleet prepares for a tricky Boxing Day start",
+      "title_zh": "第81届悉尼—霍巴特帆船赛定于今天下午起航，风向多变海况颠簸",
+      "search_zh": "悉尼霍巴特帆船赛 第81届 节礼日 下午1点 悉尼港 气象局 雷暴 Tribeca LOYAL 冲线荣誉",
+      "summary_en": "The 81st Sydney to Hobart Yacht Race is due to start on Sydney Harbour at 1pm AEDT today, Boxing Day. At a briefing on Christmas Eve, the Bureau of Meteorology warned of changeable winds for the start, with showers and possible thunderstorms. However, forecasters said a low-pressure system off the New South Wales coast could change the wind direction, and crews should expect rough seas offshore. The supermaxi Tribeca LOYAL is the favourite to be first across the finish line in Hobart, a prize known as line honours.",
+      "summary_zh": "第81届悉尼—霍巴特帆船赛定于今天（节礼日）澳洲东部夏令时下午1点在悉尼港起航。在平安夜举行的简报会上，澳洲气象局提醒起航时风向多变，并伴有阵雨，可能出现雷暴。不过，预报员表示，新南威尔士州沿海的一个低压系统可能会改变风向，船员们在外海要做好迎接大浪的准备。超级大帆船Tribeca LOYAL被看好最先冲过霍巴特终点线，这一荣誉被称为“冲线荣誉”（line honours）。",
+      "why_zh": "悉尼—霍巴特帆船赛是澳洲节礼日最有名的传统之一，很多人会到悉尼港边或者在电视上看起航。“thunderstorms（雷暴）”和“line honours（冲线荣誉）”是天气和帆船新闻里的常用词。",
       "image": "",
       "image_credit": "",
-      "source": "Australian Traveller; Time Out Sydney; The Daily Scrum News; SBS News/AAP; Sydney Fish Market",
-      "url": "https://www.australiantraveller.com/nsw/sydney/sydney-fish-market-christmas-marathon/",
+      "source": "Rolex Sydney Hobart (Cruising Yacht Club of Australia); Sail-World; Live Sail Die; Nacionale; Picklebet; Australian Sailing",
+      "url": "https://rolexsydneyhobart.com/race/2026/news/pre-race/easterlies-possible-for-rolex-sydney-hobart-start/",
       "vocab": [
         {
-          "word": "non-stop",
-          "phonetic": "/ˌnɒnˈstɒp/",
-          "pos": "adv.",
-          "zh": "不间断地，连续不停地",
-          "example": "Fishmongers began trading non-stop at 5am on 23 December and were due to close at 5pm on Christmas Eve."
+          "word": "thunderstorms",
+          "phonetic": "/ˈθʌndəstɔːmz/",
+          "pos": "n.",
+          "zh": "雷暴，雷雨",
+          "example": "At a briefing on Christmas Eve, the Bureau of Meteorology warned of changeable winds for the start, with showers and possible thunderstorms."
         },
         {
-          "word": "traditionally",
-          "phonetic": "/trəˈdɪʃənəli/",
-          "pos": "adv.",
-          "zh": "传统上，历来",
-          "example": "Prawns are traditionally the best-selling item, and oysters are also a popular choice for Christmas meals."
+          "word": "line honours",
+          "phonetic": "/laɪn ˈɒnəz/",
+          "pos": "n.",
+          "zh": "（帆船赛）冲线荣誉，第一个到达终点",
+          "example": "The supermaxi Tribeca LOYAL is the favourite to be first across the finish line in Hobart, a prize known as line honours."
         }
       ],
       "explain": {
-        "one_liner": "悉尼人圣诞前一口气营业36小时的海鲜大集市，今年第一次在新鱼市场举行。",
+        "one_liner": "澳洲最有名的远洋帆船赛今天下午从悉尼港出发，天气有点难捉摸。",
         "facts": [
           {
-            "icon": "🐟",
-            "name": "36小时海鲜马拉松",
-            "text": "悉尼鱼市场每年圣诞前的通宵营业活动。"
+            "icon": "⛵",
+            "name": "悉尼—霍巴特帆船赛",
+            "text": "今年是第81届，每年节礼日从悉尼港出发，终点是塔斯马尼亚的霍巴特。"
           },
           {
-            "icon": "🏗️",
-            "name": "黑瓦特尔湾新址",
-            "text": "鱼市场2026年1月搬到这里，这是新址的第一次海鲜马拉松。"
+            "icon": "🕐",
+            "name": "下午1点",
+            "text": "按澳洲东部夏令时，今天下午1点起航。"
           },
           {
-            "icon": "⏰",
-            "name": "营业时间",
-            "text": "12月23日早上5点开始，计划平安夜下午5点结束。"
+            "icon": "🌦️",
+            "name": "气象局预测",
+            "text": "平安夜简报说起航时风向多变，有阵雨，可能有雷暴。"
           },
           {
-            "icon": "👥",
-            "name": "10万多人",
-            "text": "主办方预计的到访人数。"
+            "icon": "🌀",
+            "name": "低压系统",
+            "text": "新州沿海的低压可能改变风向，外海浪大。"
           },
           {
-            "icon": "🦐",
-            "name": "大虾和生蚝",
-            "text": "大虾历来卖得最好，生蚝也很受欢迎。"
+            "icon": "🏆",
+            "name": "Tribeca LOYAL",
+            "text": "超级大帆船，被看好拿冲线荣誉。"
           }
         ],
         "relations": [
           {
-            "a": "圣诞节",
-            "b": "海鲜需求",
+            "a": "低压系统",
+            "b": "风向",
             "type": "cause",
-            "label": "很多家庭圣诞要吃海鲜"
+            "label": "可能让风向发生变化"
           },
           {
-            "a": "新鱼市场",
-            "b": "海鲜马拉松",
+            "a": "大浪",
+            "b": "参赛船员",
+            "type": "bad",
+            "label": "让比赛更辛苦"
+          },
+          {
+            "a": "Tribeca LOYAL",
+            "b": "冲线荣誉",
             "type": "good",
-            "label": "第一次在新址举办"
-          },
-          {
-            "a": "大虾",
-            "b": "圣诞大餐",
-            "type": "neutral",
-            "label": "最受欢迎的选择"
+            "label": "被看好第一个到终点"
           }
         ],
         "points": [
-          "海鲜马拉松今年第一次在黑瓦特尔湾新址举行。",
-          "从12月23日早上5点一直营业到平安夜下午5点。",
-          "预计有超过10万人到访。",
-          "大虾是最畅销的海鲜。"
+          "第81届比赛定于今天下午1点从悉尼港起航。",
+          "气象局提醒起航时风向多变，可能有阵雨和雷暴。",
+          "低压系统可能改变风向，外海浪大。",
+          "Tribeca LOYAL被看好拿冲线荣誉。"
         ],
-        "relevance": "“36小时海鲜马拉松”本身就是一个成功的活动品牌，把一次促销变成了悉尼的圣诞传统。做营销的人可以学习它怎样用一个简单好记的名字和固定时间，年年吸引媒体报道和大量顾客。",
+        "relevance": "这场比赛的正式名称里就有赞助商Rolex，参赛船也常用赞助商命名（比如Tribeca LOYAL），是体育赞助营销的经典案例。在澳洲做营销，可以观察品牌怎样借助这样的全国性节日传统，提高曝光和好感度。",
         "phrase": {
-          "en": "come through the doors",
-          "zh": "（顾客）上门，光顾"
+          "en": "be due to",
+          "zh": "预定，按计划将要"
         }
       }
     }
