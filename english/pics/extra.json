@@ -14207,5 +14207,213 @@
         ]
       }
     ]
+  },
+  {
+    "id": "sports-more",
+    "added": "2026-12-27",
+    "name": "运动项目",
+    "icon": "🏆",
+    "prompt": "这个运动/东西怎么说？",
+    "items": [
+      {
+        "emoji": "🏈",
+        "w": "gridiron",
+        "ph": "/ˈɡrɪdaɪən/",
+        "pos": "n.",
+        "zh": "美式橄榄球",
+        "ex": "Gridiron is getting more popular in Australia.",
+        "tip": "澳洲人说 football 常指 AFL/footy，美式的叫 gridiron",
+        "accept": [
+          "gridiron",
+          "American football",
+          "NFL"
+        ],
+        "near": [
+          "lacrosse"
+        ]
+      },
+      {
+        "emoji": "🏀",
+        "w": "shoot hoops",
+        "ph": "/ˌʃuːt ˈhuːps/",
+        "pos": "phr.",
+        "zh": "投篮玩",
+        "ex": "Let's shoot hoops after work.",
+        "tip": "hoops 口语=篮球",
+        "accept": [
+          "shoot hoops",
+          "play basketball",
+          "hoops"
+        ],
+        "near": [
+          "softball"
+        ]
+      },
+      {
+        "emoji": "🏑",
+        "w": "field hockey",
+        "ph": "/ˈfiːld hɒki/",
+        "pos": "n.",
+        "zh": "曲棍球",
+        "ex": "The Hockeyroos are Australia's women's field hockey team.",
+        "tip": "澳洲说 hockey 默认指曲棍球",
+        "accept": [
+          "field hockey",
+          "hockey"
+        ],
+        "near": [
+          "ice hockey"
+        ]
+      },
+      {
+        "emoji": "🏒",
+        "w": "ice hockey",
+        "ph": "/ˈaɪs hɒki/",
+        "pos": "n.",
+        "zh": "冰球",
+        "ex": "Ice hockey is huge in Canada.",
+        "tip": "puck 冰球那个“饼”",
+        "accept": [
+          "ice hockey",
+          "hockey"
+        ],
+        "near": [
+          "field hockey"
+        ]
+      },
+      {
+        "emoji": "🥋",
+        "w": "martial arts",
+        "ph": "/ˌmɑːʃl ˈɑːts/",
+        "pos": "n.",
+        "zh": "武术",
+        "ex": "My son does martial arts on Saturdays.",
+        "tip": "black belt 黑带",
+        "accept": [
+          "martial arts",
+          "karate",
+          "taekwondo",
+          "judo"
+        ],
+        "near": [
+          "singlet"
+        ]
+      },
+      {
+        "emoji": "🥌",
+        "w": "curling",
+        "ph": "/ˈkɜːlɪŋ/",
+        "pos": "n.",
+        "zh": "冰壶",
+        "ex": "Curling looks easy but it's really tactical.",
+        "tip": "冬奥会项目；stone 冰壶石",
+        "accept": [
+          "curling",
+          "curling stone"
+        ],
+        "near": [
+          "ice hockey"
+        ]
+      },
+      {
+        "emoji": "🥍",
+        "w": "lacrosse",
+        "ph": "/ləˈkrɒs/",
+        "pos": "n.",
+        "zh": "长曲棍球",
+        "ex": "She played lacrosse at uni.",
+        "tip": "读音：la-CROSS",
+        "accept": [
+          "lacrosse"
+        ],
+        "near": [
+          "field hockey"
+        ]
+      },
+      {
+        "emoji": "🥎",
+        "w": "softball",
+        "ph": "/ˈsɒftbɔːl/",
+        "pos": "n.",
+        "zh": "垒球",
+        "ex": "Softball is like baseball with a bigger ball.",
+        "tip": "pitch 投球；innings 局",
+        "accept": [
+          "softball"
+        ],
+        "near": [
+          "shoot hoops"
+        ]
+      },
+      {
+        "emoji": "🥈",
+        "w": "runner-up",
+        "ph": "/ˌrʌnər ˈʌp/",
+        "pos": "n.",
+        "zh": "亚军",
+        "ex": "Australia finished runner-up in the final.",
+        "tip": "silver medal 银牌；come second 拿第二",
+        "accept": [
+          "runner-up",
+          "silver medal",
+          "second place",
+          "silver"
+        ],
+        "near": [
+          "bronze"
+        ]
+      },
+      {
+        "emoji": "🥉",
+        "w": "bronze",
+        "ph": "/brɒnz/",
+        "pos": "n.",
+        "zh": "铜牌；青铜",
+        "ex": "She took home bronze in Paris.",
+        "tip": "on the podium 上领奖台",
+        "accept": [
+          "bronze",
+          "bronze medal",
+          "third place"
+        ],
+        "near": [
+          "runner-up"
+        ]
+      },
+      {
+        "emoji": "🎽",
+        "w": "singlet",
+        "ph": "/ˈsɪŋɡlət/",
+        "pos": "n.",
+        "zh": "背心，运动背心",
+        "ex": "It's 38 degrees — I'm wearing a singlet.",
+        "tip": "澳洲说 singlet；美国 tank top",
+        "accept": [
+          "singlet",
+          "tank top",
+          "running vest"
+        ],
+        "near": [
+          "martial arts"
+        ]
+      },
+      {
+        "emoji": "🚵",
+        "w": "mountain biking",
+        "ph": "/ˈmaʊntən baɪkɪŋ/",
+        "pos": "n.",
+        "zh": "山地骑行",
+        "ex": "We went mountain biking in the Blue Mountains.",
+        "tip": "MTB 缩写；trail 小道",
+        "accept": [
+          "mountain biking",
+          "MTB",
+          "mountain bike"
+        ],
+        "near": [
+          "singlet"
+        ]
+      }
+    ]
   }
 ]
