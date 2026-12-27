@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T01:56:21+11:00",
+  "items": [
+    {
+      "category": "china",
+      "title_en": "Beijing opens its first metro line linking the capital with Hebei",
+      "title_zh": "京冀首条跨省地铁22号线开通，燕郊到通州约11分钟",
+      "search_zh": "北京地铁22号线 平谷线 开通 京冀首条跨省地铁 燕郊 红庙 通州 三河 1小时交通圈",
+      "summary_en": "Beijing Subway Line 22 began trial operations on 26 December, becoming the first metro line to connect the Chinese capital with neighbouring Hebei province. The line, which runs for about 78 kilometres with 20 stations, starts at Hongmiao near Beijing's central business district, passes through Tongzhou and the city of Sanhe in Hebei, and ends in Beijing's Pinggu district. It is expected to make commuting much easier for residents of Yanjiao in Hebei, with a ride from there to Beijing's sub-centre in Tongzhou taking about 11 minutes. Officials say the line brings Pinggu district into Beijing's \"one-hour\" commuting circle.",
+      "summary_zh": "北京地铁22号线于12月26日开通试运营，成为首条连接首都北京与邻近河北省的地铁线路。这条线路全长约78公里，设20座车站，西起北京CBD附近的红庙，途经通州区和河北三河市，东至北京平谷区。线路有望让河北燕郊居民的通勤轻松很多，从燕郊乘车到北京城市副中心通州只需约11分钟。官方表示，这条线路让平谷区迈入了北京的“1小时”通勤圈。",
+      "why_zh": "“跨城通勤”是大城市生活的共同话题，在悉尼、墨尔本也一样常见。“neighbouring（邻近的）”和“commuting（通勤）”是谈城市和生活时的高频词。",
+      "image": "",
+      "image_credit": "",
+      "source": "Xinhua (via MENAFN); Beijing Municipal Government; Sina (新浪新闻); 21st Century Business Herald (21财经); Particle; MetroMan; China.org.cn",
+      "url": "https://m.21jingji.com/article/20261227/herald/9054875c6f981d7193f7e6297ff0425f.html",
+      "vocab": [
+        {
+          "word": "neighbouring",
+          "phonetic": "/ˈneɪbərɪŋ/",
+          "pos": "adj.",
+          "zh": "邻近的，相邻的",
+          "example": "Beijing Subway Line 22 began trial operations on 26 December, becoming the first metro line to connect the Chinese capital with neighbouring Hebei province."
+        },
+        {
+          "word": "commuting",
+          "phonetic": "/kəˈmjuːtɪŋ/",
+          "pos": "n.",
+          "zh": "通勤（每天往返于住处和工作地）",
+          "example": "It is expected to make commuting much easier for residents of Yanjiao in Hebei, with a ride from there to Beijing's sub-centre in Tongzhou taking about 11 minutes."
+        }
+      ],
+      "explain": {
+        "one_liner": "北京修了一条直接开到河北的地铁，住在燕郊的人去北京上班方便多了。",
+        "facts": [
+          {
+            "icon": "🚇",
+            "name": "北京地铁22号线",
+            "text": "也叫平谷线，12月26日开通试运营，是第一条连接北京和河北的地铁。"
+          },
+          {
+            "icon": "📏",
+            "name": "约78公里、20座车站",
+            "text": "线路的长度和车站数量。"
+          },
+          {
+            "icon": "🗺️",
+            "name": "红庙—平谷",
+            "text": "西起北京CBD附近的红庙，经过通州和河北三河市，东到北京平谷区。"
+          },
+          {
+            "icon": "🏘️",
+            "name": "燕郊",
+            "text": "河北的一个地方，从这里坐地铁到北京城市副中心通州大约11分钟。"
+          },
+          {
+            "icon": "⏱️",
+            "name": "1小时通勤圈",
+            "text": "官方说，有了这条线，平谷区进入了北京的“1小时”通勤圈。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "22号线",
+            "b": "北京与河北",
+            "type": "good",
+            "label": "第一次用地铁连起来"
+          },
+          {
+            "a": "22号线开通",
+            "b": "燕郊居民通勤",
+            "type": "cause",
+            "label": "让通勤更轻松"
+          },
+          {
+            "a": "22号线",
+            "b": "平谷区",
+            "type": "good",
+            "label": "进入“1小时”通勤圈"
+          }
+        ],
+        "points": [
+          "22号线12月26日开通试运营，是京冀首条跨省地铁。",
+          "全长约78公里，设20座车站，从红庙一直到平谷。",
+          "燕郊到通州城市副中心大约只要11分钟。",
+          "官方说平谷区由此进入北京的“1小时”通勤圈。"
+        ],
+        "relevance": "交通线路一变，人们住哪里、在哪里消费也会跟着变，这正是营销人关注的“通勤人群”和“生活圈”。在澳洲也一样，新的地铁或轻轨开通后，沿线的商圈、房产和本地品牌往往会迎来新机会。",
+        "phrase": {
+          "en": "make commuting much easier",
+          "zh": "让通勤轻松很多"
+        }
+      }
+    },
+    {
+      "category": "australia",
+      "title_en": "Ravindra's career-best spell bowls Australia out for 228 in Boxing Day Test",
+      "title_zh": "节礼日测试赛第二天：拉钦·拉文德拉创生涯最佳，澳大利亚首局仅得228分",
+      "search_zh": "节礼日测试赛 第二天 澳大利亚 新西兰 228分 拉钦·拉文德拉 4个三柱门 康明斯 58分 墨尔本板球场",
+      "summary_en": "New Zealand spinner Rachin Ravindra took a career-best four wickets for 14 runs as Australia were bowled out for 228 on day two of the Boxing Day Test at the MCG yesterday. Pat Cummins was Australia's top scorer with 58 runs. In reply, New Zealand reached 109 for 3 at stumps, with Australia's bowlers taking late wickets to keep the match close. New Zealand, who already lead the series, trail by 119 runs going into day three.",
+      "summary_zh": "昨天是节礼日板球测试赛在墨尔本板球场（MCG）进行的第二天，新西兰旋转投手拉钦·拉文德拉（Rachin Ravindra）只丢14分就拿下4个三柱门，创下个人职业生涯最佳成绩，澳大利亚队第一局以228分全部出局。帕特·康明斯（Pat Cummins）以58分成为澳大利亚队得分最高的球员。随后新西兰队上场击球，收工时取得3个三柱门失守、109分的成绩，澳大利亚投手在临近收工时连拿三柱门，让比赛保持胶着。已在系列赛中领先的新西兰队，带着落后119分的局面进入第三天。",
+      "why_zh": "节礼日测试赛还在继续，这几天同事朋友聊板球的机会很多。“career-best（职业生涯最佳的）”和“trail（落后）”在体育新闻里非常常用。",
+      "image": "",
+      "image_credit": "",
+      "source": "ABC News; AP (via WRAL, Medicine Hat News, TBS News); ANI; Deccan Herald; Telangana Today; The Thursday Times; Stuff",
+      "url": "https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702",
+      "vocab": [
+        {
+          "word": "career-best",
+          "phonetic": "/kəˌrɪə ˈbest/",
+          "pos": "adj.",
+          "zh": "职业生涯最佳的",
+          "example": "New Zealand spinner Rachin Ravindra took a career-best four wickets for 14 runs as Australia were bowled out for 228 on day two of the Boxing Day Test at the MCG yesterday."
+        },
+        {
+          "word": "trail",
+          "phonetic": "/treɪl/",
+          "pos": "v.",
+          "zh": "（比赛中）落后",
+          "example": "New Zealand, who already lead the series, trail by 119 runs going into day three."
+        }
+      ],
+      "explain": {
+        "one_liner": "节礼日板球赛第二天，新西兰的旋转投手大发神威，把澳大利亚队228分就打出局了。",
+        "facts": [
+          {
+            "icon": "🌀",
+            "name": "拉钦·拉文德拉",
+            "text": "新西兰旋转投手，只丢14分拿下4个三柱门，是他的生涯最佳。"
+          },
+          {
+            "icon": "📉",
+            "name": "228分",
+            "text": "澳大利亚队第一局全部出局时的总分。"
+          },
+          {
+            "icon": "🏏",
+            "name": "帕特·康明斯",
+            "text": "澳大利亚队本局得分最高的球员，拿了58分。"
+          },
+          {
+            "icon": "📊",
+            "name": "109分、3个三柱门失守",
+            "text": "新西兰队第二天收工时的成绩。"
+          },
+          {
+            "icon": "➖",
+            "name": "落后119分",
+            "text": "新西兰队进入第三天时，还比澳大利亚少119分。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "拉文德拉",
+            "b": "澳大利亚击球手",
+            "type": "bad",
+            "label": "让澳大利亚只拿到228分"
+          },
+          {
+            "a": "康明斯",
+            "b": "澳大利亚队",
+            "type": "good",
+            "label": "贡献全队最高的58分"
+          },
+          {
+            "a": "澳大利亚投手",
+            "b": "新西兰队",
+            "type": "neutral",
+            "label": "临近收工连拿三柱门，比赛仍胶着"
+          }
+        ],
+        "points": [
+          "拉文德拉以4个三柱门只丢14分创生涯最佳。",
+          "澳大利亚第一局228分全部出局，康明斯得58分最多。",
+          "新西兰收工时3个三柱门失守、109分。",
+          "已在系列赛领先的新西兰还落后119分。"
+        ],
+        "relevance": "节礼日测试赛是澳洲夏天的“全民话题”，比赛越胶着，电视和社交媒体上的关注度就越高，品牌的赞助和广告也更有价值。能看懂“bowled out for 228”这类说法，聊天和写本地化内容时都更有底气。",
+        "phrase": {
+          "en": "keep the match close",
+          "zh": "让比赛保持胶着"
+        }
+      }
+    },
+    {
+      "category": "entertainment",
+      "title_en": "JJ Lin surprises Andy Lau's concert crowd by revealing they are distant relatives",
+      "title_zh": "林俊杰惊喜现身刘德华红馆演唱会，台上自曝两人是远房亲戚",
+      "search_zh": "林俊杰 刘德华 远房亲戚 红馆演唱会 冰雨 合唱 姨丈的堂哥",
+      "summary_en": "Singapore singer JJ Lin made a surprise appearance at Andy Lau's concert at the Hong Kong Coliseum on 26 December, and the two sang Lau's song \"Ice Rain\" together. On stage, Lin surprised the audience by revealing that he and Lau are distant relatives. He explained that the husband of Lau's wife's sister is a cousin of Lin's uncle, a family link so complicated that many netizens joked it made their heads spin. Lau said he had not known about the connection, and the story quickly became a hot topic on Chinese social media.",
+      "summary_zh": "12月26日，新加坡歌手林俊杰惊喜现身刘德华在香港红馆的演唱会，两人一起合唱了刘德华的歌曲《冰雨》。在台上，林俊杰自曝他和刘德华是远房亲戚，让观众十分意外。他解释说，刘德华太太的姐夫是自己姨丈的堂哥，这层关系绕得让不少网友直呼“头都晕了”。刘德华表示自己此前并不知道这层关系，这件事很快成为中文社交媒体上的热门话题。",
+      "why_zh": "明星“认亲”的趣闻轻松好玩，适合拿来和朋友聊天。“surprise appearance（惊喜现身）”和“distant relatives（远房亲戚）”在日常英语里很实用。",
+      "image": "",
+      "image_credit": "",
+      "source": "Tencent News (腾讯新闻); Sina (新浪新闻); Dimsum Daily; Weibo",
+      "url": "https://news.qq.com/rain/a/20261227A09NT200",
+      "vocab": [
+        {
+          "word": "surprise appearance",
+          "phonetic": "/səˈpraɪz əˈpɪərəns/",
+          "pos": "n.",
+          "zh": "惊喜现身，突然登场",
+          "example": "Singapore singer JJ Lin made a surprise appearance at Andy Lau's concert at the Hong Kong Coliseum on 26 December, and the two sang Lau's song \"Ice Rain\" together."
+        },
+        {
+          "word": "distant relatives",
+          "phonetic": "/ˈdɪstənt ˈrelətɪvz/",
+          "pos": "n.",
+          "zh": "远房亲戚",
+          "example": "On stage, Lin surprised the audience by revealing that he and Lau are distant relatives."
+        }
+      ]
+    }
+  ]
+}

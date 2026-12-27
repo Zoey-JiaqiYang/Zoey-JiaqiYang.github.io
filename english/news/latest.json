@@ -1,271 +1,215 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T01:55:42+11:00",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T01:56:21+11:00",
   "items": [
     {
       "category": "china",
-      "title_en": "China recovers final volume of 2,300-year-old silk manuscripts after 80 years in the US",
-      "title_zh": "流失美国约80年，2300年前的子弹库帛书最后一卷回归中国",
-      "search_zh": "子弹库帛书 第一卷 回归 国家文物局 战国帛书 三卷合璧 长沙",
-      "summary_en": "China has recovered the final volume of the Zidanku Silk Manuscripts, a text about 2,300 years old, after it spent around 80 years in the United States, the National Cultural Heritage Administration announced on 26 December. The manuscripts were looted from an ancient tomb in Changsha, in Hunan province, in 1942 and were illegally taken to the US in 1946. The other two volumes were returned in May 2025, so with this volume, which arrived in Beijing on 11 November, all three are finally reunited in China. They are the only known silk manuscripts from the Warring States period and the earliest silk manuscripts discovered in China so far.",
-      "summary_zh": "中国国家文物局12月26日宣布，中国已追回子弹库帛书的最后一卷，这份约有2300年历史的文献此前在美国流失了约80年。这批帛书于1942年在湖南长沙的一座古墓中被盗掘，1946年被非法带到美国。另外两卷已于2025年5月回归，而这一卷已在11月11日运抵北京，因此三卷帛书终于在中国重新合璧。它们是目前已知唯一的战国时期帛书，也是迄今在中国发现的最早的帛书。",
-      "why_zh": "流失文物回家是近年很受关注的文化话题，也常常在社交媒体上引发热议。“looted（被盗掘、被掠夺）”和“reunited（重新团聚、合璧）”在文化和新闻报道里很常见。",
+      "title_en": "Beijing opens its first metro line linking the capital with Hebei",
+      "title_zh": "京冀首条跨省地铁22号线开通，燕郊到通州约11分钟",
+      "search_zh": "北京地铁22号线 平谷线 开通 京冀首条跨省地铁 燕郊 红庙 通州 三河 1小时交通圈",
+      "summary_en": "Beijing Subway Line 22 began trial operations on 26 December, becoming the first metro line to connect the Chinese capital with neighbouring Hebei province. The line, which runs for about 78 kilometres with 20 stations, starts at Hongmiao near Beijing's central business district, passes through Tongzhou and the city of Sanhe in Hebei, and ends in Beijing's Pinggu district. It is expected to make commuting much easier for residents of Yanjiao in Hebei, with a ride from there to Beijing's sub-centre in Tongzhou taking about 11 minutes. Officials say the line brings Pinggu district into Beijing's \"one-hour\" commuting circle.",
+      "summary_zh": "北京地铁22号线于12月26日开通试运营，成为首条连接首都北京与邻近河北省的地铁线路。这条线路全长约78公里，设20座车站，西起北京CBD附近的红庙，途经通州区和河北三河市，东至北京平谷区。线路有望让河北燕郊居民的通勤轻松很多，从燕郊乘车到北京城市副中心通州只需约11分钟。官方表示，这条线路让平谷区迈入了北京的“1小时”通勤圈。",
+      "why_zh": "“跨城通勤”是大城市生活的共同话题，在悉尼、墨尔本也一样常见。“neighbouring（邻近的）”和“commuting（通勤）”是谈城市和生活时的高频词。",
       "image": "",
       "image_credit": "",
-      "source": "Xinhua; CGTN; China Daily; The Star; The Paper (澎湃新闻); NetEase (网易); Sina",
-      "url": "https://www.chinadaily.com.cn/a/202612/26/WS6b2f3ff6e4b03ebf851a4877.html",
+      "source": "Xinhua (via MENAFN); Beijing Municipal Government; Sina (新浪新闻); 21st Century Business Herald (21财经); Particle; MetroMan; China.org.cn",
+      "url": "https://m.21jingji.com/article/20261227/herald/9054875c6f981d7193f7e6297ff0425f.html",
       "vocab": [
         {
-          "word": "looted",
-          "phonetic": "/ˈluːtɪd/",
-          "pos": "v.",
-          "zh": "（被）抢劫，（被）盗掘",
-          "example": "The manuscripts were looted from an ancient tomb in Changsha, in Hunan province, in 1942 and were illegally taken to the US in 1946."
-        },
-        {
-          "word": "reunited",
-          "phonetic": "/ˌriːjuːˈnaɪtɪd/",
-          "pos": "v.",
-          "zh": "（使）重新团聚，重新合在一起",
-          "example": "The other two volumes were returned in May 2025, so with this volume, which arrived in Beijing on 11 November, all three are finally reunited in China."
-        }
-      ],
-      "explain": {
-        "one_liner": "一套2000多年前写在丝绸上的古书，在国外漂泊了约80年，最后一卷也终于回家了。",
-        "facts": [
-          {
-            "icon": "📜",
-            "name": "子弹库帛书",
-            "text": "写在丝绸上的古代文献，约有2300年历史，一共三卷。"
-          },
-          {
-            "icon": "🏛️",
-            "name": "国家文物局",
-            "text": "中国负责文物工作的政府部门，12月26日宣布了这个消息。"
-          },
-          {
-            "icon": "⛏️",
-            "name": "1942年 / 1946年",
-            "text": "1942年在湖南长沙的古墓被盗掘，1946年被非法带到美国。"
-          },
-          {
-            "icon": "✈️",
-            "name": "11月11日",
-            "text": "最后这一卷在这一天运抵北京。"
-          },
-          {
-            "icon": "🧩",
-            "name": "三卷合璧",
-            "text": "另外两卷2025年5月已经回归，现在三卷终于凑齐。"
-          }
-        ],
-        "relations": [
-          {
-            "a": "盗墓",
-            "b": "帛书流失海外",
-            "type": "cause",
-            "label": "导致帛书被带出中国"
-          },
-          {
-            "a": "最后一卷回归",
-            "b": "三卷合璧",
-            "type": "good",
-            "label": "让整套帛书重新完整"
-          },
-          {
-            "a": "美国",
-            "b": "中国",
-            "type": "neutral",
-            "label": "帛书从美国回到中国"
-          }
-        ],
-        "points": [
-          "子弹库帛书的最后一卷在美国流失约80年后回到中国。",
-          "帛书1942年被盗掘，1946年被非法带到美国。",
-          "另外两卷2025年5月已回归，现在三卷合璧。",
-          "它是唯一已知的战国帛书，也是中国目前发现最早的帛书。"
-        ],
-        "relevance": "“国宝回家”这类故事很容易引发情感共鸣，也是博物馆、文旅和文创品牌常用的话题。在澳洲做营销、面向华人客户时，了解这些文化热点，能帮你更好地把握大家关心什么、为什么会被打动。",
-        "phrase": {
-          "en": "so far",
-          "zh": "到目前为止，迄今"
-        }
-      }
-    },
-    {
-      "category": "markets",
-      "title_en": "Boxing Day sales get off to a quieter start as discounting stretches over weeks",
-      "title_zh": "澳洲节礼日大促开局冷清，折扣季被拉长到近五周",
-      "search_zh": "节礼日 大促 墨尔本 Bourke Street Mall Myer David Jones 排队 冷清 黑色星期五 提前打折",
-      "summary_en": "Australia's Boxing Day sales got off to a quieter start than in past years, with only small groups of shoppers waiting outside Myer and David Jones in Melbourne's Bourke Street Mall when the stores opened at 7am. There were still some queues, but reports said the frenzied crowds of previous years were missing. Retail experts say one reason is that many retailers now begin discounting much earlier, turning what used to be a week of sales into a period of nearly five weeks that starts with Black Friday. David Jones, which is in administration, is trading through the sales, but for some of its stores this will be their last Boxing Day before they close.",
-      "summary_zh": "澳洲节礼日大促的开局比往年冷清，墨尔本Bourke Street Mall的Myer和David Jones早上7点开门时，门外只有一小群顾客在等候。虽然仍有一些人排队，但报道称往年那种疯狂抢购的人潮不见了。零售专家表示，原因之一是如今很多零售商更早开始打折，让原本一周左右的促销期变成了从“黑色星期五”开始、长达近五周的折扣季。正处于破产管理中的David Jones照常参加大促，但对它的部分门店来说，这将是关门前的最后一个节礼日。",
-      "why_zh": "节礼日排长队曾经是澳洲的“年度画面”，现在消费者的购物习惯正在改变，这对做营销的人很有参考价值。“frenzied（疯狂的）”和“in administration（进入破产管理）”是零售和商业新闻里的常用词。",
-      "image": "",
-      "image_credit": "",
-      "source": "ABC News; The Age (via Head Topics); Matrix News; World Today Journal; SmartCompany; Nacionale",
-      "url": "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548",
-      "vocab": [
-        {
-          "word": "frenzied",
-          "phonetic": "/ˈfrenzid/",
+          "word": "neighbouring",
+          "phonetic": "/ˈneɪbərɪŋ/",
           "pos": "adj.",
-          "zh": "疯狂的，狂热的",
-          "example": "There were still some queues, but reports said the frenzied crowds of previous years were missing."
+          "zh": "邻近的，相邻的",
+          "example": "Beijing Subway Line 22 began trial operations on 26 December, becoming the first metro line to connect the Chinese capital with neighbouring Hebei province."
         },
         {
-          "word": "administration",
-          "phonetic": "/ədˌmɪnɪˈstreɪʃn/",
+          "word": "commuting",
+          "phonetic": "/kəˈmjuːtɪŋ/",
           "pos": "n.",
-          "zh": "（in administration）破产管理，由管理人接管",
-          "example": "David Jones, which is in administration, is trading through the sales, but for some of its stores this will be their last Boxing Day before they close."
+          "zh": "通勤（每天往返于住处和工作地）",
+          "example": "It is expected to make commuting much easier for residents of Yanjiao in Hebei, with a ride from there to Beijing's sub-centre in Tongzhou taking about 11 minutes."
         }
       ],
       "explain": {
-        "one_liner": "今年节礼日一早，商场门口排长队的场面少了很多，因为大家早就在各种提前打折里买过了。",
+        "one_liner": "北京修了一条直接开到河北的地铁，住在燕郊的人去北京上班方便多了。",
         "facts": [
           {
-            "icon": "🛍️",
-            "name": "Bourke Street Mall",
-            "text": "墨尔本市中心的购物街，Myer和David Jones两家百货都在这里。"
+            "icon": "🚇",
+            "name": "北京地铁22号线",
+            "text": "也叫平谷线，12月26日开通试运营，是第一条连接北京和河北的地铁。"
           },
           {
-            "icon": "🕖",
-            "name": "早上7点",
-            "text": "两家百货开门时，门口只有一小群人在等。"
+            "icon": "📏",
+            "name": "约78公里、20座车站",
+            "text": "线路的长度和车站数量。"
           },
           {
-            "icon": "📆",
-            "name": "近五周的折扣季",
-            "text": "零售专家说，促销从“黑色星期五”就开始了，不再只有节礼日那一周。"
+            "icon": "🗺️",
+            "name": "红庙—平谷",
+            "text": "西起北京CBD附近的红庙，经过通州和河北三河市，东到北京平谷区。"
           },
           {
-            "icon": "🏬",
-            "name": "David Jones",
-            "text": "澳洲老牌百货，正处于破产管理中，部分门店即将关闭。"
+            "icon": "🏘️",
+            "name": "燕郊",
+            "text": "河北的一个地方，从这里坐地铁到北京城市副中心通州大约11分钟。"
+          },
+          {
+            "icon": "⏱️",
+            "name": "1小时通勤圈",
+            "text": "官方说，有了这条线，平谷区进入了北京的“1小时”通勤圈。"
           }
         ],
         "relations": [
           {
-            "a": "提前打折",
-            "b": "节礼日人潮",
+            "a": "22号线",
+            "b": "北京与河北",
+            "type": "good",
+            "label": "第一次用地铁连起来"
+          },
+          {
+            "a": "22号线开通",
+            "b": "燕郊居民通勤",
             "type": "cause",
-            "label": "让节礼日当天没那么挤了"
+            "label": "让通勤更轻松"
           },
           {
-            "a": "黑色星期五",
-            "b": "节礼日",
-            "type": "bad",
-            "label": "抢走了一部分节礼日的风头"
-          },
-          {
-            "a": "破产管理",
-            "b": "David Jones门店",
-            "type": "bad",
-            "label": "部分门店将关闭"
+            "a": "22号线",
+            "b": "平谷区",
+            "type": "good",
+            "label": "进入“1小时”通勤圈"
           }
         ],
         "points": [
-          "今年节礼日开门时排队的人比往年少。",
-          "仍有人排队，但没有了往年那种疯狂人潮。",
-          "专家说原因之一是零售商提前打折，折扣季拉长到近五周。",
-          "破产管理中的David Jones照常营业，但部分门店即将关门。"
+          "22号线12月26日开通试运营，是京冀首条跨省地铁。",
+          "全长约78公里，设20座车站，从红庙一直到平谷。",
+          "燕郊到通州城市副中心大约只要11分钟。",
+          "官方说平谷区由此进入北京的“1小时”通勤圈。"
         ],
-        "relevance": "当打折变成持续好几周的“常态”，单靠“节礼日大促”这个噱头已经不够吸引人了。做营销时要考虑怎样在漫长的折扣季里保持热度，比如分阶段推活动、突出独家或限量，而不是只押宝某一天。",
+        "relevance": "交通线路一变，人们住哪里、在哪里消费也会跟着变，这正是营销人关注的“通勤人群”和“生活圈”。在澳洲也一样，新的地铁或轻轨开通后，沿线的商圈、房产和本地品牌往往会迎来新机会。",
         "phrase": {
-          "en": "get off to a quieter start",
-          "zh": "开局比较冷清"
+          "en": "make commuting much easier",
+          "zh": "让通勤轻松很多"
         }
       }
     },
     {
       "category": "australia",
-      "title_en": "Rain cuts short Boxing Day Test day one as Jamieson equals Hadlee's record",
-      "title_zh": "节礼日板球测试赛首日遇雨提前收工，新西兰快投手贾米森追平哈德利纪录",
-      "search_zh": "节礼日测试赛 墨尔本板球场 澳大利亚 新西兰 第一天 下雨 贾米森 100个三柱门 哈德利 特拉维斯·黑德",
-      "summary_en": "Rain cut short the first day of the Boxing Day Test between Australia and New Zealand at the Melbourne Cricket Ground (MCG) yesterday. After losing early wickets, Australia had reached 3 for 81 when stumps were called. New Zealand fast bowler Kyle Jamieson dismissed Travis Head for 48 to claim his 100th Test wicket. Jamieson's milestone equalled Sir Richard Hadlee's record as the fastest New Zealander to 100 Test wickets.",
-      "summary_zh": "昨天，澳大利亚对新西兰的节礼日板球测试赛在墨尔本板球场（MCG）开打，首日比赛因下雨被迫提前结束。在开局丢掉几个三柱门之后，澳大利亚队在当天收工时取得3个三柱门失守、81分的成绩。新西兰快速投手凯尔·贾米森（Kyle Jamieson）让特拉维斯·黑德（Travis Head）在拿到48分时出局，收获了自己测试赛生涯的第100个三柱门。贾米森借此追平了理查德·哈德利爵士（Sir Richard Hadlee）保持的新西兰球员最快达到100个测试赛三柱门的纪录。",
-      "why_zh": "节礼日测试赛是澳洲夏天最受关注的体育赛事之一，同事朋友聊天常会提到。“cut short（提前结束、缩短）”和“milestone（里程碑）”在体育和日常英语里都很常用。",
+      "title_en": "Ravindra's career-best spell bowls Australia out for 228 in Boxing Day Test",
+      "title_zh": "节礼日测试赛第二天：拉钦·拉文德拉创生涯最佳，澳大利亚首局仅得228分",
+      "search_zh": "节礼日测试赛 第二天 澳大利亚 新西兰 228分 拉钦·拉文德拉 4个三柱门 康明斯 58分 墨尔本板球场",
+      "summary_en": "New Zealand spinner Rachin Ravindra took a career-best four wickets for 14 runs as Australia were bowled out for 228 on day two of the Boxing Day Test at the MCG yesterday. Pat Cummins was Australia's top scorer with 58 runs. In reply, New Zealand reached 109 for 3 at stumps, with Australia's bowlers taking late wickets to keep the match close. New Zealand, who already lead the series, trail by 119 runs going into day three.",
+      "summary_zh": "昨天是节礼日板球测试赛在墨尔本板球场（MCG）进行的第二天，新西兰旋转投手拉钦·拉文德拉（Rachin Ravindra）只丢14分就拿下4个三柱门，创下个人职业生涯最佳成绩，澳大利亚队第一局以228分全部出局。帕特·康明斯（Pat Cummins）以58分成为澳大利亚队得分最高的球员。随后新西兰队上场击球，收工时取得3个三柱门失守、109分的成绩，澳大利亚投手在临近收工时连拿三柱门，让比赛保持胶着。已在系列赛中领先的新西兰队，带着落后119分的局面进入第三天。",
+      "why_zh": "节礼日测试赛还在继续，这几天同事朋友聊板球的机会很多。“career-best（职业生涯最佳的）”和“trail（落后）”在体育新闻里非常常用。",
       "image": "",
       "image_credit": "",
-      "source": "ABC News; The Canberra Times; WION; The Thursday Times; CricTracker; Yahoo Sports; SportsTak",
-      "url": "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586",
+      "source": "ABC News; AP (via WRAL, Medicine Hat News, TBS News); ANI; Deccan Herald; Telangana Today; The Thursday Times; Stuff",
+      "url": "https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702",
       "vocab": [
         {
-          "word": "cut short",
-          "phonetic": "/kʌt ʃɔːt/",
-          "pos": "phr. v.",
-          "zh": "使提前结束，缩短",
-          "example": "Rain cut short the first day of the Boxing Day Test between Australia and New Zealand at the Melbourne Cricket Ground (MCG) yesterday."
+          "word": "career-best",
+          "phonetic": "/kəˌrɪə ˈbest/",
+          "pos": "adj.",
+          "zh": "职业生涯最佳的",
+          "example": "New Zealand spinner Rachin Ravindra took a career-best four wickets for 14 runs as Australia were bowled out for 228 on day two of the Boxing Day Test at the MCG yesterday."
         },
         {
-          "word": "equalling",
-          "phonetic": "/ˈiːkwəlɪŋ/",
+          "word": "trail",
+          "phonetic": "/treɪl/",
           "pos": "v.",
-          "zh": "追平，与……相等",
-          "example": "Jamieson's milestone equalled Sir Richard Hadlee's record as the fastest New Zealander to 100 Test wickets."
+          "zh": "（比赛中）落后",
+          "example": "New Zealand, who already lead the series, trail by 119 runs going into day three."
         }
       ],
       "explain": {
-        "one_liner": "节礼日板球大赛第一天被雨水打断，新西兰投手贾米森却在这天追平了一项老纪录。",
+        "one_liner": "节礼日板球赛第二天，新西兰的旋转投手大发神威，把澳大利亚队228分就打出局了。",
         "facts": [
           {
-            "icon": "🏏",
-            "name": "节礼日测试赛",
-            "text": "每年节礼日在墨尔本板球场（MCG）开打的板球测试赛，今年是澳大利亚对新西兰。"
+            "icon": "🌀",
+            "name": "拉钦·拉文德拉",
+            "text": "新西兰旋转投手，只丢14分拿下4个三柱门，是他的生涯最佳。"
           },
           {
-            "icon": "🌧️",
-            "name": "下雨",
-            "text": "首日比赛因雨提前结束。"
+            "icon": "📉",
+            "name": "228分",
+            "text": "澳大利亚队第一局全部出局时的总分。"
+          },
+          {
+            "icon": "🏏",
+            "name": "帕特·康明斯",
+            "text": "澳大利亚队本局得分最高的球员，拿了58分。"
           },
           {
             "icon": "📊",
-            "name": "3个三柱门失守、81分",
-            "text": "澳大利亚队首日收工时的成绩，意思是丢了3个出局、得了81分。"
+            "name": "109分、3个三柱门失守",
+            "text": "新西兰队第二天收工时的成绩。"
           },
           {
-            "icon": "🎯",
-            "name": "凯尔·贾米森",
-            "text": "新西兰快速投手，让黑德出局，拿下测试赛第100个三柱门。"
-          },
-          {
-            "icon": "🏆",
-            "name": "理查德·哈德利爵士",
-            "text": "新西兰板球传奇，保持着新西兰球员最快达到100个测试赛三柱门的纪录，现在贾米森追平了。"
+            "icon": "➖",
+            "name": "落后119分",
+            "text": "新西兰队进入第三天时，还比澳大利亚少119分。"
           }
         ],
         "relations": [
           {
-            "a": "下雨",
-            "b": "首日比赛",
+            "a": "拉文德拉",
+            "b": "澳大利亚击球手",
             "type": "bad",
-            "label": "让比赛提前结束"
+            "label": "让澳大利亚只拿到228分"
           },
           {
-            "a": "贾米森",
-            "b": "哈德利的纪录",
+            "a": "康明斯",
+            "b": "澳大利亚队",
             "type": "good",
-            "label": "纪录被追平"
+            "label": "贡献全队最高的58分"
           },
           {
-            "a": "贾米森",
-            "b": "特拉维斯·黑德",
+            "a": "澳大利亚投手",
+            "b": "新西兰队",
             "type": "neutral",
-            "label": "让黑德在48分时出局"
+            "label": "临近收工连拿三柱门，比赛仍胶着"
           }
         ],
         "points": [
-          "节礼日测试赛首日因雨提前结束。",
-          "澳大利亚丢了几个早期三柱门，收工时3个三柱门失守、81分。",
-          "贾米森让黑德出局，拿下第100个测试赛三柱门。",
-          "他追平了哈德利的新西兰最快纪录。"
+          "拉文德拉以4个三柱门只丢14分创生涯最佳。",
+          "澳大利亚第一局228分全部出局，康明斯得58分最多。",
+          "新西兰收工时3个三柱门失守、109分。",
+          "已在系列赛领先的新西兰还落后119分。"
         ],
-        "relevance": "节礼日测试赛是澳洲最重要的体育营销舞台之一，现场和电视观众都很多，很多品牌会围绕它做广告和社交内容。了解比赛的基本说法（比如“3 for 81”），能让你在工作中更自然地参与这些话题，也更懂本地观众。",
+        "relevance": "节礼日测试赛是澳洲夏天的“全民话题”，比赛越胶着，电视和社交媒体上的关注度就越高，品牌的赞助和广告也更有价值。能看懂“bowled out for 228”这类说法，聊天和写本地化内容时都更有底气。",
         "phrase": {
-          "en": "stumps were called",
-          "zh": "（板球）当天比赛结束、收工"
+          "en": "keep the match close",
+          "zh": "让比赛保持胶着"
         }
       }
+    },
+    {
+      "category": "entertainment",
+      "title_en": "JJ Lin surprises Andy Lau's concert crowd by revealing they are distant relatives",
+      "title_zh": "林俊杰惊喜现身刘德华红馆演唱会，台上自曝两人是远房亲戚",
+      "search_zh": "林俊杰 刘德华 远房亲戚 红馆演唱会 冰雨 合唱 姨丈的堂哥",
+      "summary_en": "Singapore singer JJ Lin made a surprise appearance at Andy Lau's concert at the Hong Kong Coliseum on 26 December, and the two sang Lau's song \"Ice Rain\" together. On stage, Lin surprised the audience by revealing that he and Lau are distant relatives. He explained that the husband of Lau's wife's sister is a cousin of Lin's uncle, a family link so complicated that many netizens joked it made their heads spin. Lau said he had not known about the connection, and the story quickly became a hot topic on Chinese social media.",
+      "summary_zh": "12月26日，新加坡歌手林俊杰惊喜现身刘德华在香港红馆的演唱会，两人一起合唱了刘德华的歌曲《冰雨》。在台上，林俊杰自曝他和刘德华是远房亲戚，让观众十分意外。他解释说，刘德华太太的姐夫是自己姨丈的堂哥，这层关系绕得让不少网友直呼“头都晕了”。刘德华表示自己此前并不知道这层关系，这件事很快成为中文社交媒体上的热门话题。",
+      "why_zh": "明星“认亲”的趣闻轻松好玩，适合拿来和朋友聊天。“surprise appearance（惊喜现身）”和“distant relatives（远房亲戚）”在日常英语里很实用。",
+      "image": "",
+      "image_credit": "",
+      "source": "Tencent News (腾讯新闻); Sina (新浪新闻); Dimsum Daily; Weibo",
+      "url": "https://news.qq.com/rain/a/20261227A09NT200",
+      "vocab": [
+        {
+          "word": "surprise appearance",
+          "phonetic": "/səˈpraɪz əˈpɪərəns/",
+          "pos": "n.",
+          "zh": "惊喜现身，突然登场",
+          "example": "Singapore singer JJ Lin made a surprise appearance at Andy Lau's concert at the Hong Kong Coliseum on 26 December, and the two sang Lau's song \"Ice Rain\" together."
+        },
+        {
+          "word": "distant relatives",
+          "phonetic": "/ˈdɪstənt ˈrelətɪvz/",
+          "pos": "n.",
+          "zh": "远房亲戚",
+          "example": "On stage, Lin surprised the audience by revealing that he and Lau are distant relatives."
+        }
+      ]
     }
   ]
 }
