@@ -14415,5 +14415,197 @@
         ]
       }
     ]
+  },
+  {
+    "id": "zoo-animals",
+    "added": "2026-12-28",
+    "name": "动物园里",
+    "icon": "🦒",
+    "prompt": "这个动物叫什么？",
+    "items": [
+      {
+        "emoji": "🦏",
+        "w": "rhino",
+        "ph": "/ˈraɪnəʊ/",
+        "pos": "n.",
+        "zh": "犀牛",
+        "ex": "We saw a rhino at Dubbo zoo.",
+        "tip": "全称 rhinoceros /raɪˈnɒsərəs/",
+        "accept": [
+          "rhino",
+          "rhinoceros"
+        ],
+        "near": [
+          "hippo"
+        ]
+      },
+      {
+        "emoji": "🦛",
+        "w": "hippo",
+        "ph": "/ˈhɪpəʊ/",
+        "pos": "n.",
+        "zh": "河马",
+        "ex": "Hippos spend most of the day in water.",
+        "tip": "全称 hippopotamus",
+        "accept": [
+          "hippo",
+          "hippopotamus"
+        ],
+        "near": [
+          "rhino"
+        ]
+      },
+      {
+        "emoji": "🦒",
+        "w": "giraffe",
+        "ph": "/dʒəˈrɑːf/",
+        "pos": "n.",
+        "zh": "长颈鹿",
+        "ex": "Taronga has giraffes with harbour views.",
+        "tip": "重音在第二音节 ji-RAFF",
+        "accept": [
+          "giraffe"
+        ],
+        "near": [
+          "zebra"
+        ]
+      },
+      {
+        "emoji": "🦓",
+        "w": "zebra",
+        "ph": "/ˈzebrə/",
+        "pos": "n.",
+        "zh": "斑马",
+        "ex": "A zebra crossing is a pedestrian crossing.",
+        "tip": "澳/英读 ZEB-ra，美读 ZEE-bra；zebra crossing 斑马线",
+        "accept": [
+          "zebra"
+        ],
+        "near": [
+          "giraffe"
+        ]
+      },
+      {
+        "emoji": "🦍",
+        "w": "gorilla",
+        "ph": "/ɡəˈrɪlə/",
+        "pos": "n.",
+        "zh": "大猩猩",
+        "ex": "The gorilla was beating its chest.",
+        "tip": "和 guerrilla（游击队）同音",
+        "accept": [
+          "gorilla"
+        ],
+        "near": [
+          "sloth"
+        ]
+      },
+      {
+        "emoji": "🦥",
+        "w": "sloth",
+        "ph": "/sləʊθ/",
+        "pos": "n.",
+        "zh": "树懒；懒惰",
+        "ex": "I was a total sloth all weekend.",
+        "tip": "也指“懒惰”（七宗罪之一）",
+        "accept": [
+          "sloth"
+        ],
+        "near": [
+          "gorilla"
+        ]
+      },
+      {
+        "emoji": "🦔",
+        "w": "hedgehog",
+        "ph": "/ˈhedʒhɒɡ/",
+        "pos": "n.",
+        "zh": "刺猬",
+        "ex": "Hedgehogs aren't native to Australia.",
+        "tip": "澳洲本土有刺的是 echidna 针鼹",
+        "accept": [
+          "hedgehog"
+        ],
+        "near": [
+          "badger"
+        ]
+      },
+      {
+        "emoji": "🦡",
+        "w": "badger",
+        "ph": "/ˈbædʒə/",
+        "pos": "n./v.",
+        "zh": "獾；纠缠",
+        "ex": "Stop badgering me about the report!",
+        "tip": "动词 badger = 一再纠缠催促",
+        "accept": [
+          "badger"
+        ],
+        "near": [
+          "hedgehog"
+        ]
+      },
+      {
+        "emoji": "🦦",
+        "w": "otter",
+        "ph": "/ˈɒtə/",
+        "pos": "n.",
+        "zh": "水獭",
+        "ex": "Otters hold hands while they sleep.",
+        "tip": "sea otter 海獭",
+        "accept": [
+          "otter",
+          "sea otter"
+        ],
+        "near": [
+          "beaver"
+        ]
+      },
+      {
+        "emoji": "🦫",
+        "w": "beaver",
+        "ph": "/ˈbiːvə/",
+        "pos": "n.",
+        "zh": "河狸",
+        "ex": "She works like an eager beaver.",
+        "tip": "eager beaver = 特别卖力的人",
+        "accept": [
+          "beaver"
+        ],
+        "near": [
+          "otter"
+        ]
+      },
+      {
+        "emoji": "🦝",
+        "w": "raccoon",
+        "ph": "/rəˈkuːn/",
+        "pos": "n.",
+        "zh": "浣熊",
+        "ex": "Raccoons raid bins in North America.",
+        "tip": "澳洲翻垃圾的是 possum 或 ibis（bin chicken）",
+        "accept": [
+          "raccoon"
+        ],
+        "near": [
+          "skunk"
+        ]
+      },
+      {
+        "emoji": "🦨",
+        "w": "skunk",
+        "ph": "/skʌŋk/",
+        "pos": "n.",
+        "zh": "臭鼬",
+        "ex": "Something smells like skunk in here.",
+        "tip": "drunk as a skunk = 烂醉",
+        "accept": [
+          "skunk"
+        ],
+        "near": [
+          "raccoon"
+        ]
+      }
+    ]
   }
 ]
