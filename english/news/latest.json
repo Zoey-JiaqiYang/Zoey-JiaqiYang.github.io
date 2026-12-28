@@ -1,215 +1,281 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T01:56:21+11:00",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T01:58:15+11:00",
   "items": [
     {
-      "category": "china",
-      "title_en": "Beijing opens its first metro line linking the capital with Hebei",
-      "title_zh": "京冀首条跨省地铁22号线开通，燕郊到通州约11分钟",
-      "search_zh": "北京地铁22号线 平谷线 开通 京冀首条跨省地铁 燕郊 红庙 通州 三河 1小时交通圈",
-      "summary_en": "Beijing Subway Line 22 began trial operations on 26 December, becoming the first metro line to connect the Chinese capital with neighbouring Hebei province. The line, which runs for about 78 kilometres with 20 stations, starts at Hongmiao near Beijing's central business district, passes through Tongzhou and the city of Sanhe in Hebei, and ends in Beijing's Pinggu district. It is expected to make commuting much easier for residents of Yanjiao in Hebei, with a ride from there to Beijing's sub-centre in Tongzhou taking about 11 minutes. Officials say the line brings Pinggu district into Beijing's \"one-hour\" commuting circle.",
-      "summary_zh": "北京地铁22号线于12月26日开通试运营，成为首条连接首都北京与邻近河北省的地铁线路。这条线路全长约78公里，设20座车站，西起北京CBD附近的红庙，途经通州区和河北三河市，东至北京平谷区。线路有望让河北燕郊居民的通勤轻松很多，从燕郊乘车到北京城市副中心通州只需约11分钟。官方表示，这条线路让平谷区迈入了北京的“1小时”通勤圈。",
-      "why_zh": "“跨城通勤”是大城市生活的共同话题，在悉尼、墨尔本也一样常见。“neighbouring（邻近的）”和“commuting（通勤）”是谈城市和生活时的高频词。",
+      "category": "australia",
+      "title_en": "Tribeca Loyal takes line honours in the 2026 Sydney to Hobart",
+      "title_zh": "悉尼—霍巴特帆船赛：Tribeca Loyal率先冲线，船东安东尼·贝尔第三次摘得冲线冠军",
+      "search_zh": "悉尼霍巴特帆船赛 2026 第81届 Tribeca Loyal 冲线冠军 安东尼·贝尔 InfoTrack 德文特河",
+      "summary_en": "Tribeca Loyal, skippered by its owner Anthony Bell, took line honours in the 81st Sydney to Hobart Yacht Race on Monday, 28 December, as the first boat to cross the finish line in Hobart. It was Bell's third line honours win in the famous ocean race. The supermaxi finished ahead of its main rival, InfoTrack. A southerly wind on the River Derwent helped push Tribeca Loyal towards the finish, while InfoTrack stalled in lighter winds.",
+      "summary_zh": "由船东安东尼·贝尔（Anthony Bell）亲自掌舵的Tribeca Loyal号，于12月28日（周一）第一个冲过霍巴特的终点线，夺得第81届悉尼—霍巴特帆船赛的冲线冠军。这是贝尔第三次在这项著名的远洋帆船赛中夺得冲线冠军。这艘超级大帆船跑赢了主要对手InfoTrack号。德文特河（River Derwent）上的南风帮助Tribeca Loyal冲向终点，而InfoTrack号则在较弱的风中停滞不前。",
+      "why_zh": "悉尼—霍巴特帆船赛是澳洲年末的标志性赛事，这几天新闻和聊天里经常出现。“line honours（冲线冠军）”是帆船赛专用说法，“stall（停滞不前）”在工作中也常用来形容项目或谈判卡住了。",
       "image": "",
       "image_credit": "",
-      "source": "Xinhua (via MENAFN); Beijing Municipal Government; Sina (新浪新闻); 21st Century Business Herald (21财经); Particle; MetroMan; China.org.cn",
-      "url": "https://m.21jingji.com/article/20261227/herald/9054875c6f981d7193f7e6297ff0425f.html",
+      "source": "ABC News (Australia); AP (via ABC News US, SFGate, WRAL); Pulse Tasmania; Al Jazeera; Afloat",
+      "url": "https://www.abc.net.au/news/2026-12-28/blog-sydney-hobart-yacht-race-finish-2026/107540926",
       "vocab": [
         {
-          "word": "neighbouring",
-          "phonetic": "/ˈneɪbərɪŋ/",
-          "pos": "adj.",
-          "zh": "邻近的，相邻的",
-          "example": "Beijing Subway Line 22 began trial operations on 26 December, becoming the first metro line to connect the Chinese capital with neighbouring Hebei province."
+          "word": "line honours",
+          "phonetic": "/laɪn ˈɒnəz/",
+          "pos": "n.",
+          "zh": "（帆船赛）冲线冠军，第一个冲过终点",
+          "example": "Tribeca Loyal, skippered by its owner Anthony Bell, took line honours in the 81st Sydney to Hobart Yacht Race on Monday, 28 December, as the first boat to cross the finish line in Hobart."
         },
         {
-          "word": "commuting",
-          "phonetic": "/kəˈmjuːtɪŋ/",
-          "pos": "n.",
-          "zh": "通勤（每天往返于住处和工作地）",
-          "example": "It is expected to make commuting much easier for residents of Yanjiao in Hebei, with a ride from there to Beijing's sub-centre in Tongzhou taking about 11 minutes."
+          "word": "stalled",
+          "phonetic": "/stɔːld/",
+          "pos": "v.",
+          "zh": "停滞不前，熄火（stall的过去式）",
+          "example": "A southerly wind on the River Derwent helped push Tribeca Loyal towards the finish, while InfoTrack stalled in lighter winds."
         }
       ],
       "explain": {
-        "one_liner": "北京修了一条直接开到河北的地铁，住在燕郊的人去北京上班方便多了。",
+        "one_liner": "一年一度的悉尼到霍巴特帆船赛，Tribeca Loyal号第一个冲过终点，船东贝尔拿下了自己的第三个冲线冠军。",
         "facts": [
           {
-            "icon": "🚇",
-            "name": "北京地铁22号线",
-            "text": "也叫平谷线，12月26日开通试运营，是第一条连接北京和河北的地铁。"
+            "icon": "⛵",
+            "name": "Tribeca Loyal",
+            "text": "今年第一个冲过终点的超级大帆船。"
+          },
+          {
+            "icon": "👨‍✈️",
+            "name": "安东尼·贝尔",
+            "text": "这艘船的船东，亲自掌舵，这是他第三次夺得冲线冠军。"
+          },
+          {
+            "icon": "🏁",
+            "name": "冲线冠军（line honours）",
+            "text": "指第一个冲过终点线的船。"
+          },
+          {
+            "icon": "🚤",
+            "name": "InfoTrack",
+            "text": "今年的主要对手，最后落在了Tribeca Loyal后面。"
+          },
+          {
+            "icon": "🌬️",
+            "name": "德文特河上的南风",
+            "text": "帮Tribeca Loyal冲向终点，InfoTrack却在弱风里停滞不前。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "Tribeca Loyal",
+            "b": "InfoTrack",
+            "type": "bad",
+            "label": "主要对手，你追我赶"
+          },
+          {
+            "a": "南风",
+            "b": "Tribeca Loyal",
+            "type": "cause",
+            "label": "推着它冲向终点"
+          },
+          {
+            "a": "安东尼·贝尔",
+            "b": "Tribeca Loyal",
+            "type": "good",
+            "label": "船东亲自掌舵"
+          }
+        ],
+        "points": [
+          "Tribeca Loyal在12月28日第一个冲过霍巴特终点线。",
+          "这是船东贝尔第三次夺得冲线冠军。",
+          "它跑赢了主要对手InfoTrack。",
+          "德文特河上的南风帮了大忙，对手InfoTrack在弱风中停滞。"
+        ],
+        "relevance": "悉尼—霍巴特帆船赛是澳洲夏天的“名片”，参赛船常常直接以赞助商的品牌命名，这本身就是一种品牌曝光。了解这类赛事和说法，有助于你理解澳洲本地的体育营销，也能在年末和同事客户聊得上话。",
+        "phrase": {
+          "en": "take line honours",
+          "zh": "夺得冲线冠军"
+        }
+      }
+    },
+    {
+      "category": "world",
+      "title_en": "Hong Kong plans its largest-ever New Year's Eve fireworks show",
+      "title_zh": "香港跨年将上演史上最大规模烟花：15分钟、逾5万枚烟花点亮维港",
+      "search_zh": "香港 跨年烟花 2027 维港 15分钟 5万枚 机器人表演 中银香港 大埔火灾",
+      "summary_en": "Hong Kong is preparing for its largest-ever New Year's Eve fireworks show, a 15-minute display over Victoria Harbour at midnight on 31 December. More than 50,000 fireworks will light up a 1.3-kilometre stretch of the harbour. The countdown will also feature a debut performance by dancing robots, and the show is sponsored by Bank of China (Hong Kong). The event marks a comeback for the city's famous harbour fireworks, which were cancelled last year after a deadly fire in Tai Po.",
+      "summary_zh": "香港正在为史上最大规模的跨年烟花汇演做准备，这场长达15分钟的烟花将于12月31日午夜在维多利亚港上空绽放。超过5万枚烟花将点亮约1.3公里长的维港海面。倒数活动还将首次加入机器人舞蹈表演，整场汇演由中银香港冠名赞助。这场活动标志着香港著名的维港烟花强势回归，去年的烟花因大埔致命火灾而取消。",
+      "why_zh": "跨年烟花是全球都关注的话题，悉尼的跨年烟花也是世界闻名。“comeback（回归）”和“debut（首次的）”在营销和娱乐新闻里特别常见。",
+      "image": "",
+      "image_credit": "",
+      "source": "The Standard (Hong Kong); South China Morning Post; Bernama; UDN (聯合新聞網); Sina (新浪); Guangdong HK-Macao Affairs Office (广东省委港澳办)",
+      "url": "https://www.thestandard.com.hk/news/article/351467/HK-plans-biggest-New-Years-Eve-fireworks",
+      "vocab": [
+        {
+          "word": "debut",
+          "phonetic": "/ˈdeɪbjuː/",
+          "pos": "adj.",
+          "zh": "首次的，首秀的",
+          "example": "The countdown will also feature a debut performance by dancing robots, and the show is sponsored by Bank of China (Hong Kong)."
+        },
+        {
+          "word": "comeback",
+          "phonetic": "/ˈkʌmbæk/",
+          "pos": "n.",
+          "zh": "回归，东山再起",
+          "example": "The event marks a comeback for the city's famous harbour fireworks, which were cancelled last year after a deadly fire in Tai Po."
+        }
+      ],
+      "explain": {
+        "one_liner": "去年停办的维港跨年烟花今年回来了，而且是香港史上最大的一场。",
+        "facts": [
+          {
+            "icon": "🎆",
+            "name": "15分钟烟花",
+            "text": "12月31日午夜在维多利亚港上空燃放，是香港史上最大规模的跨年烟花。"
+          },
+          {
+            "icon": "🔢",
+            "name": "5万多枚烟花",
+            "text": "超过5万枚烟花，覆盖约1.3公里海面。"
           },
           {
             "icon": "📏",
-            "name": "约78公里、20座车站",
-            "text": "线路的长度和车站数量。"
+            "name": "约1.3公里",
+            "text": "烟花覆盖的维港海面长度。"
           },
           {
-            "icon": "🗺️",
-            "name": "红庙—平谷",
-            "text": "西起北京CBD附近的红庙，经过通州和河北三河市，东到北京平谷区。"
+            "icon": "🤖",
+            "name": "机器人跳舞",
+            "text": "倒数活动首次加入机器人舞蹈表演。"
           },
           {
-            "icon": "🏘️",
-            "name": "燕郊",
-            "text": "河北的一个地方，从这里坐地铁到北京城市副中心通州大约11分钟。"
+            "icon": "🏦",
+            "name": "中银香港",
+            "text": "这场烟花汇演的冠名赞助商。"
           },
           {
-            "icon": "⏱️",
-            "name": "1小时通勤圈",
-            "text": "官方说，有了这条线，平谷区进入了北京的“1小时”通勤圈。"
+            "icon": "🔥",
+            "name": "大埔火灾",
+            "text": "去年的跨年烟花因为这场致命火灾被取消。"
           }
         ],
         "relations": [
           {
-            "a": "22号线",
-            "b": "北京与河北",
-            "type": "good",
-            "label": "第一次用地铁连起来"
-          },
-          {
-            "a": "22号线开通",
-            "b": "燕郊居民通勤",
+            "a": "大埔火灾",
+            "b": "去年的维港烟花",
             "type": "cause",
-            "label": "让通勤更轻松"
+            "label": "导致烟花取消"
           },
           {
-            "a": "22号线",
-            "b": "平谷区",
+            "a": "中银香港",
+            "b": "跨年烟花",
             "type": "good",
-            "label": "进入“1小时”通勤圈"
+            "label": "冠名赞助"
+          },
+          {
+            "a": "机器人表演",
+            "b": "倒数活动",
+            "type": "neutral",
+            "label": "首次加入的新花样"
           }
         ],
         "points": [
-          "22号线12月26日开通试运营，是京冀首条跨省地铁。",
-          "全长约78公里，设20座车站，从红庙一直到平谷。",
-          "燕郊到通州城市副中心大约只要11分钟。",
-          "官方说平谷区由此进入北京的“1小时”通勤圈。"
+          "香港将在12月31日午夜上演15分钟、史上最大规模的跨年烟花。",
+          "超过5万枚烟花，覆盖约1.3公里海面。",
+          "倒数活动首次加入机器人舞蹈，由中银香港冠名赞助。",
+          "去年烟花因大埔火灾取消，今年是回归之年。"
         ],
-        "relevance": "交通线路一变，人们住哪里、在哪里消费也会跟着变，这正是营销人关注的“通勤人群”和“生活圈”。在澳洲也一样，新的地铁或轻轨开通后，沿线的商圈、房产和本地品牌往往会迎来新机会。",
+        "relevance": "跨年烟花是城市营销和品牌赞助的大舞台：银行冠名、“史上最大”“首次加入机器人”这些都是吸引眼球的宣传点。悉尼跨年烟花同样是全球直播的大IP，看看香港怎么包装，可以给你做节日营销带来灵感。",
         "phrase": {
-          "en": "make commuting much easier",
-          "zh": "让通勤轻松很多"
+          "en": "mark a comeback",
+          "zh": "标志着回归"
         }
       }
     },
     {
-      "category": "australia",
-      "title_en": "Ravindra's career-best spell bowls Australia out for 228 in Boxing Day Test",
-      "title_zh": "节礼日测试赛第二天：拉钦·拉文德拉创生涯最佳，澳大利亚首局仅得228分",
-      "search_zh": "节礼日测试赛 第二天 澳大利亚 新西兰 228分 拉钦·拉文德拉 4个三柱门 康明斯 58分 墨尔本板球场",
-      "summary_en": "New Zealand spinner Rachin Ravindra took a career-best four wickets for 14 runs as Australia were bowled out for 228 on day two of the Boxing Day Test at the MCG yesterday. Pat Cummins was Australia's top scorer with 58 runs. In reply, New Zealand reached 109 for 3 at stumps, with Australia's bowlers taking late wickets to keep the match close. New Zealand, who already lead the series, trail by 119 runs going into day three.",
-      "summary_zh": "昨天是节礼日板球测试赛在墨尔本板球场（MCG）进行的第二天，新西兰旋转投手拉钦·拉文德拉（Rachin Ravindra）只丢14分就拿下4个三柱门，创下个人职业生涯最佳成绩，澳大利亚队第一局以228分全部出局。帕特·康明斯（Pat Cummins）以58分成为澳大利亚队得分最高的球员。随后新西兰队上场击球，收工时取得3个三柱门失守、109分的成绩，澳大利亚投手在临近收工时连拿三柱门，让比赛保持胶着。已在系列赛中领先的新西兰队，带着落后119分的局面进入第三天。",
-      "why_zh": "节礼日测试赛还在继续，这几天同事朋友聊板球的机会很多。“career-best（职业生涯最佳的）”和“trail（落后）”在体育新闻里非常常用。",
+      "category": "china",
+      "title_en": "New Year holiday travel heats up in China as concerts drive hotel bookings",
+      "title_zh": "元旦出游升温：国内机票预订超208万张，跨年演唱会带火周边酒店",
+      "search_zh": "2027元旦假期 机票预订 208万张 航旅纵横 跨年演唱会 周边酒店预订 13倍 哈尔滨 冰雪游",
+      "summary_en": "Travel demand in mainland China is heating up ahead of the New Year's Day holiday, which runs from 1 to 3 January. Data from the flight-booking platform Hanglv Zongheng showed that more than 2.08 million domestic air tickets had been booked for the holiday as of 22 December. New Year's Eve concerts are a major driver, with hotel bookings near some concert venues jumping more than 13-fold compared with a year earlier, according to online travel platforms. Ice-and-snow trips are also popular, with Harbin in the north-east among the hot destinations.",
+      "summary_zh": "元旦假期（1月1日至3日）临近，中国内地的出游需求正在升温。航旅纵横平台的数据显示，截至12月22日，元旦假期国内航线机票预订量已超过208万张。跨年夜演唱会是一大推动力，在线旅游平台数据显示，部分演唱会场馆周边的酒店预订量同比激增超过13倍。冰雪游也很受欢迎，东北的哈尔滨是热门目的地之一。",
+      "why_zh": "“跟着演唱会去旅行”是年轻人的新消费方式，也是营销圈常说的“票根经济”。“heat up（升温）”和“driver（推动因素）”是写市场分析时的高频词。",
       "image": "",
       "image_credit": "",
-      "source": "ABC News; AP (via WRAL, Medicine Hat News, TBS News); ANI; Deccan Herald; Telangana Today; The Thursday Times; Stuff",
-      "url": "https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702",
+      "source": "Sichuan Daily / Cover News (封面新闻); Yangtse Evening Post (扬子晚报); CCTV News (央视新闻); 21st Century Business Herald (21财经); CNR (央广网); Sina Finance (新浪财经)",
+      "url": "https://www.yzwb.net/news/txs/202612/t20261225_425915.html",
       "vocab": [
         {
-          "word": "career-best",
-          "phonetic": "/kəˌrɪə ˈbest/",
-          "pos": "adj.",
-          "zh": "职业生涯最佳的",
-          "example": "New Zealand spinner Rachin Ravindra took a career-best four wickets for 14 runs as Australia were bowled out for 228 on day two of the Boxing Day Test at the MCG yesterday."
+          "word": "heating up",
+          "phonetic": "/ˈhiːtɪŋ ʌp/",
+          "pos": "v.",
+          "zh": "升温，变得火热",
+          "example": "Travel demand in mainland China is heating up ahead of the New Year's Day holiday, which runs from 1 to 3 January."
         },
         {
-          "word": "trail",
-          "phonetic": "/treɪl/",
-          "pos": "v.",
-          "zh": "（比赛中）落后",
-          "example": "New Zealand, who already lead the series, trail by 119 runs going into day three."
+          "word": "driver",
+          "phonetic": "/ˈdraɪvə/",
+          "pos": "n.",
+          "zh": "推动因素，驱动力",
+          "example": "New Year's Eve concerts are a major driver, with hotel bookings near some concert venues jumping more than 13-fold compared with a year earlier, according to online travel platforms."
         }
       ],
       "explain": {
-        "one_liner": "节礼日板球赛第二天，新西兰的旋转投手大发神威，把澳大利亚队228分就打出局了。",
+        "one_liner": "元旦快到了，国内大家忙着订机票订酒店，跨年演唱会成了带动出游的“发动机”。",
         "facts": [
           {
-            "icon": "🌀",
-            "name": "拉钦·拉文德拉",
-            "text": "新西兰旋转投手，只丢14分拿下4个三柱门，是他的生涯最佳。"
+            "icon": "📅",
+            "name": "元旦假期",
+            "text": "1月1日到3日，共3天。"
           },
           {
-            "icon": "📉",
-            "name": "228分",
-            "text": "澳大利亚队第一局全部出局时的总分。"
+            "icon": "✈️",
+            "name": "超208万张",
+            "text": "截至12月22日，元旦假期国内航线机票预订量（航旅纵横数据）。"
           },
           {
-            "icon": "🏏",
-            "name": "帕特·康明斯",
-            "text": "澳大利亚队本局得分最高的球员，拿了58分。"
+            "icon": "🎤",
+            "name": "跨年演唱会",
+            "text": "出游的一大推动力。"
           },
           {
-            "icon": "📊",
-            "name": "109分、3个三柱门失守",
-            "text": "新西兰队第二天收工时的成绩。"
+            "icon": "🏨",
+            "name": "超13倍",
+            "text": "部分演唱会场馆周边酒店预订量的同比增幅。"
           },
           {
-            "icon": "➖",
-            "name": "落后119分",
-            "text": "新西兰队进入第三天时，还比澳大利亚少119分。"
+            "icon": "❄️",
+            "name": "哈尔滨",
+            "text": "冰雪游的热门目的地之一。"
           }
         ],
         "relations": [
           {
-            "a": "拉文德拉",
-            "b": "澳大利亚击球手",
-            "type": "bad",
-            "label": "让澳大利亚只拿到228分"
+            "a": "跨年演唱会",
+            "b": "周边酒店",
+            "type": "cause",
+            "label": "带动预订量暴涨"
           },
           {
-            "a": "康明斯",
-            "b": "澳大利亚队",
+            "a": "元旦假期",
+            "b": "机票预订",
+            "type": "cause",
+            "label": "带动出行需求升温"
+          },
+          {
+            "a": "冰雪游",
+            "b": "哈尔滨",
             "type": "good",
-            "label": "贡献全队最高的58分"
-          },
-          {
-            "a": "澳大利亚投手",
-            "b": "新西兰队",
-            "type": "neutral",
-            "label": "临近收工连拿三柱门，比赛仍胶着"
+            "label": "成为热门目的地"
           }
         ],
         "points": [
-          "拉文德拉以4个三柱门只丢14分创生涯最佳。",
-          "澳大利亚第一局228分全部出局，康明斯得58分最多。",
-          "新西兰收工时3个三柱门失守、109分。",
-          "已在系列赛领先的新西兰还落后119分。"
+          "元旦假期为1月1日至3日，出游需求升温。",
+          "截至12月22日，国内航线机票预订超208万张。",
+          "部分演唱会场馆周边酒店预订量同比增长超13倍。",
+          "冰雪游也很火，哈尔滨是热门目的地之一。"
         ],
-        "relevance": "节礼日测试赛是澳洲夏天的“全民话题”，比赛越胶着，电视和社交媒体上的关注度就越高，品牌的赞助和广告也更有价值。能看懂“bowled out for 228”这类说法，聊天和写本地化内容时都更有底气。",
+        "relevance": "演唱会带动酒店、交通和餐饮消费，是“一张门票撬动一座城”的典型案例。在澳洲，大型演唱会和体育赛事同样会带火周边生意，做营销时可以借鉴这种“活动+旅游”的打包思路，也可以留意中国游客的出行趋势。",
         "phrase": {
-          "en": "keep the match close",
-          "zh": "让比赛保持胶着"
+          "en": "a major driver",
+          "zh": "一大推动力"
         }
       }
-    },
-    {
-      "category": "entertainment",
-      "title_en": "JJ Lin surprises Andy Lau's concert crowd by revealing they are distant relatives",
-      "title_zh": "林俊杰惊喜现身刘德华红馆演唱会，台上自曝两人是远房亲戚",
-      "search_zh": "林俊杰 刘德华 远房亲戚 红馆演唱会 冰雨 合唱 姨丈的堂哥",
-      "summary_en": "Singapore singer JJ Lin made a surprise appearance at Andy Lau's concert at the Hong Kong Coliseum on 26 December, and the two sang Lau's song \"Ice Rain\" together. On stage, Lin surprised the audience by revealing that he and Lau are distant relatives. He explained that the husband of Lau's wife's sister is a cousin of Lin's uncle, a family link so complicated that many netizens joked it made their heads spin. Lau said he had not known about the connection, and the story quickly became a hot topic on Chinese social media.",
-      "summary_zh": "12月26日，新加坡歌手林俊杰惊喜现身刘德华在香港红馆的演唱会，两人一起合唱了刘德华的歌曲《冰雨》。在台上，林俊杰自曝他和刘德华是远房亲戚，让观众十分意外。他解释说，刘德华太太的姐夫是自己姨丈的堂哥，这层关系绕得让不少网友直呼“头都晕了”。刘德华表示自己此前并不知道这层关系，这件事很快成为中文社交媒体上的热门话题。",
-      "why_zh": "明星“认亲”的趣闻轻松好玩，适合拿来和朋友聊天。“surprise appearance（惊喜现身）”和“distant relatives（远房亲戚）”在日常英语里很实用。",
-      "image": "",
-      "image_credit": "",
-      "source": "Tencent News (腾讯新闻); Sina (新浪新闻); Dimsum Daily; Weibo",
-      "url": "https://news.qq.com/rain/a/20261227A09NT200",
-      "vocab": [
-        {
-          "word": "surprise appearance",
-          "phonetic": "/səˈpraɪz əˈpɪərəns/",
-          "pos": "n.",
-          "zh": "惊喜现身，突然登场",
-          "example": "Singapore singer JJ Lin made a surprise appearance at Andy Lau's concert at the Hong Kong Coliseum on 26 December, and the two sang Lau's song \"Ice Rain\" together."
-        },
-        {
-          "word": "distant relatives",
-          "phonetic": "/ˈdɪstənt ˈrelətɪvz/",
-          "pos": "n.",
-          "zh": "远房亲戚",
-          "example": "On stage, Lin surprised the audience by revealing that he and Lau are distant relatives."
-        }
-      ]
     }
   ]
 }
