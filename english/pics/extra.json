@@ -14607,5 +14607,211 @@
         ]
       }
     ]
+  },
+  {
+    "id": "people-words",
+    "added": "2026-12-29",
+    "name": "形容人",
+    "icon": "🧑",
+    "prompt": "这个人物怎么说？",
+    "items": [
+      {
+        "emoji": "🤰",
+        "w": "pregnant",
+        "ph": "/ˈpreɡnənt/",
+        "pos": "adj.",
+        "zh": "怀孕的",
+        "ex": "My colleague is pregnant with twins.",
+        "tip": "expecting 更委婉；due date 预产期",
+        "accept": [
+          "pregnant",
+          "expecting",
+          "expecting a baby"
+        ],
+        "near": [
+          "breastfeed"
+        ]
+      },
+      {
+        "emoji": "🤱",
+        "w": "breastfeed",
+        "ph": "/ˈbrestfiːd/",
+        "pos": "v.",
+        "zh": "母乳喂养",
+        "ex": "There's a parents' room for breastfeeding.",
+        "tip": "nurse 也可指喂奶",
+        "accept": [
+          "breastfeed",
+          "nurse",
+          "breastfeeding"
+        ],
+        "near": [
+          "pregnant"
+        ]
+      },
+      {
+        "emoji": "🧓",
+        "w": "elderly",
+        "ph": "/ˈeldəli/",
+        "pos": "adj.",
+        "zh": "上了年纪的",
+        "ex": "Offer your seat to elderly passengers.",
+        "tip": "比 old 礼貌；seniors 长者",
+        "accept": [
+          "elderly",
+          "senior",
+          "older person"
+        ],
+        "near": []
+      },
+      {
+        "emoji": "👱",
+        "w": "blonde",
+        "ph": "/blɒnd/",
+        "pos": "adj./n.",
+        "zh": "金发的",
+        "ex": "She's the tall blonde in marketing.",
+        "tip": "女性常拼 blonde，男性 blond",
+        "accept": [
+          "blonde",
+          "blond",
+          "fair-haired"
+        ],
+        "near": [
+          "elderly"
+        ]
+      },
+      {
+        "emoji": "🧏",
+        "w": "hard of hearing",
+        "ph": "/ˌhɑːd əv ˈhɪərɪŋ/",
+        "pos": "adj.",
+        "zh": "听力不好的",
+        "ex": "Speak clearly — Grandpa is a bit hard of hearing.",
+        "tip": "比 deaf（失聪）更委婉",
+        "accept": [
+          "hard of hearing",
+          "deaf"
+        ],
+        "near": [
+          "elderly"
+        ]
+      },
+      {
+        "emoji": "🧕",
+        "w": "headscarf",
+        "ph": "/ˈhedskɑːf/",
+        "pos": "n.",
+        "zh": "头巾",
+        "ex": "She wears a headscarf to work.",
+        "tip": "hijab 穆斯林女性头巾",
+        "accept": [
+          "headscarf",
+          "hijab",
+          "head scarf"
+        ],
+        "near": [
+          "turban"
+        ]
+      },
+      {
+        "emoji": "👳",
+        "w": "turban",
+        "ph": "/ˈtɜːbən/",
+        "pos": "n.",
+        "zh": "（男士）头巾",
+        "ex": "Many Sikh men wear a turban.",
+        "tip": "锡克教男士常戴",
+        "accept": [
+          "turban"
+        ],
+        "near": [
+          "headscarf"
+        ]
+      },
+      {
+        "emoji": "🤴",
+        "w": "prince",
+        "ph": "/prɪns/",
+        "pos": "n.",
+        "zh": "王子",
+        "ex": "He's no Prince Charming, but he's sweet.",
+        "tip": "Prince Charming 白马王子",
+        "accept": [
+          "prince",
+          "Prince Charming"
+        ],
+        "near": [
+          "royalty"
+        ]
+      },
+      {
+        "emoji": "🫅",
+        "w": "royalty",
+        "ph": "/ˈrɔɪəlti/",
+        "pos": "n.",
+        "zh": "王室成员；版税",
+        "ex": "They treated us like royalty at the hotel.",
+        "tip": "royalties 复数 = 版税",
+        "accept": [
+          "royalty",
+          "royal",
+          "monarch"
+        ],
+        "near": [
+          "prince"
+        ]
+      },
+      {
+        "emoji": "👼",
+        "w": "cherub",
+        "ph": "/ˈtʃerəb/",
+        "pos": "n.",
+        "zh": "小天使（胖娃娃）",
+        "ex": "The baby looks like a little cherub.",
+        "tip": "cherubic 天真可爱的",
+        "accept": [
+          "cherub",
+          "little angel"
+        ],
+        "near": [
+          "prince"
+        ]
+      },
+      {
+        "emoji": "🤶",
+        "w": "Mrs Claus",
+        "ph": "/ˌmɪsɪz ˈklɔːz/",
+        "pos": "n.",
+        "zh": "圣诞老奶奶",
+        "ex": "She dressed as Mrs Claus for the office party.",
+        "tip": "Santa 的妻子；澳洲 Santa 也叫 Father Christmas",
+        "accept": [
+          "Mrs Claus",
+          "Mrs Santa",
+          "Mother Christmas"
+        ],
+        "near": [
+          "cherub"
+        ]
+      },
+      {
+        "emoji": "👬",
+        "w": "siblings",
+        "ph": "/ˈsɪblɪŋz/",
+        "pos": "n.",
+        "zh": "兄弟姐妹",
+        "ex": "Do you have any siblings?",
+        "tip": "不分性别的统称；only child 独生子女",
+        "accept": [
+          "siblings",
+          "brothers",
+          "sibling"
+        ],
+        "near": [
+          "elderly"
+        ]
+      }
+    ]
   }
 ]
