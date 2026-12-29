@@ -1,279 +1,274 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T01:58:15+11:00",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T01:54:54+11:00",
   "items": [
     {
       "category": "australia",
-      "title_en": "Tribeca Loyal takes line honours in the 2026 Sydney to Hobart",
-      "title_zh": "悉尼—霍巴特帆船赛：Tribeca Loyal率先冲线，船东安东尼·贝尔第三次摘得冲线冠军",
-      "search_zh": "悉尼霍巴特帆船赛 2026 第81届 Tribeca Loyal 冲线冠军 安东尼·贝尔 InfoTrack 德文特河",
-      "summary_en": "Tribeca Loyal, skippered by its owner Anthony Bell, took line honours in the 81st Sydney to Hobart Yacht Race on Monday, 28 December, as the first boat to cross the finish line in Hobart. It was Bell's third line honours win in the famous ocean race. The supermaxi finished ahead of its main rival, InfoTrack. A southerly wind on the River Derwent helped push Tribeca Loyal towards the finish, while InfoTrack stalled in lighter winds.",
-      "summary_zh": "由船东安东尼·贝尔（Anthony Bell）亲自掌舵的Tribeca Loyal号，于12月28日（周一）第一个冲过霍巴特的终点线，夺得第81届悉尼—霍巴特帆船赛的冲线冠军。这是贝尔第三次在这项著名的远洋帆船赛中夺得冲线冠军。这艘超级大帆船跑赢了主要对手InfoTrack号。德文特河（River Derwent）上的南风帮助Tribeca Loyal冲向终点，而InfoTrack号则在较弱的风中停滞不前。",
-      "why_zh": "悉尼—霍巴特帆船赛是澳洲年末的标志性赛事，这几天新闻和聊天里经常出现。“line honours（冲线冠军）”是帆船赛专用说法，“stall（停滞不前）”在工作中也常用来形容项目或谈判卡住了。",
+      "title_en": "Victoria and South Australia face catastrophic fire danger as heatwave peaks",
+      "title_zh": "维州和南澳迎来“灾难级”火险：高温大风来袭，维州称“或已躲过最坏情况”",
+      "search_zh": "维多利亚州 南澳 灾难级火险 热浪 Wimmera Mallee Riverland 停电 冷锋 2026年12月29日",
+      "summary_en": "Parts of South Australia and western Victoria faced catastrophic fire danger, the highest rating, on Tuesday, 29 December, as temperatures reached the mid-40s and strong winds swept across the region. In South Australia, power company SA Power Networks warned tens of thousands of customers that it might cut their electricity as a last resort to stop power lines from sparking fires. In Victoria, several fires triggered emergency warnings, but these were downgraded after a cool change moved through the state. Victorian authorities said the state had perhaps avoided the worst, although thousands of people were left without power and officials warned the risk was not over.",
+      "summary_zh": "12月29日（周二），南澳部分地区和维州西部迎来最高级别的“灾难级”火险，气温升至40多度（约45度左右），强风席卷当地。在南澳，电力公司SA Power Networks向数万名用户发出警告，称可能会把断电作为最后手段，以防电线引发火灾。在维州，多处火灾一度触发紧急警报，但随着冷锋过境，警报级别都被下调。维州当局表示，该州或许已经躲过了最坏的情况，不过仍有数千人断电，官员也提醒风险还没有结束。",
+      "why_zh": "山火和热浪是澳洲夏天绕不开的话题，直接影响出行、停电和户外活动。“catastrophic（灾难级的）”是澳洲火险的最高级别，新闻里常见；“as a last resort（作为最后手段）”在工作邮件里也很好用。",
       "image": "",
       "image_credit": "",
-      "source": "ABC News (Australia); AP (via ABC News US, SFGate, WRAL); Pulse Tasmania; Al Jazeera; Afloat",
-      "url": "https://www.abc.net.au/news/2026-12-28/blog-sydney-hobart-yacht-race-finish-2026/107540926",
+      "source": "ABC News (Australia); AAP (via The Canberra Times, Michael West Media); InDaily; Farm Online; news.com.au",
+      "url": "https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346",
       "vocab": [
         {
-          "word": "line honours",
-          "phonetic": "/laɪn ˈɒnəz/",
-          "pos": "n.",
-          "zh": "（帆船赛）冲线冠军，第一个冲过终点",
-          "example": "Tribeca Loyal, skippered by its owner Anthony Bell, took line honours in the 81st Sydney to Hobart Yacht Race on Monday, 28 December, as the first boat to cross the finish line in Hobart."
+          "word": "catastrophic",
+          "phonetic": "/ˌkætəˈstrɒfɪk/",
+          "pos": "adj.",
+          "zh": "灾难性的；（澳洲火险）灾难级的",
+          "example": "Parts of South Australia and western Victoria faced catastrophic fire danger, the highest rating, on Tuesday, 29 December, as temperatures reached the mid-40s and strong winds swept across the region."
         },
         {
-          "word": "stalled",
-          "phonetic": "/stɔːld/",
-          "pos": "v.",
-          "zh": "停滞不前，熄火（stall的过去式）",
-          "example": "A southerly wind on the River Derwent helped push Tribeca Loyal towards the finish, while InfoTrack stalled in lighter winds."
+          "word": "last resort",
+          "phonetic": "/lɑːst rɪˈzɔːt/",
+          "pos": "n.",
+          "zh": "最后手段，不得已的办法",
+          "example": "In South Australia, power company SA Power Networks warned tens of thousands of customers that it might cut their electricity as a last resort to stop power lines from sparking fires."
         }
       ],
       "explain": {
-        "one_liner": "一年一度的悉尼到霍巴特帆船赛，Tribeca Loyal号第一个冲过终点，船东贝尔拿下了自己的第三个冲线冠军。",
+        "one_liner": "又热又大风的一天，南澳和维州西部拉响了最高级别的火险警报，好在维州暂时有惊无险。",
         "facts": [
           {
-            "icon": "⛵",
-            "name": "Tribeca Loyal",
-            "text": "今年第一个冲过终点的超级大帆船。"
+            "icon": "🔥",
+            "name": "灾难级火险（Catastrophic）",
+            "text": "澳洲火险等级里最高的一级，12月29日出现在南澳部分地区和维州西部。"
           },
           {
-            "icon": "👨‍✈️",
-            "name": "安东尼·贝尔",
-            "text": "这艘船的船东，亲自掌舵，这是他第三次夺得冲线冠军。"
+            "icon": "🌡️",
+            "name": "40多度高温+强风",
+            "text": "气温升到40多度，再加上强风，火特别容易烧起来、蔓延开。"
           },
           {
-            "icon": "🏁",
-            "name": "冲线冠军（line honours）",
-            "text": "指第一个冲过终点线的船。"
-          },
-          {
-            "icon": "🚤",
-            "name": "InfoTrack",
-            "text": "今年的主要对手，最后落在了Tribeca Loyal后面。"
+            "icon": "🔌",
+            "name": "SA Power Networks",
+            "text": "南澳的电力公司，提醒数万名用户：必要时会主动断电，防止电线引发山火。"
           },
           {
             "icon": "🌬️",
-            "name": "德文特河上的南风",
-            "text": "帮Tribeca Loyal冲向终点，InfoTrack却在弱风里停滞不前。"
+            "name": "冷锋（cool change）",
+            "text": "过境维州后，多处火灾的紧急警报被下调。"
+          },
+          {
+            "icon": "🏠",
+            "name": "数千人断电",
+            "text": "维州虽然“或已躲过最坏情况”，但仍有数千人没电，风险也还没结束。"
           }
         ],
         "relations": [
           {
-            "a": "Tribeca Loyal",
-            "b": "InfoTrack",
-            "type": "bad",
-            "label": "主要对手，你追我赶"
-          },
-          {
-            "a": "南风",
-            "b": "Tribeca Loyal",
+            "a": "高温和强风",
+            "b": "灾难级火险",
             "type": "cause",
-            "label": "推着它冲向终点"
+            "label": "让火险升到最高级"
           },
           {
-            "a": "安东尼·贝尔",
-            "b": "Tribeca Loyal",
+            "a": "SA Power Networks",
+            "b": "南澳用户",
+            "type": "neutral",
+            "label": "警告可能主动断电"
+          },
+          {
+            "a": "冷锋",
+            "b": "维州紧急警报",
             "type": "good",
-            "label": "船东亲自掌舵"
+            "label": "过境后警报下调"
           }
         ],
         "points": [
-          "Tribeca Loyal在12月28日第一个冲过霍巴特终点线。",
-          "这是船东贝尔第三次夺得冲线冠军。",
-          "它跑赢了主要对手InfoTrack。",
-          "德文特河上的南风帮了大忙，对手InfoTrack在弱风中停滞。"
+          "12月29日，南澳部分地区和维州西部出现最高级别的灾难级火险。",
+          "南澳电力公司提醒数万用户，必要时会把断电作为最后手段。",
+          "维州多处火灾一度发出紧急警报，冷锋过境后警报下调。",
+          "维州称或许躲过了最坏情况，但仍有数千人断电，风险未结束。"
         ],
-        "relevance": "悉尼—霍巴特帆船赛是澳洲夏天的“名片”，参赛船常常直接以赞助商的品牌命名，这本身就是一种品牌曝光。了解这类赛事和说法，有助于你理解澳洲本地的体育营销，也能在年末和同事客户聊得上话。",
+        "relevance": "在澳洲做营销，夏天的极端天气会直接影响活动安排、门店客流和户外广告投放，遇到火险日很多品牌还会暂停促销、改发安全提示。关注火险等级和停电预警，也能帮你保护自己和家人的安全。",
         "phrase": {
-          "en": "take line honours",
-          "zh": "夺得冲线冠军"
+          "en": "as a last resort",
+          "zh": "作为最后手段，不得已时"
         }
       }
     },
     {
-      "category": "world",
-      "title_en": "Hong Kong plans its largest-ever New Year's Eve fireworks show",
-      "title_zh": "香港跨年将上演史上最大规模烟花：15分钟、逾5万枚烟花点亮维港",
-      "search_zh": "香港 跨年烟花 2027 维港 15分钟 5万枚 机器人表演 中银香港 大埔火灾",
-      "summary_en": "Hong Kong is preparing for its largest-ever New Year's Eve fireworks show, a 15-minute display over Victoria Harbour at midnight on 31 December. More than 50,000 fireworks will light up a 1.3-kilometre stretch of the harbour. The countdown will also feature a debut performance by dancing robots, and the show is sponsored by Bank of China (Hong Kong). The event marks a comeback for the city's famous harbour fireworks, which were cancelled last year after a deadly fire in Tai Po.",
-      "summary_zh": "香港正在为史上最大规模的跨年烟花汇演做准备，这场长达15分钟的烟花将于12月31日午夜在维多利亚港上空绽放。超过5万枚烟花将点亮约1.3公里长的维港海面。倒数活动还将首次加入机器人舞蹈表演，整场汇演由中银香港冠名赞助。这场活动标志着香港著名的维港烟花强势回归，去年的烟花因大埔致命火灾而取消。",
-      "why_zh": "跨年烟花是全球都关注的话题，悉尼的跨年烟花也是世界闻名。“comeback（回归）”和“debut（首次的）”在营销和娱乐新闻里特别常见。",
+      "category": "markets",
+      "title_en": "ASX extends winning streak to seven sessions as market returns from Christmas break",
+      "title_zh": "澳股节后开门红：ASX 200连涨七个交易日，银行股领涨、铁矿石股走低",
+      "search_zh": "澳股 ASX 200 连涨七个交易日 9078点 圣诞假期后 银行股 Lynas 稀土 Fortescue 铁矿石",
+      "summary_en": "Australian shares rose for a seventh straight session on Tuesday, 29 December, the first trading day after the Christmas break. The S&P/ASX 200 index climbed 51 points to finish at about 9,078, with ten of the 11 sectors ending higher. The big four banks helped lead the gains, and rare earths producer Lynas also rose strongly. However, iron ore miners such as Fortescue weighed on the market.",
+      "summary_zh": "12月29日（周二）是圣诞假期后的第一个交易日，澳大利亚股市连续第七个交易日上涨。标普/澳证200指数（S&P/ASX 200）上涨51点，收于约9078点，11个板块中有10个收高。四大银行帮助带领大盘上涨，稀土生产商Lynas也大幅走高。不过，Fortescue等铁矿石矿企拖累了大盘。",
+      "why_zh": "年底的股市表现常被用来判断大家对新一年的信心，也跟很多澳洲人的养老金（super）息息相关。“winning streak（连胜）”和“weigh on（拖累）”是财经新闻里出镜率超高的说法。",
       "image": "",
       "image_credit": "",
-      "source": "The Standard (Hong Kong); South China Morning Post; Bernama; UDN (聯合新聞網); Sina (新浪); Guangdong HK-Macao Affairs Office (广东省委港澳办)",
-      "url": "https://www.thestandard.com.hk/news/article/351467/HK-plans-biggest-New-Years-Eve-fireworks",
+      "source": "QNC News; news.com.au (news24); Kalkine Media; Finimize; Beloud; Matrix News",
+      "url": "https://www.news24.com.au/latest/asx-200-climbs-51-points-as-banks-and-tech-drive-postchristmas-rally/news-story/a1e5b1d351e02f548cf695d956fae3b5",
       "vocab": [
         {
-          "word": "debut",
-          "phonetic": "/ˈdeɪbjuː/",
+          "word": "straight",
+          "phonetic": "/streɪt/",
           "pos": "adj.",
-          "zh": "首次的，首秀的",
-          "example": "The countdown will also feature a debut performance by dancing robots, and the show is sponsored by Bank of China (Hong Kong)."
+          "zh": "连续的",
+          "example": "Australian shares rose for a seventh straight session on Tuesday, 29 December, the first trading day after the Christmas break."
         },
         {
-          "word": "comeback",
-          "phonetic": "/ˈkʌmbæk/",
-          "pos": "n.",
-          "zh": "回归，东山再起",
-          "example": "The event marks a comeback for the city's famous harbour fireworks, which were cancelled last year after a deadly fire in Tai Po."
+          "word": "weighed on",
+          "phonetic": "/weɪd ɒn/",
+          "pos": "v.",
+          "zh": "拖累，压制（weigh on的过去式）",
+          "example": "However, iron ore miners such as Fortescue weighed on the market."
         }
       ],
       "explain": {
-        "one_liner": "去年停办的维港跨年烟花今年回来了，而且是香港史上最大的一场。",
+        "one_liner": "圣诞假期一过，澳股继续上涨，已经连涨七个交易日了，主要靠银行股撑腰。",
         "facts": [
           {
-            "icon": "🎆",
-            "name": "15分钟烟花",
-            "text": "12月31日午夜在维多利亚港上空燃放，是香港史上最大规模的跨年烟花。"
+            "icon": "📈",
+            "name": "连涨七个交易日",
+            "text": "12月29日是圣诞假期后的第一个交易日，澳股继续上涨。"
           },
           {
             "icon": "🔢",
-            "name": "5万多枚烟花",
-            "text": "超过5万枚烟花，覆盖约1.3公里海面。"
-          },
-          {
-            "icon": "📏",
-            "name": "约1.3公里",
-            "text": "烟花覆盖的维港海面长度。"
-          },
-          {
-            "icon": "🤖",
-            "name": "机器人跳舞",
-            "text": "倒数活动首次加入机器人舞蹈表演。"
+            "name": "ASX 200：涨51点",
+            "text": "收于约9078点，11个板块里有10个上涨。"
           },
           {
             "icon": "🏦",
-            "name": "中银香港",
-            "text": "这场烟花汇演的冠名赞助商。"
+            "name": "四大银行",
+            "text": "带领大盘上涨的主力。"
           },
           {
-            "icon": "🔥",
-            "name": "大埔火灾",
-            "text": "去年的跨年烟花因为这场致命火灾被取消。"
+            "icon": "🧲",
+            "name": "Lynas",
+            "text": "稀土生产商，当天股价大幅走高。"
+          },
+          {
+            "icon": "⛏️",
+            "name": "Fortescue等铁矿石矿企",
+            "text": "当天走低，拖累了大盘。"
           }
         ],
         "relations": [
           {
-            "a": "大埔火灾",
-            "b": "去年的维港烟花",
-            "type": "cause",
-            "label": "导致烟花取消"
-          },
-          {
-            "a": "中银香港",
-            "b": "跨年烟花",
+            "a": "四大银行",
+            "b": "ASX 200",
             "type": "good",
-            "label": "冠名赞助"
+            "label": "带领大盘上涨"
           },
           {
-            "a": "机器人表演",
-            "b": "倒数活动",
+            "a": "铁矿石矿企",
+            "b": "ASX 200",
+            "type": "bad",
+            "label": "拖累大盘"
+          },
+          {
+            "a": "圣诞假期结束",
+            "b": "澳股交易",
             "type": "neutral",
-            "label": "首次加入的新花样"
+            "label": "节后第一个交易日"
           }
         ],
         "points": [
-          "香港将在12月31日午夜上演15分钟、史上最大规模的跨年烟花。",
-          "超过5万枚烟花，覆盖约1.3公里海面。",
-          "倒数活动首次加入机器人舞蹈，由中银香港冠名赞助。",
-          "去年烟花因大埔火灾取消，今年是回归之年。"
+          "澳股在12月29日连续第七个交易日上涨。",
+          "ASX 200上涨51点，收于约9078点，11个板块中10个收高。",
+          "四大银行领涨，稀土股Lynas也大涨。",
+          "Fortescue等铁矿石矿企下跌，拖累大盘。"
         ],
-        "relevance": "跨年烟花是城市营销和品牌赞助的大舞台：银行冠名、“史上最大”“首次加入机器人”这些都是吸引眼球的宣传点。悉尼跨年烟花同样是全球直播的大IP，看看香港怎么包装，可以给你做节日营销带来灵感。",
+        "relevance": "股市涨跌会影响消费者和企业的信心，进而影响新一年的营销预算和消费意愿。银行、矿业是澳洲经济的两大支柱，看懂这类简单的市场新闻，和客户、同事聊天时也更有话题。",
         "phrase": {
-          "en": "mark a comeback",
-          "zh": "标志着回归"
+          "en": "a winning streak",
+          "zh": "连胜，连续上涨"
         }
       }
     },
     {
       "category": "china",
-      "title_en": "New Year holiday travel heats up in China as concerts drive hotel bookings",
-      "title_zh": "元旦出游升温：国内机票预订超208万张，跨年演唱会带火周边酒店",
-      "search_zh": "2027元旦假期 机票预订 208万张 航旅纵横 跨年演唱会 周边酒店预订 13倍 哈尔滨 冰雪游",
-      "summary_en": "Travel demand in mainland China is heating up ahead of the New Year's Day holiday, which runs from 1 to 3 January. Data from the flight-booking platform Hanglv Zongheng showed that more than 2.08 million domestic air tickets had been booked for the holiday as of 22 December. New Year's Eve concerts are a major driver, with hotel bookings near some concert venues jumping more than 13-fold compared with a year earlier, according to online travel platforms. Ice-and-snow trips are also popular, with Harbin in the north-east among the hot destinations.",
-      "summary_zh": "元旦假期（1月1日至3日）临近，中国内地的出游需求正在升温。航旅纵横平台的数据显示，截至12月22日，元旦假期国内航线机票预订量已超过208万张。跨年夜演唱会是一大推动力，在线旅游平台数据显示，部分演唱会场馆周边的酒店预订量同比激增超过13倍。冰雪游也很受欢迎，东北的哈尔滨是热门目的地之一。",
-      "why_zh": "“跟着演唱会去旅行”是年轻人的新消费方式，也是营销圈常说的“票根经济”。“heat up（升温）”和“driver（推动因素）”是写市场分析时的高频词。",
+      "title_en": "Beijing–Shanghai high-speed railway launches first nonstop trains",
+      "title_zh": "京沪高铁首开“一站直达”列车：1318公里中途不停，最快4小时08分",
+      "search_zh": "京沪高铁 一站直达 4小时08分 北京南 上海虹桥 1318公里 新运行图 2026年12月28日 票价",
+      "summary_en": "China's Beijing–Shanghai high-speed railway began running its first nonstop trains on 28 December, as a new national rail timetable took effect. Four nonstop services a day, two in each direction, now link Beijing South and Shanghai Hongqiao stations without stopping along the 1,318-kilometre route. The fastest journey takes 4 hours and 8 minutes, about 10 minutes quicker than the previous fastest train, which stopped at Nanjing South. Chinese media reported that fares on the new nonstop trains are higher, sparking online debate about whether the time saved is worth the extra cost.",
+      "summary_zh": "12月28日，随着全国铁路新的列车运行图实施，中国京沪高铁首次开行一站直达列车。每天开行4趟直达列车，每个方向各2趟，连接北京南站和上海虹桥站，1318公里的全程中途不停。最快的一趟全程只需4小时08分，比此前经停南京南站的最快列车快了大约10分钟。据中国媒体报道，新的直达列车票价有所上涨，引发了网友关于“省下的时间值不值这份钱”的讨论。",
+      "why_zh": "京沪高铁是中国最繁忙的线路之一，“高铁还是飞机”是很多人出行时的真实选择。“nonstop（直达的）”和“worth the extra cost（值得多花钱）”在旅游和产品定价话题里都很常用。",
       "image": "",
       "image_credit": "",
-      "source": "Sichuan Daily / Cover News (封面新闻); Yangtse Evening Post (扬子晚报); CCTV News (央视新闻); 21st Century Business Herald (21财经); CNR (央广网); Sina Finance (新浪财经)",
-      "url": "https://www.yzwb.net/news/txs/202612/t20261225_425915.html",
+      "source": "SCIO (english.scio.gov.cn); 21st Century Business Herald (21财经); Sina (新浪); The Paper (澎湃新闻); Travelling for Business; olachina.org",
+      "url": "https://www.21jingji.com/article/20261228/herald/90df9aaab9aebb3c2977fe362dfffc61.html",
       "vocab": [
         {
-          "word": "heating up",
-          "phonetic": "/ˈhiːtɪŋ ʌp/",
-          "pos": "v.",
-          "zh": "升温，变得火热",
-          "example": "Travel demand in mainland China is heating up ahead of the New Year's Day holiday, which runs from 1 to 3 January."
+          "word": "nonstop",
+          "phonetic": "/ˌnɒnˈstɒp/",
+          "pos": "adj.",
+          "zh": "直达的，中途不停的",
+          "example": "China's Beijing–Shanghai high-speed railway began running its first nonstop trains on 28 December, as a new national rail timetable took effect."
         },
         {
-          "word": "driver",
-          "phonetic": "/ˈdraɪvə/",
-          "pos": "n.",
-          "zh": "推动因素，驱动力",
-          "example": "New Year's Eve concerts are a major driver, with hotel bookings near some concert venues jumping more than 13-fold compared with a year earlier, according to online travel platforms."
+          "word": "sparking",
+          "phonetic": "/ˈspɑːkɪŋ/",
+          "pos": "v.",
+          "zh": "引发，激起（spark的现在分词）",
+          "example": "Chinese media reported that fares on the new nonstop trains are higher, sparking online debate about whether the time saved is worth the extra cost."
         }
       ],
       "explain": {
-        "one_liner": "元旦快到了，国内大家忙着订机票订酒店，跨年演唱会成了带动出游的“发动机”。",
+        "one_liner": "北京到上海的高铁现在可以一站不停直达了，最快4小时08分，但票也贵了一点。",
         "facts": [
           {
-            "icon": "📅",
-            "name": "元旦假期",
-            "text": "1月1日到3日，共3天。"
+            "icon": "🚄",
+            "name": "一站直达列车",
+            "text": "12月28日随全国铁路新运行图开行，是京沪高铁第一次开这种车。"
           },
           {
-            "icon": "✈️",
-            "name": "超208万张",
-            "text": "截至12月22日，元旦假期国内航线机票预订量（航旅纵横数据）。"
+            "icon": "🔢",
+            "name": "每天4趟",
+            "text": "每个方向各2趟，往返北京南站和上海虹桥站。"
           },
           {
-            "icon": "🎤",
-            "name": "跨年演唱会",
-            "text": "出游的一大推动力。"
+            "icon": "📏",
+            "name": "1318公里",
+            "text": "京沪高铁全程，直达车中途一站不停。"
           },
           {
-            "icon": "🏨",
-            "name": "超13倍",
-            "text": "部分演唱会场馆周边酒店预订量的同比增幅。"
+            "icon": "⏱️",
+            "name": "4小时08分",
+            "text": "最快用时，比此前经停南京南站的最快列车快约10分钟。"
           },
           {
-            "icon": "❄️",
-            "name": "哈尔滨",
-            "text": "冰雪游的热门目的地之一。"
+            "icon": "💰",
+            "name": "票价上涨",
+            "text": "直达车票价更高，网友讨论省下的时间值不值。"
           }
         ],
         "relations": [
           {
-            "a": "跨年演唱会",
-            "b": "周边酒店",
+            "a": "新列车运行图",
+            "b": "一站直达列车",
             "type": "cause",
-            "label": "带动预订量暴涨"
+            "label": "随新运行图开行"
           },
           {
-            "a": "元旦假期",
-            "b": "机票预订",
-            "type": "cause",
-            "label": "带动出行需求升温"
-          },
-          {
-            "a": "冰雪游",
-            "b": "哈尔滨",
+            "a": "一站直达",
+            "b": "旅行时间",
             "type": "good",
-            "label": "成为热门目的地"
+            "label": "缩短约10分钟"
+          },
+          {
+            "a": "票价上涨",
+            "b": "网友",
+            "type": "bad",
+            "label": "引发值不值的讨论"
           }
         ],
         "points": [
-          "元旦假期为1月1日至3日，出游需求升温。",
-          "截至12月22日，国内航线机票预订超208万张。",
-          "部分演唱会场馆周边酒店预订量同比增长超13倍。",
-          "冰雪游也很火，哈尔滨是热门目的地之一。"
+          "12月28日起，京沪高铁首次开行一站直达列车。",
+          "每天4趟，往返北京南和上海虹桥，全程1318公里中途不停。",
+          "最快4小时08分，比之前最快的车快约10分钟。",
+          "直达车票价更高，引发网友讨论。"
         ],
-        "relevance": "演唱会带动酒店、交通和餐饮消费，是“一张门票撬动一座城”的典型案例。在澳洲，大型演唱会和体育赛事同样会带火周边生意，做营销时可以借鉴这种“活动+旅游”的打包思路，也可以留意中国游客的出行趋势。",
+        "relevance": "这是一个典型的“高端版产品”定价案例：更快、更省心，但要多花钱，消费者是否买单很值得营销人观察。如果你回国探亲或出差往返北京上海，也多了一个出行选择。",
         "phrase": {
-          "en": "a major driver",
-          "zh": "一大推动力"
+          "en": "worth the extra cost",
+          "zh": "值得多花这笔钱"
         }
       }
     }
