@@ -14813,5 +14813,212 @@
         ]
       }
     ]
+  },
+  {
+    "id": "emoji-moods",
+    "added": "2026-12-30",
+    "name": "表情符号的意思",
+    "icon": "💭",
+    "prompt": "这个符号什么意思？",
+    "items": [
+      {
+        "emoji": "💤",
+        "w": "snooze",
+        "ph": "/snuːz/",
+        "pos": "v./n.",
+        "zh": "打盹；贪睡",
+        "ex": "I hit snooze three times this morning.",
+        "tip": "snooze button 闹钟贪睡键；You snooze, you lose 手慢无",
+        "accept": [
+          "snooze",
+          "nap",
+          "doze"
+        ],
+        "near": [
+          "daydream"
+        ]
+      },
+      {
+        "emoji": "💢",
+        "w": "cranky",
+        "ph": "/ˈkræŋki/",
+        "pos": "adj.",
+        "zh": "脾气暴躁的",
+        "ex": "I get cranky when I'm hungry.",
+        "tip": "澳洲常用；hangry = 饿到发火",
+        "accept": [
+          "cranky",
+          "grumpy",
+          "hangry"
+        ],
+        "near": [
+          "crappy"
+        ]
+      },
+      {
+        "emoji": "💫",
+        "w": "seeing stars",
+        "ph": "/ˌsiːɪŋ ˈstɑːz/",
+        "pos": "adj.",
+        "zh": "眼冒金星",
+        "ex": "I hit my head and was seeing stars.",
+        "tip": "头被撞后的晕眩感",
+        "accept": [
+          "seeing stars",
+          "dazed"
+        ],
+        "near": [
+          "daydream"
+        ]
+      },
+      {
+        "emoji": "💭",
+        "w": "daydream",
+        "ph": "/ˈdeɪdriːm/",
+        "pos": "v./n.",
+        "zh": "做白日梦，发呆",
+        "ex": "Stop daydreaming and finish the deck!",
+        "tip": "zone out 走神",
+        "accept": [
+          "daydream",
+          "zone out"
+        ],
+        "near": [
+          "snooze"
+        ]
+      },
+      {
+        "emoji": "💣",
+        "w": "bombshell",
+        "ph": "/ˈbɒmʃel/",
+        "pos": "n.",
+        "zh": "爆炸性消息",
+        "ex": "The CEO dropped a bombshell at the meeting.",
+        "tip": "drop a bombshell 宣布惊人消息",
+        "accept": [
+          "bombshell",
+          "shock news"
+        ],
+        "near": [
+          "jinx"
+        ]
+      },
+      {
+        "emoji": "💩",
+        "w": "crappy",
+        "ph": "/ˈkræpi/",
+        "pos": "adj.",
+        "zh": "很烂的（口语）",
+        "ex": "The wifi here is crappy.",
+        "tip": "较粗俗，熟人间用；正式说 poor",
+        "accept": [
+          "crappy",
+          "rubbish",
+          "lousy"
+        ],
+        "near": [
+          "cranky"
+        ]
+      },
+      {
+        "emoji": "💌",
+        "w": "love letter",
+        "ph": "/ˈlʌv ˌletə/",
+        "pos": "n.",
+        "zh": "情书",
+        "ex": "He wrote her a love letter for their anniversary.",
+        "tip": "fan mail 粉丝来信",
+        "accept": [
+          "love letter"
+        ],
+        "near": [
+          "heartfelt"
+        ]
+      },
+      {
+        "emoji": "💘",
+        "w": "smitten",
+        "ph": "/ˈsmɪtn/",
+        "pos": "adj.",
+        "zh": "一见倾心的",
+        "ex": "He's totally smitten with his new girlfriend.",
+        "tip": "be smitten with sb 迷上某人",
+        "accept": [
+          "smitten",
+          "head over heels",
+          "crush"
+        ],
+        "near": [
+          "heartfelt"
+        ]
+      },
+      {
+        "emoji": "💝",
+        "w": "heartfelt",
+        "ph": "/ˈhɑːtfelt/",
+        "pos": "adj.",
+        "zh": "真诚的，衷心的",
+        "ex": "Thanks for your heartfelt message.",
+        "tip": "Heartfelt thanks 衷心感谢（卡片常用）",
+        "accept": [
+          "heartfelt",
+          "sincere"
+        ],
+        "near": [
+          "love letter"
+        ]
+      },
+      {
+        "emoji": "🔮",
+        "w": "crystal ball",
+        "ph": "/ˌkrɪstl ˈbɔːl/",
+        "pos": "n.",
+        "zh": "水晶球（预测）",
+        "ex": "I don't have a crystal ball — I can't predict sales.",
+        "tip": "职场常用：没法预知未来",
+        "accept": [
+          "crystal ball",
+          "fortune telling",
+          "predict"
+        ],
+        "near": [
+          "jinx"
+        ]
+      },
+      {
+        "emoji": "🧿",
+        "w": "jinx",
+        "ph": "/dʒɪŋks/",
+        "pos": "v./n.",
+        "zh": "乌鸦嘴；带来霉运",
+        "ex": "Don't say it'll be sunny — you'll jinx it!",
+        "tip": "touch wood 澳洲说法=摸木头保平安",
+        "accept": [
+          "jinx",
+          "bad luck",
+          "evil eye"
+        ],
+        "near": [
+          "crystal ball"
+        ]
+      },
+      {
+        "emoji": "🎉",
+        "w": "party popper",
+        "ph": "/ˈpɑːti ˌpɒpə/",
+        "pos": "n.",
+        "zh": "礼花筒，拉炮",
+        "ex": "We'll pop party poppers at midnight.",
+        "tip": "countdown 倒数",
+        "accept": [
+          "party popper",
+          "popper",
+          "confetti"
+        ],
+        "near": [
+          "bombshell"
+        ]
+      }
+    ]
   }
 ]
