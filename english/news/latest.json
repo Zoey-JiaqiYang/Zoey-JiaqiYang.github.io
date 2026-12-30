@@ -1,276 +1,215 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T01:54:54+11:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T01:55:11+11:00",
   "items": [
     {
       "category": "australia",
-      "title_en": "Victoria and South Australia face catastrophic fire danger as heatwave peaks",
-      "title_zh": "维州和南澳迎来“灾难级”火险：高温大风来袭，维州称“或已躲过最坏情况”",
-      "search_zh": "维多利亚州 南澳 灾难级火险 热浪 Wimmera Mallee Riverland 停电 冷锋 2026年12月29日",
-      "summary_en": "Parts of South Australia and western Victoria faced catastrophic fire danger, the highest rating, on Tuesday, 29 December, as temperatures reached the mid-40s and strong winds swept across the region. In South Australia, power company SA Power Networks warned tens of thousands of customers that it might cut their electricity as a last resort to stop power lines from sparking fires. In Victoria, several fires triggered emergency warnings, but these were downgraded after a cool change moved through the state. Victorian authorities said the state had perhaps avoided the worst, although thousands of people were left without power and officials warned the risk was not over.",
-      "summary_zh": "12月29日（周二），南澳部分地区和维州西部迎来最高级别的“灾难级”火险，气温升至40多度（约45度左右），强风席卷当地。在南澳，电力公司SA Power Networks向数万名用户发出警告，称可能会把断电作为最后手段，以防电线引发火灾。在维州，多处火灾一度触发紧急警报，但随着冷锋过境，警报级别都被下调。维州当局表示，该州或许已经躲过了最坏的情况，不过仍有数千人断电，官员也提醒风险还没有结束。",
-      "why_zh": "山火和热浪是澳洲夏天绕不开的话题，直接影响出行、停电和户外活动。“catastrophic（灾难级的）”是澳洲火险的最高级别，新闻里常见；“as a last resort（作为最后手段）”在工作邮件里也很好用。",
+      "title_en": "Australia's new gambling advertising rules start on 1 January",
+      "title_zh": "澳洲博彩广告新规1月1日起实施：明星、运动员和网红不能再代言",
+      "search_zh": "澳大利亚 博彩广告 新规 2027年1月1日 网红 运动员 明星 禁止代言 免费电视 每小时三条 直播体育",
+      "summary_en": "New rules restricting gambling advertising in Australia take effect on Friday, 1 January 2027, as the first stage of a reform package that will be rolled out over several years. Under the changes, gambling ads can no longer feature notable people such as athletes, celebrities and social media influencers, and retired sports stars are covered too. The reforms also limit free-to-air TV channels to three betting ads per hour at certain times and ban betting ads during live sport broadcasts. However, some anti-gambling advocates say the rules do not go far enough because they stop short of a complete ban on gambling advertising.",
+      "summary_zh": "澳大利亚限制博彩广告的新规将于2027年1月1日（周五）生效，这是一整套分几年逐步推出的改革措施的第一阶段。根据新规，博彩广告不能再出现运动员、明星和社交媒体网红等知名人士，退役的体育明星也包括在内。改革还规定，免费电视频道在特定时段每小时最多只能播放三条投注广告，并禁止在体育直播期间播放投注广告。不过，一些反赌博人士认为这些规定还不够严格，因为它们并没有全面禁止博彩广告。",
+      "why_zh": "这是直接影响澳洲广告和营销行业的新规：网红营销、体育赞助和电视广告都会受到影响。“feature（以……为主角；出现）”和“stop short of（没有走到……那一步）”在商业和新闻英语里都很常用。",
       "image": "",
       "image_credit": "",
-      "source": "ABC News (Australia); AAP (via The Canberra Times, Michael West Media); InDaily; Farm Online; news.com.au",
-      "url": "https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346",
+      "source": "SBS News; Mcgoo Magazine; nacionale.com; iGB (iGaming Business); The Double Down; SCCG Management; Yogonet",
+      "url": "https://www.sbs.com.au/news/article/whats-changing-in-australia-from-1-january/lbu361v9s",
       "vocab": [
         {
-          "word": "catastrophic",
-          "phonetic": "/ˌkætəˈstrɒfɪk/",
-          "pos": "adj.",
-          "zh": "灾难性的；（澳洲火险）灾难级的",
-          "example": "Parts of South Australia and western Victoria faced catastrophic fire danger, the highest rating, on Tuesday, 29 December, as temperatures reached the mid-40s and strong winds swept across the region."
-        },
-        {
-          "word": "last resort",
-          "phonetic": "/lɑːst rɪˈzɔːt/",
-          "pos": "n.",
-          "zh": "最后手段，不得已的办法",
-          "example": "In South Australia, power company SA Power Networks warned tens of thousands of customers that it might cut their electricity as a last resort to stop power lines from sparking fires."
-        }
-      ],
-      "explain": {
-        "one_liner": "又热又大风的一天，南澳和维州西部拉响了最高级别的火险警报，好在维州暂时有惊无险。",
-        "facts": [
-          {
-            "icon": "🔥",
-            "name": "灾难级火险（Catastrophic）",
-            "text": "澳洲火险等级里最高的一级，12月29日出现在南澳部分地区和维州西部。"
-          },
-          {
-            "icon": "🌡️",
-            "name": "40多度高温+强风",
-            "text": "气温升到40多度，再加上强风，火特别容易烧起来、蔓延开。"
-          },
-          {
-            "icon": "🔌",
-            "name": "SA Power Networks",
-            "text": "南澳的电力公司，提醒数万名用户：必要时会主动断电，防止电线引发山火。"
-          },
-          {
-            "icon": "🌬️",
-            "name": "冷锋（cool change）",
-            "text": "过境维州后，多处火灾的紧急警报被下调。"
-          },
-          {
-            "icon": "🏠",
-            "name": "数千人断电",
-            "text": "维州虽然“或已躲过最坏情况”，但仍有数千人没电，风险也还没结束。"
-          }
-        ],
-        "relations": [
-          {
-            "a": "高温和强风",
-            "b": "灾难级火险",
-            "type": "cause",
-            "label": "让火险升到最高级"
-          },
-          {
-            "a": "SA Power Networks",
-            "b": "南澳用户",
-            "type": "neutral",
-            "label": "警告可能主动断电"
-          },
-          {
-            "a": "冷锋",
-            "b": "维州紧急警报",
-            "type": "good",
-            "label": "过境后警报下调"
-          }
-        ],
-        "points": [
-          "12月29日，南澳部分地区和维州西部出现最高级别的灾难级火险。",
-          "南澳电力公司提醒数万用户，必要时会把断电作为最后手段。",
-          "维州多处火灾一度发出紧急警报，冷锋过境后警报下调。",
-          "维州称或许躲过了最坏情况，但仍有数千人断电，风险未结束。"
-        ],
-        "relevance": "在澳洲做营销，夏天的极端天气会直接影响活动安排、门店客流和户外广告投放，遇到火险日很多品牌还会暂停促销、改发安全提示。关注火险等级和停电预警，也能帮你保护自己和家人的安全。",
-        "phrase": {
-          "en": "as a last resort",
-          "zh": "作为最后手段，不得已时"
-        }
-      }
-    },
-    {
-      "category": "markets",
-      "title_en": "ASX extends winning streak to seven sessions as market returns from Christmas break",
-      "title_zh": "澳股节后开门红：ASX 200连涨七个交易日，银行股领涨、铁矿石股走低",
-      "search_zh": "澳股 ASX 200 连涨七个交易日 9078点 圣诞假期后 银行股 Lynas 稀土 Fortescue 铁矿石",
-      "summary_en": "Australian shares rose for a seventh straight session on Tuesday, 29 December, the first trading day after the Christmas break. The S&P/ASX 200 index climbed 51 points to finish at about 9,078, with ten of the 11 sectors ending higher. The big four banks helped lead the gains, and rare earths producer Lynas also rose strongly. However, iron ore miners such as Fortescue weighed on the market.",
-      "summary_zh": "12月29日（周二）是圣诞假期后的第一个交易日，澳大利亚股市连续第七个交易日上涨。标普/澳证200指数（S&P/ASX 200）上涨51点，收于约9078点，11个板块中有10个收高。四大银行帮助带领大盘上涨，稀土生产商Lynas也大幅走高。不过，Fortescue等铁矿石矿企拖累了大盘。",
-      "why_zh": "年底的股市表现常被用来判断大家对新一年的信心，也跟很多澳洲人的养老金（super）息息相关。“winning streak（连胜）”和“weigh on（拖累）”是财经新闻里出镜率超高的说法。",
-      "image": "",
-      "image_credit": "",
-      "source": "QNC News; news.com.au (news24); Kalkine Media; Finimize; Beloud; Matrix News",
-      "url": "https://www.news24.com.au/latest/asx-200-climbs-51-points-as-banks-and-tech-drive-postchristmas-rally/news-story/a1e5b1d351e02f548cf695d956fae3b5",
-      "vocab": [
-        {
-          "word": "straight",
-          "phonetic": "/streɪt/",
-          "pos": "adj.",
-          "zh": "连续的",
-          "example": "Australian shares rose for a seventh straight session on Tuesday, 29 December, the first trading day after the Christmas break."
-        },
-        {
-          "word": "weighed on",
-          "phonetic": "/weɪd ɒn/",
+          "word": "feature",
+          "phonetic": "/ˈfiːtʃə/",
           "pos": "v.",
-          "zh": "拖累，压制（weigh on的过去式）",
-          "example": "However, iron ore miners such as Fortescue weighed on the market."
+          "zh": "以……为特色；（广告、节目中）出现……",
+          "example": "Under the changes, gambling ads can no longer feature notable people such as athletes, celebrities and social media influencers, and retired sports stars are covered too."
+        },
+        {
+          "word": "stop short of",
+          "phonetic": "/stɒp ʃɔːt ɒv/",
+          "pos": "phr. v.",
+          "zh": "差一点没做到；没有走到……那一步",
+          "example": "However, some anti-gambling advocates say the rules do not go far enough because they stop short of a complete ban on gambling advertising."
         }
       ],
       "explain": {
-        "one_liner": "圣诞假期一过，澳股继续上涨，已经连涨七个交易日了，主要靠银行股撑腰。",
+        "one_liner": "从2027年1月1日起，澳洲的博彩广告要“收着点”了：不能再请明星和网红，电视上的投注广告也有了限制。",
         "facts": [
           {
-            "icon": "📈",
-            "name": "连涨七个交易日",
-            "text": "12月29日是圣诞假期后的第一个交易日，澳股继续上涨。"
+            "icon": "📅",
+            "name": "2027年1月1日（周五）",
+            "text": "博彩广告新规开始生效，是一整套改革的第一阶段，后面几年还会陆续推出。"
           },
           {
-            "icon": "🔢",
-            "name": "ASX 200：涨51点",
-            "text": "收于约9078点，11个板块里有10个上涨。"
+            "icon": "🌟",
+            "name": "知名人士禁令",
+            "text": "运动员、明星、社交媒体网红都不能出现在博彩广告里，退役体育明星也算。"
           },
           {
-            "icon": "🏦",
-            "name": "四大银行",
-            "text": "带领大盘上涨的主力。"
+            "icon": "📺",
+            "name": "免费电视：每小时最多3条",
+            "text": "在特定时段，免费电视频道每小时最多只能播三条投注广告。"
           },
           {
-            "icon": "🧲",
-            "name": "Lynas",
-            "text": "稀土生产商，当天股价大幅走高。"
+            "icon": "🏉",
+            "name": "体育直播",
+            "text": "体育直播期间禁止播放投注广告。"
           },
           {
-            "icon": "⛏️",
-            "name": "Fortescue等铁矿石矿企",
-            "text": "当天走低，拖累了大盘。"
+            "icon": "🗣️",
+            "name": "反赌博人士",
+            "text": "认为新规不够严格，因为没有全面禁止博彩广告。"
           }
         ],
         "relations": [
           {
-            "a": "四大银行",
-            "b": "ASX 200",
-            "type": "good",
-            "label": "带领大盘上涨"
-          },
-          {
-            "a": "铁矿石矿企",
-            "b": "ASX 200",
+            "a": "新规",
+            "b": "博彩公司",
             "type": "bad",
-            "label": "拖累大盘"
+            "label": "限制广告方式"
           },
           {
-            "a": "圣诞假期结束",
-            "b": "澳股交易",
+            "a": "新规",
+            "b": "明星和网红",
             "type": "neutral",
-            "label": "节后第一个交易日"
+            "label": "不能再代言博彩广告"
+          },
+          {
+            "a": "反赌博人士",
+            "b": "新规",
+            "type": "bad",
+            "label": "认为力度不够"
           }
         ],
         "points": [
-          "澳股在12月29日连续第七个交易日上涨。",
-          "ASX 200上涨51点，收于约9078点，11个板块中10个收高。",
-          "四大银行领涨，稀土股Lynas也大涨。",
-          "Fortescue等铁矿石矿企下跌，拖累大盘。"
+          "博彩广告新规2027年1月1日起生效，是分几年推出的改革的第一步。",
+          "运动员、明星和网红（包括退役体育明星）不能再出现在博彩广告里。",
+          "免费电视在特定时段每小时最多3条投注广告，体育直播期间禁播。",
+          "一些反赌博人士认为新规没有全面禁止博彩广告，还不够。"
         ],
-        "relevance": "股市涨跌会影响消费者和企业的信心，进而影响新一年的营销预算和消费意愿。银行、矿业是澳洲经济的两大支柱，看懂这类简单的市场新闻，和客户、同事聊天时也更有话题。",
+        "relevance": "这条新闻和营销工作直接相关：它说明澳洲对“谁可以代言、在哪里投放、什么时候投放”管得越来越细。即使你不做博彩行业，也能从中看到网红营销和体育营销的监管趋势，做投放计划时要多留意合规要求。",
         "phrase": {
-          "en": "a winning streak",
-          "zh": "连胜，连续上涨"
+          "en": "stop short of",
+          "zh": "没有走到……那一步，差一点没做到"
         }
       }
     },
     {
       "category": "china",
-      "title_en": "Beijing–Shanghai high-speed railway launches first nonstop trains",
-      "title_zh": "京沪高铁首开“一站直达”列车：1318公里中途不停，最快4小时08分",
-      "search_zh": "京沪高铁 一站直达 4小时08分 北京南 上海虹桥 1318公里 新运行图 2026年12月28日 票价",
-      "summary_en": "China's Beijing–Shanghai high-speed railway began running its first nonstop trains on 28 December, as a new national rail timetable took effect. Four nonstop services a day, two in each direction, now link Beijing South and Shanghai Hongqiao stations without stopping along the 1,318-kilometre route. The fastest journey takes 4 hours and 8 minutes, about 10 minutes quicker than the previous fastest train, which stopped at Nanjing South. Chinese media reported that fares on the new nonstop trains are higher, sparking online debate about whether the time saved is worth the extra cost.",
-      "summary_zh": "12月28日，随着全国铁路新的列车运行图实施，中国京沪高铁首次开行一站直达列车。每天开行4趟直达列车，每个方向各2趟，连接北京南站和上海虹桥站，1318公里的全程中途不停。最快的一趟全程只需4小时08分，比此前经停南京南站的最快列车快了大约10分钟。据中国媒体报道，新的直达列车票价有所上涨，引发了网友关于“省下的时间值不值这份钱”的讨论。",
-      "why_zh": "京沪高铁是中国最繁忙的线路之一，“高铁还是飞机”是很多人出行时的真实选择。“nonstop（直达的）”和“worth the extra cost（值得多花钱）”在旅游和产品定价话题里都很常用。",
+      "title_en": "China's 2027 trade-in subsidies focus on electric cars, drop phones and appliances",
+      "title_zh": "2027年“国补”定了：重点补新能源车，手机家电退出，没旧车也能补",
+      "search_zh": "2027年 国补 以旧换新 新能源车 新购补贴 6% 最高1.3万元 家电 手机 不再补贴 家庭清洁机器人 400亿元 超长期特别国债",
+      "summary_en": "China has announced its consumer trade-in subsidy programme for 2027, and this time the support is focused mainly on new energy vehicles. Petrol cars, home appliances and smartphones will no longer receive national trade-in subsidies, while household cleaning robots have been added to the list. In a new change, buyers who do not scrap or trade in an old car can also get a subsidy worth 6% of the price of a new energy car, up to 13,000 yuan. China's national planning agency said it had allocated a first batch of 40 billion yuan from ultra-long special treasury bonds so that local governments could start the programme early.",
+      "summary_zh": "中国公布了2027年的消费品以旧换新补贴政策，这次的支持重点主要放在新能源汽车上。燃油车、家电和智能手机将不再享受国家以旧换新补贴，而家庭清洁机器人则被新加入补贴名单。一个新变化是，没有报废或置换旧车的消费者也能获得补贴，金额为新能源车车价的6%，最高1.3万元。中国国家发展改革委表示，已从超长期特别国债中下达第一批400亿元资金，让地方政府能够尽早启动这项政策。",
+      "why_zh": "“国补”关系到国内很多家庭买车、买家电的决定，也是观察中国消费趋势的风向标。“scrap（报废）”和“allocate（拨出、分配）”是商业和政策新闻里的高频词。",
       "image": "",
       "image_credit": "",
-      "source": "SCIO (english.scio.gov.cn); 21st Century Business Herald (21财经); Sina (新浪); The Paper (澎湃新闻); Travelling for Business; olachina.org",
-      "url": "https://www.21jingji.com/article/20261228/herald/90df9aaab9aebb3c2977fe362dfffc61.html",
+      "source": "Reuters (via TimesLIVE); CnEVPost; Sina Finance (新浪财经); ifeng Finance (凤凰网财经); 21st Century Business Herald (21财经); SMM (news.metal.com)",
+      "url": "https://www.timeslive.co.za/news/world/2026-12-29-china-renews-consumer-goods-trade-in-subsidy-scheme-for-2027/",
       "vocab": [
         {
-          "word": "nonstop",
-          "phonetic": "/ˌnɒnˈstɒp/",
-          "pos": "adj.",
-          "zh": "直达的，中途不停的",
-          "example": "China's Beijing–Shanghai high-speed railway began running its first nonstop trains on 28 December, as a new national rail timetable took effect."
+          "word": "scrap",
+          "phonetic": "/skræp/",
+          "pos": "v.",
+          "zh": "报废，废弃",
+          "example": "In a new change, buyers who do not scrap or trade in an old car can also get a subsidy worth 6% of the price of a new energy car, up to 13,000 yuan."
         },
         {
-          "word": "sparking",
-          "phonetic": "/ˈspɑːkɪŋ/",
+          "word": "allocated",
+          "phonetic": "/ˈæləkeɪtɪd/",
           "pos": "v.",
-          "zh": "引发，激起（spark的现在分词）",
-          "example": "Chinese media reported that fares on the new nonstop trains are higher, sparking online debate about whether the time saved is worth the extra cost."
+          "zh": "拨出，分配（allocate的过去分词）",
+          "example": "China's national planning agency said it had allocated a first batch of 40 billion yuan from ultra-long special treasury bonds so that local governments could start the programme early."
         }
       ],
       "explain": {
-        "one_liner": "北京到上海的高铁现在可以一站不停直达了，最快4小时08分，但票也贵了一点。",
+        "one_liner": "2027年的“国补”换了菜单：钱主要花在新能源车上，手机家电不补了，没有旧车直接买新能源车也能拿补贴。",
         "facts": [
           {
-            "icon": "🚄",
-            "name": "一站直达列车",
-            "text": "12月28日随全国铁路新运行图开行，是京沪高铁第一次开这种车。"
+            "icon": "🚗",
+            "name": "新能源车",
+            "text": "2027年以旧换新补贴的重点。"
           },
           {
-            "icon": "🔢",
-            "name": "每天4趟",
-            "text": "每个方向各2趟，往返北京南站和上海虹桥站。"
+            "icon": "📱",
+            "name": "手机、家电、燃油车",
+            "text": "不再享受国家以旧换新补贴。"
           },
           {
-            "icon": "📏",
-            "name": "1318公里",
-            "text": "京沪高铁全程，直达车中途一站不停。"
-          },
-          {
-            "icon": "⏱️",
-            "name": "4小时08分",
-            "text": "最快用时，比此前经停南京南站的最快列车快约10分钟。"
+            "icon": "🤖",
+            "name": "家庭清洁机器人",
+            "text": "新加入补贴名单。"
           },
           {
             "icon": "💰",
-            "name": "票价上涨",
-            "text": "直达车票价更高，网友讨论省下的时间值不值。"
+            "name": "直接新购：6%，最高1.3万元",
+            "text": "不用报废或置换旧车，买新能源车也能按车价6%拿补贴。"
+          },
+          {
+            "icon": "🏦",
+            "name": "第一批400亿元",
+            "text": "国家发展改革委从超长期特别国债中下达，让地方尽早启动。"
           }
         ],
         "relations": [
           {
-            "a": "新列车运行图",
-            "b": "一站直达列车",
-            "type": "cause",
-            "label": "随新运行图开行"
-          },
-          {
-            "a": "一站直达",
-            "b": "旅行时间",
+            "a": "国补政策",
+            "b": "新能源车",
             "type": "good",
-            "label": "缩短约10分钟"
+            "label": "重点支持"
           },
           {
-            "a": "票价上涨",
-            "b": "网友",
+            "a": "国补政策",
+            "b": "手机和家电",
             "type": "bad",
-            "label": "引发值不值的讨论"
+            "label": "不再补贴"
+          },
+          {
+            "a": "超长期特别国债",
+            "b": "地方政府",
+            "type": "cause",
+            "label": "提供第一批400亿元资金"
           }
         ],
         "points": [
-          "12月28日起，京沪高铁首次开行一站直达列车。",
-          "每天4趟，往返北京南和上海虹桥，全程1318公里中途不停。",
-          "最快4小时08分，比之前最快的车快约10分钟。",
-          "直达车票价更高，引发网友讨论。"
+          "2027年以旧换新补贴主要支持新能源车。",
+          "燃油车、家电和手机退出国家补贴，家庭清洁机器人新加入。",
+          "没有旧车也能补：直接买新能源车补车价6%，最高1.3万元。",
+          "第一批400亿元资金已下达，地方可以提前启动。"
         ],
-        "relevance": "这是一个典型的“高端版产品”定价案例：更快、更省心，但要多花钱，消费者是否买单很值得营销人观察。如果你回国探亲或出差往返北京上海，也多了一个出行选择。",
+        "relevance": "补贴到哪里，消费热点往往就跟到哪里。做营销的人可以借此观察中国消费者的需求变化，比如新能源车和智能家居品牌的机会；澳洲的华人社区和跨境电商也会关注这些变化。",
         "phrase": {
-          "en": "worth the extra cost",
-          "zh": "值得多花这笔钱"
+          "en": "a trade-in subsidy",
+          "zh": "以旧换新补贴"
         }
       }
+    },
+    {
+      "category": "entertainment",
+      "title_en": "Jay Chou surprises fans with new single \"Rock Saint\"",
+      "title_zh": "周杰伦新歌《摇滚圣徒》上线：巡演即兴改编变正式单曲，送歌迷新年惊喜",
+      "search_zh": "周杰伦 摇滚圣徒 新单曲 12月30日 嘉年华II 巡演 即兴 柯有伦 杨瑞代 MV",
+      "summary_en": "Mandopop star Jay Chou released a new single, \"Rock Saint\", at midnight on 30 December, Beijing time, as a New Year surprise for fans. The song is a rock version of his track \"Saint\", which he first improvised on stage during his Carnival II world tour. After fans kept asking for an official recording, Chou went into the studio, and guitarists Alan Kuo and Gary Yang joined him on the track. The music video premiered at noon the same day, and the new song quickly became a hot topic on Chinese social media.",
+      "summary_zh": "华语流行天王周杰伦于北京时间12月30日零点发布新单曲《摇滚圣徒》，作为送给歌迷的新年惊喜。这首歌是他的歌曲《圣徒》的摇滚版，最早是他在“嘉年华II”世界巡回演唱会上即兴改编演出的。在歌迷不断呼吁推出正式录音后，周杰伦走进录音室完成录制，吉他手柯有伦和杨瑞代也加入了这首歌的演奏。MV于当天中午12点首播，新歌很快成为中国社交媒体上的热门话题。",
+      "why_zh": "周杰伦是很多华人心中的“青春回忆”，新歌一出就刷屏。“improvise（即兴创作）”和“premiere（首映、首播）”在娱乐新闻里非常常见。",
+      "image": "",
+      "image_credit": "",
+      "source": "Sina Entertainment (新浪娱乐); Tencent News (腾讯新闻); GSM Global News; Stupid Dope",
+      "url": "https://ent.sina.cn/2026-12-30/detail-inkfwcqq9448454.d.html?vt=4",
+      "vocab": [
+        {
+          "word": "improvised",
+          "phonetic": "/ˈɪmprəvaɪzd/",
+          "pos": "v.",
+          "zh": "即兴创作，即兴表演（improvise的过去式）",
+          "example": "The song is a rock version of his track \"Saint\", which he first improvised on stage during his Carnival II world tour."
+        },
+        {
+          "word": "premiered",
+          "phonetic": "/ˈpremieəd/",
+          "pos": "v.",
+          "zh": "首映，首播（premiere的过去式）",
+          "example": "The music video premiered at noon the same day, and the new song quickly became a hot topic on Chinese social media."
+        }
+      ]
     }
   ]
 }
