@@ -15020,5 +15020,216 @@
         ]
       }
     ]
+  },
+  {
+    "id": "time-talk",
+    "added": "2026-12-31",
+    "name": "时间说法",
+    "icon": "⏰",
+    "prompt": "这个时间怎么说？",
+    "items": [
+      {
+        "emoji": "🕘",
+        "w": "nine-to-five",
+        "ph": "/ˌnaɪn tə ˈfaɪv/",
+        "pos": "n./adj.",
+        "zh": "朝九晚五的工作",
+        "ex": "I left my nine-to-five to freelance.",
+        "tip": "a 9-to-5 job 常规坐班",
+        "accept": [
+          "nine-to-five",
+          "9 to 5",
+          "office job"
+        ],
+        "near": [
+          "clock off"
+        ]
+      },
+      {
+        "emoji": "🕕",
+        "w": "clock off",
+        "ph": "/ˌklɒk ˈɒf/",
+        "pos": "phr.",
+        "zh": "打卡下班",
+        "ex": "I clock off at six on Fridays.",
+        "tip": "clock on/in 上班打卡",
+        "accept": [
+          "clock off",
+          "clock out",
+          "finish work"
+        ],
+        "near": [
+          "after-work drinks"
+        ]
+      },
+      {
+        "emoji": "🕗",
+        "w": "sharp",
+        "ph": "/ʃɑːp/",
+        "pos": "adv.",
+        "zh": "（时间）整，准时",
+        "ex": "Be there at eight sharp.",
+        "tip": "放在时间后面：8 o'clock sharp",
+        "accept": [
+          "sharp",
+          "on time",
+          "exactly"
+        ],
+        "near": [
+          "eleventh hour"
+        ]
+      },
+      {
+        "emoji": "🕚",
+        "w": "eleventh hour",
+        "ph": "/ɪˌlevnθ ˈaʊə/",
+        "pos": "n.",
+        "zh": "最后关头",
+        "ex": "They signed the deal at the eleventh hour.",
+        "tip": "at the eleventh hour 在最后一刻",
+        "accept": [
+          "eleventh hour",
+          "last minute"
+        ],
+        "near": [
+          "sharp"
+        ]
+      },
+      {
+        "emoji": "🕑",
+        "w": "mid-afternoon",
+        "ph": "/ˌmɪd ɑːftəˈnuːn/",
+        "pos": "n.",
+        "zh": "下午三四点",
+        "ex": "I always get a mid-afternoon slump.",
+        "tip": "afternoon slump 下午犯困",
+        "accept": [
+          "mid-afternoon",
+          "afternoon"
+        ],
+        "near": [
+          "smoko"
+        ]
+      },
+      {
+        "emoji": "🕙",
+        "w": "smoko",
+        "ph": "/ˈsməʊkəʊ/",
+        "pos": "n.",
+        "zh": "工间休息（澳洲）",
+        "ex": "We'll chat at smoko.",
+        "tip": "原指抽烟休息，现指茶歇",
+        "accept": [
+          "smoko",
+          "tea break",
+          "morning tea"
+        ],
+        "near": [
+          "mid-afternoon"
+        ]
+      },
+      {
+        "emoji": "🕜",
+        "w": "half past one",
+        "ph": "/ˌhɑːf pɑːst ˈwʌn/",
+        "pos": "phr.",
+        "zh": "一点半",
+        "ex": "Lunch is booked for half past one.",
+        "tip": "= 1:30",
+        "accept": [
+          "half past one",
+          "1:30",
+          "one thirty"
+        ],
+        "near": [
+          "half eleven"
+        ]
+      },
+      {
+        "emoji": "🕦",
+        "w": "half eleven",
+        "ph": "/ˌhɑːf ɪˈlevn/",
+        "pos": "phr.",
+        "zh": "十一点半（口语）",
+        "ex": "I'll meet you at half eleven.",
+        "tip": "澳/英口语 = half past eleven，不是10:30！",
+        "accept": [
+          "half eleven",
+          "half past eleven",
+          "11:30"
+        ],
+        "near": [
+          "half past one"
+        ]
+      },
+      {
+        "emoji": "🕒",
+        "w": "three-ish",
+        "ph": "/ˈθriːɪʃ/",
+        "pos": "adj.",
+        "zh": "三点左右",
+        "ex": "Come over at three-ish.",
+        "tip": "-ish = 大概；也可 sixty-ish",
+        "accept": [
+          "three-ish",
+          "around three",
+          "about three"
+        ],
+        "near": [
+          "sharp"
+        ]
+      },
+      {
+        "emoji": "🕖",
+        "w": "early riser",
+        "ph": "/ˌɜːli ˈraɪzə/",
+        "pos": "n.",
+        "zh": "早起的人",
+        "ex": "I'm an early riser — up at six.",
+        "tip": "反义：night owl 夜猫子",
+        "accept": [
+          "early riser",
+          "morning person",
+          "early bird"
+        ],
+        "near": [
+          "smoko"
+        ]
+      },
+      {
+        "emoji": "🕞",
+        "w": "school pick-up",
+        "ph": "/ˈskuːl ˌpɪk ʌp/",
+        "pos": "n.",
+        "zh": "放学接孩子",
+        "ex": "I leave early for school pick-up.",
+        "tip": "drop-off 送孩子上学",
+        "accept": [
+          "school pick-up",
+          "pick-up",
+          "school run"
+        ],
+        "near": [
+          "clock off"
+        ]
+      },
+      {
+        "emoji": "🕔",
+        "w": "after-work drinks",
+        "ph": "/ˌɑːftə wɜːk ˈdrɪŋks/",
+        "pos": "n.",
+        "zh": "下班后小酌",
+        "ex": "Are you coming to after-work drinks?",
+        "tip": "澳洲职场常见社交；Friday drinks",
+        "accept": [
+          "after-work drinks",
+          "Friday drinks",
+          "drinks"
+        ],
+        "near": [
+          "clock off"
+        ]
+      }
+    ]
   }
 ]
