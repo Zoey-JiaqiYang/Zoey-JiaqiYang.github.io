@@ -1,0 +1,266 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T01:55:31+11:00",
+  "items": [
+    {
+      "category": "australia",
+      "title_en": "Around a million people welcome 2027 at Sydney Harbour despite the rain",
+      "title_zh": "冒雨也要看！约百万人涌向悉尼港，烟花迎接2027年",
+      "search_zh": "悉尼 跨年烟花 2027 悉尼港 约100万人 冒雨 晚上9点 午夜 4万个烟花效果 海港大桥 歌剧院",
+      "summary_en": "Around a million people gathered around Sydney Harbour on New Year's Eve to watch the city's famous fireworks welcome 2027. Many spectators braved intermittent rain while they waited for the shows to begin. The night featured two displays, a family-friendly show at 9pm and the main fireworks at midnight. More than 40,000 pyrotechnic effects were fired from the Sydney Harbour Bridge, the Opera House, barges and rooftops around the harbour.",
+      "summary_zh": "约100万人在跨年夜聚集在悉尼港周围，观看这座城市著名的烟花表演，迎接2027年。许多观众冒着时断时续的雨，等待表演开始。当晚共有两场烟花表演：晚上9点的家庭场，以及午夜的主场烟花。超过4万个烟花效果从悉尼海港大桥、悉尼歌剧院、驳船和海港周边的屋顶上燃放。",
+      "why_zh": "悉尼跨年烟花是全世界最早、最受关注的跨年活动之一，也是澳洲的一张城市名片。“brave（冒着、勇敢面对）”和“spectator（观众）”是描述大型活动时很常用的词。",
+      "image": "",
+      "image_credit": "",
+      "source": "ABC News; Central Western Daily (AAP); The Guardian; Daily Advertiser; Neos Kosmos; Head Topics",
+      "url": "https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430",
+      "vocab": [
+        {
+          "word": "braved",
+          "phonetic": "/breɪvd/",
+          "pos": "v.",
+          "zh": "冒着（恶劣天气、危险等）；勇敢面对（brave的过去式）",
+          "example": "Many spectators braved intermittent rain while they waited for the shows to begin."
+        },
+        {
+          "word": "pyrotechnic",
+          "phonetic": "/ˌpaɪrəʊˈteknɪk/",
+          "pos": "adj.",
+          "zh": "烟花的；烟火的",
+          "example": "More than 40,000 pyrotechnic effects were fired from the Sydney Harbour Bridge, the Opera House, barges and rooftops around the harbour."
+        }
+      ],
+      "explain": {
+        "one_liner": "下着雨也挡不住热情：约100万人在悉尼港看烟花，一起迎接2027年。",
+        "facts": [
+          {
+            "icon": "👥",
+            "name": "约100万人",
+            "text": "跨年夜聚集在悉尼港周围看烟花。"
+          },
+          {
+            "icon": "🌧️",
+            "name": "时断时续的雨",
+            "text": "很多人冒着阵雨等待表演开始。"
+          },
+          {
+            "icon": "🕘",
+            "name": "两场表演",
+            "text": "晚上9点的家庭场，加上午夜的主场烟花。"
+          },
+          {
+            "icon": "🎆",
+            "name": "超过4万个烟花效果",
+            "text": "从海港大桥、歌剧院、驳船和周边屋顶燃放。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "雨天",
+            "b": "观众",
+            "type": "bad",
+            "label": "天气不好，但没挡住人群"
+          },
+          {
+            "a": "烟花表演",
+            "b": "约100万观众",
+            "type": "cause",
+            "label": "吸引人群涌向悉尼港"
+          },
+          {
+            "a": "海港大桥和歌剧院",
+            "b": "烟花表演",
+            "type": "good",
+            "label": "主要燃放地点"
+          }
+        ],
+        "points": [
+          "约100万人在悉尼港迎接2027年。",
+          "很多观众冒着阵雨等待。",
+          "当晚有晚上9点和午夜两场烟花。",
+          "超过4万个烟花效果从海港大桥、歌剧院、驳船和屋顶燃放。"
+        ],
+        "relevance": "悉尼跨年烟花是全球直播的超级“城市广告”，很多品牌和旅游机构都会借势做营销。做市场的人可以留意：大型公共活动怎样带动人流、话题和消费，天气等意外因素又怎样影响活动体验和传播内容。",
+        "phrase": {
+          "en": "brave the rain",
+          "zh": "冒雨（做某事）"
+        }
+      }
+    },
+    {
+      "category": "markets",
+      "title_en": "China's stock market ends 2026 with record trading but a yearly fall",
+      "title_zh": "A股2026年收官：全年成交561.76万亿创纪录，上证指数却全年下跌9.02%",
+      "search_zh": "A股 2026年 收官 全年成交 561.76万亿元 创纪录 日均成交2.32万亿元 上证指数 下跌9.02% 3610.97点 AI安全 网络安全",
+      "summary_en": "China's A-share stock market finished 2026 with record trading activity, even though the main index fell over the year. Total turnover for the year reached 561.76 trillion yuan, the highest on record, and average daily turnover of 2.32 trillion yuan was also a record. However, the Shanghai Composite Index lost 9.02% in 2026, closing the final session at 3,610.97 points. On the last trading day of the year, the index rose 0.76%, with AI security and cybersecurity stocks leading the gains.",
+      "summary_zh": "中国A股市场以创纪录的交易活跃度结束了2026年，尽管主要指数全年是下跌的。全年成交总额达到561.76万亿元，创历史新高，日均成交2.32万亿元也创下纪录。不过，上证指数2026年累计下跌9.02%，最后一个交易日收于3610.97点。在全年最后一个交易日，上证指数上涨0.76%，AI安全和网络安全板块领涨。",
+      "why_zh": "“成交创纪录、指数却下跌”是一个很有意思的反差，能帮助理解“交易热度”和“涨跌”不是一回事。“turnover（成交额）”和“session（交易时段/交易日）”是财经英语高频词。",
+      "image": "",
+      "image_credit": "",
+      "source": "21st Century Business Herald (21财经); Securities Times (证券时报·数据宝); 10jqka (同花顺财经); East Money (东方财富网); Guandian (觀點網); china.com; ad-hoc-news",
+      "url": "https://www.21jingji.com/article/20261231/herald/022b6ba471884f580a84e05387d97f94.html",
+      "vocab": [
+        {
+          "word": "turnover",
+          "phonetic": "/ˈtɜːnəʊvə/",
+          "pos": "n.",
+          "zh": "成交额；营业额",
+          "example": "Total turnover for the year reached 561.76 trillion yuan, the highest on record, and average daily turnover of 2.32 trillion yuan was also a record."
+        },
+        {
+          "word": "session",
+          "phonetic": "/ˈseʃn/",
+          "pos": "n.",
+          "zh": "（股市的）交易时段，交易日",
+          "example": "However, the Shanghai Composite Index lost 9.02% in 2026, closing the final session at 3,610.97 points."
+        }
+      ],
+      "explain": {
+        "one_liner": "2026年A股“很热闹但没涨”：全年成交额创历史新高，上证指数却全年跌了9.02%。",
+        "facts": [
+          {
+            "icon": "💹",
+            "name": "全年成交561.76万亿元",
+            "text": "创历史新高。"
+          },
+          {
+            "icon": "📊",
+            "name": "日均成交2.32万亿元",
+            "text": "同样是历史最高水平。"
+          },
+          {
+            "icon": "📉",
+            "name": "上证指数全年-9.02%",
+            "text": "最后一个交易日收于3610.97点。"
+          },
+          {
+            "icon": "🔐",
+            "name": "收官日",
+            "text": "上证指数涨0.76%，AI安全和网络安全板块领涨。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "投资者交易",
+            "b": "成交额",
+            "type": "cause",
+            "label": "交易活跃，推高成交额"
+          },
+          {
+            "a": "上证指数",
+            "b": "2026年全年",
+            "type": "bad",
+            "label": "全年下跌9.02%"
+          },
+          {
+            "a": "AI安全和网络安全股",
+            "b": "收官日行情",
+            "type": "good",
+            "label": "领涨"
+          }
+        ],
+        "points": [
+          "A股2026年全年成交561.76万亿元，创纪录。",
+          "日均成交2.32万亿元，也是历史最高。",
+          "上证指数全年下跌9.02%，收于3610.97点。",
+          "最后一个交易日上涨0.76%，AI安全和网络安全股领涨。"
+        ],
+        "relevance": "A股的冷热会影响中国投资者的财富感受和消费信心，也会影响到澳洲的华人客户和中国游客、留学生市场。做营销的人还能从“AI安全、网络安全领涨”看出哪些话题在中国最受关注。",
+        "phrase": {
+          "en": "record trading activity",
+          "zh": "创纪录的交易活跃度"
+        }
+      }
+    },
+    {
+      "category": "china",
+      "title_en": "China sets a record with 99 space launches in 2026",
+      "title_zh": "99次！中国2026年航天发射创新高，三分之二是商业发射，2027年有望破百",
+      "search_zh": "国家航天局 2026年 航天发射 99次 创历史新高 商业航天 66次 海上发射11次 重复使用运载火箭 回收 单忠德 2027年 超过100次",
+      "summary_en": "China carried out 99 space launches in 2026, a new record for the country, according to the China National Space Administration. About two-thirds of them, 66 launches, were commercial missions, showing how quickly the private space sector is growing. The country also completed 11 launches from the sea, and reusable rockets were recovered both at sea and on land this year. The agency's head, Shan Zhongde, said the number of launches is expected to exceed 100 in 2027.",
+      "summary_zh": "据中国国家航天局消息，中国2026年共进行了99次航天发射，创下历史新高。其中约三分之二、即66次是商业航天发射，显示出商业航天发展之快。中国今年还完成了11次海上发射，可重复使用运载火箭今年实现了海上和陆地回收的双突破。国家航天局局长单忠德表示，预计2027年全年发射次数将超过100次。",
+      "why_zh": "商业航天是中国近年很热的新兴产业，“破百”这样的数字也很有话题性。“exceed（超过）”和“reusable（可重复使用的）”在科技和商业新闻里经常出现。",
+      "image": "",
+      "image_credit": "",
+      "source": "China National Space Administration (国家航天局); Xinhua (新华网); The Paper (澎湃新闻); 21st Century Business Herald (21财经); SBS (Korea); Interesting Engineering",
+      "url": "https://www.news.cn/tech/20261229/64db235cfd6543c4be229d5543c43b4e/c.html",
+      "vocab": [
+        {
+          "word": "reusable",
+          "phonetic": "/ˌriːˈjuːzəbl/",
+          "pos": "adj.",
+          "zh": "可重复使用的",
+          "example": "The country also completed 11 launches from the sea, and reusable rockets were recovered both at sea and on land this year."
+        },
+        {
+          "word": "exceed",
+          "phonetic": "/ɪkˈsiːd/",
+          "pos": "v.",
+          "zh": "超过，超出",
+          "example": "The agency's head, Shan Zhongde, said the number of launches is expected to exceed 100 in 2027."
+        }
+      ],
+      "explain": {
+        "one_liner": "中国2026年发射了99次火箭，创下纪录，其中三分之二是商业发射，明年目标是超过100次。",
+        "facts": [
+          {
+            "icon": "🚀",
+            "name": "99次发射",
+            "text": "中国2026年航天发射次数，创历史新高。"
+          },
+          {
+            "icon": "🏢",
+            "name": "66次商业发射",
+            "text": "约占三分之二，商业航天发展很快。"
+          },
+          {
+            "icon": "🌊",
+            "name": "11次海上发射",
+            "text": "今年从海上完成的发射次数。"
+          },
+          {
+            "icon": "♻️",
+            "name": "可重复使用火箭",
+            "text": "今年实现了海上和陆地回收的双突破。"
+          },
+          {
+            "icon": "🎯",
+            "name": "2027年：超过100次",
+            "text": "国家航天局局长单忠德给出的预计。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "商业航天公司",
+            "b": "发射次数",
+            "type": "cause",
+            "label": "贡献约三分之二的发射"
+          },
+          {
+            "a": "国家航天局",
+            "b": "2027年发射计划",
+            "type": "neutral",
+            "label": "预计超过100次"
+          },
+          {
+            "a": "可重复使用火箭",
+            "b": "中国航天",
+            "type": "good",
+            "label": "实现海陆回收突破"
+          }
+        ],
+        "points": [
+          "中国2026年航天发射99次，创历史新高。",
+          "其中66次是商业发射，约占三分之二。",
+          "完成11次海上发射，可重复使用火箭实现海上和陆地回收。",
+          "预计2027年发射次数超过100次。"
+        ],
+        "relevance": "商业航天正在变成一个新的“大生意”，相关品牌、科技公司和投资话题会越来越多。做营销的人可以关注“航天”这个题材在中国的热度，它常被用于科技品牌、联名和民族自豪感相关的传播。",
+        "phrase": {
+          "en": "set a record",
+          "zh": "创下纪录"
+        }
+      }
+    }
+  ]
+}

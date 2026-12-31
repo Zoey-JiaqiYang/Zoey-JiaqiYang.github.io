@@ -1,215 +1,266 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T01:55:11+11:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T01:55:31+11:00",
   "items": [
     {
       "category": "australia",
-      "title_en": "Australia's new gambling advertising rules start on 1 January",
-      "title_zh": "澳洲博彩广告新规1月1日起实施：明星、运动员和网红不能再代言",
-      "search_zh": "澳大利亚 博彩广告 新规 2027年1月1日 网红 运动员 明星 禁止代言 免费电视 每小时三条 直播体育",
-      "summary_en": "New rules restricting gambling advertising in Australia take effect on Friday, 1 January 2027, as the first stage of a reform package that will be rolled out over several years. Under the changes, gambling ads can no longer feature notable people such as athletes, celebrities and social media influencers, and retired sports stars are covered too. The reforms also limit free-to-air TV channels to three betting ads per hour at certain times and ban betting ads during live sport broadcasts. However, some anti-gambling advocates say the rules do not go far enough because they stop short of a complete ban on gambling advertising.",
-      "summary_zh": "澳大利亚限制博彩广告的新规将于2027年1月1日（周五）生效，这是一整套分几年逐步推出的改革措施的第一阶段。根据新规，博彩广告不能再出现运动员、明星和社交媒体网红等知名人士，退役的体育明星也包括在内。改革还规定，免费电视频道在特定时段每小时最多只能播放三条投注广告，并禁止在体育直播期间播放投注广告。不过，一些反赌博人士认为这些规定还不够严格，因为它们并没有全面禁止博彩广告。",
-      "why_zh": "这是直接影响澳洲广告和营销行业的新规：网红营销、体育赞助和电视广告都会受到影响。“feature（以……为主角；出现）”和“stop short of（没有走到……那一步）”在商业和新闻英语里都很常用。",
+      "title_en": "Around a million people welcome 2027 at Sydney Harbour despite the rain",
+      "title_zh": "冒雨也要看！约百万人涌向悉尼港，烟花迎接2027年",
+      "search_zh": "悉尼 跨年烟花 2027 悉尼港 约100万人 冒雨 晚上9点 午夜 4万个烟花效果 海港大桥 歌剧院",
+      "summary_en": "Around a million people gathered around Sydney Harbour on New Year's Eve to watch the city's famous fireworks welcome 2027. Many spectators braved intermittent rain while they waited for the shows to begin. The night featured two displays, a family-friendly show at 9pm and the main fireworks at midnight. More than 40,000 pyrotechnic effects were fired from the Sydney Harbour Bridge, the Opera House, barges and rooftops around the harbour.",
+      "summary_zh": "约100万人在跨年夜聚集在悉尼港周围，观看这座城市著名的烟花表演，迎接2027年。许多观众冒着时断时续的雨，等待表演开始。当晚共有两场烟花表演：晚上9点的家庭场，以及午夜的主场烟花。超过4万个烟花效果从悉尼海港大桥、悉尼歌剧院、驳船和海港周边的屋顶上燃放。",
+      "why_zh": "悉尼跨年烟花是全世界最早、最受关注的跨年活动之一，也是澳洲的一张城市名片。“brave（冒着、勇敢面对）”和“spectator（观众）”是描述大型活动时很常用的词。",
       "image": "",
       "image_credit": "",
-      "source": "SBS News; Mcgoo Magazine; nacionale.com; iGB (iGaming Business); The Double Down; SCCG Management; Yogonet",
-      "url": "https://www.sbs.com.au/news/article/whats-changing-in-australia-from-1-january/lbu361v9s",
+      "source": "ABC News; Central Western Daily (AAP); The Guardian; Daily Advertiser; Neos Kosmos; Head Topics",
+      "url": "https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430",
       "vocab": [
         {
-          "word": "feature",
-          "phonetic": "/ˈfiːtʃə/",
+          "word": "braved",
+          "phonetic": "/breɪvd/",
           "pos": "v.",
-          "zh": "以……为特色；（广告、节目中）出现……",
-          "example": "Under the changes, gambling ads can no longer feature notable people such as athletes, celebrities and social media influencers, and retired sports stars are covered too."
+          "zh": "冒着（恶劣天气、危险等）；勇敢面对（brave的过去式）",
+          "example": "Many spectators braved intermittent rain while they waited for the shows to begin."
         },
         {
-          "word": "stop short of",
-          "phonetic": "/stɒp ʃɔːt ɒv/",
-          "pos": "phr. v.",
-          "zh": "差一点没做到；没有走到……那一步",
-          "example": "However, some anti-gambling advocates say the rules do not go far enough because they stop short of a complete ban on gambling advertising."
+          "word": "pyrotechnic",
+          "phonetic": "/ˌpaɪrəʊˈteknɪk/",
+          "pos": "adj.",
+          "zh": "烟花的；烟火的",
+          "example": "More than 40,000 pyrotechnic effects were fired from the Sydney Harbour Bridge, the Opera House, barges and rooftops around the harbour."
         }
       ],
       "explain": {
-        "one_liner": "从2027年1月1日起，澳洲的博彩广告要“收着点”了：不能再请明星和网红，电视上的投注广告也有了限制。",
+        "one_liner": "下着雨也挡不住热情：约100万人在悉尼港看烟花，一起迎接2027年。",
         "facts": [
           {
-            "icon": "📅",
-            "name": "2027年1月1日（周五）",
-            "text": "博彩广告新规开始生效，是一整套改革的第一阶段，后面几年还会陆续推出。"
+            "icon": "👥",
+            "name": "约100万人",
+            "text": "跨年夜聚集在悉尼港周围看烟花。"
           },
           {
-            "icon": "🌟",
-            "name": "知名人士禁令",
-            "text": "运动员、明星、社交媒体网红都不能出现在博彩广告里，退役体育明星也算。"
+            "icon": "🌧️",
+            "name": "时断时续的雨",
+            "text": "很多人冒着阵雨等待表演开始。"
           },
           {
-            "icon": "📺",
-            "name": "免费电视：每小时最多3条",
-            "text": "在特定时段，免费电视频道每小时最多只能播三条投注广告。"
+            "icon": "🕘",
+            "name": "两场表演",
+            "text": "晚上9点的家庭场，加上午夜的主场烟花。"
           },
           {
-            "icon": "🏉",
-            "name": "体育直播",
-            "text": "体育直播期间禁止播放投注广告。"
-          },
-          {
-            "icon": "🗣️",
-            "name": "反赌博人士",
-            "text": "认为新规不够严格，因为没有全面禁止博彩广告。"
+            "icon": "🎆",
+            "name": "超过4万个烟花效果",
+            "text": "从海港大桥、歌剧院、驳船和周边屋顶燃放。"
           }
         ],
         "relations": [
           {
-            "a": "新规",
-            "b": "博彩公司",
+            "a": "雨天",
+            "b": "观众",
             "type": "bad",
-            "label": "限制广告方式"
+            "label": "天气不好，但没挡住人群"
           },
           {
-            "a": "新规",
-            "b": "明星和网红",
-            "type": "neutral",
-            "label": "不能再代言博彩广告"
+            "a": "烟花表演",
+            "b": "约100万观众",
+            "type": "cause",
+            "label": "吸引人群涌向悉尼港"
           },
           {
-            "a": "反赌博人士",
-            "b": "新规",
-            "type": "bad",
-            "label": "认为力度不够"
+            "a": "海港大桥和歌剧院",
+            "b": "烟花表演",
+            "type": "good",
+            "label": "主要燃放地点"
           }
         ],
         "points": [
-          "博彩广告新规2027年1月1日起生效，是分几年推出的改革的第一步。",
-          "运动员、明星和网红（包括退役体育明星）不能再出现在博彩广告里。",
-          "免费电视在特定时段每小时最多3条投注广告，体育直播期间禁播。",
-          "一些反赌博人士认为新规没有全面禁止博彩广告，还不够。"
+          "约100万人在悉尼港迎接2027年。",
+          "很多观众冒着阵雨等待。",
+          "当晚有晚上9点和午夜两场烟花。",
+          "超过4万个烟花效果从海港大桥、歌剧院、驳船和屋顶燃放。"
         ],
-        "relevance": "这条新闻和营销工作直接相关：它说明澳洲对“谁可以代言、在哪里投放、什么时候投放”管得越来越细。即使你不做博彩行业，也能从中看到网红营销和体育营销的监管趋势，做投放计划时要多留意合规要求。",
+        "relevance": "悉尼跨年烟花是全球直播的超级“城市广告”，很多品牌和旅游机构都会借势做营销。做市场的人可以留意：大型公共活动怎样带动人流、话题和消费，天气等意外因素又怎样影响活动体验和传播内容。",
         "phrase": {
-          "en": "stop short of",
-          "zh": "没有走到……那一步，差一点没做到"
+          "en": "brave the rain",
+          "zh": "冒雨（做某事）"
+        }
+      }
+    },
+    {
+      "category": "markets",
+      "title_en": "China's stock market ends 2026 with record trading but a yearly fall",
+      "title_zh": "A股2026年收官：全年成交561.76万亿创纪录，上证指数却全年下跌9.02%",
+      "search_zh": "A股 2026年 收官 全年成交 561.76万亿元 创纪录 日均成交2.32万亿元 上证指数 下跌9.02% 3610.97点 AI安全 网络安全",
+      "summary_en": "China's A-share stock market finished 2026 with record trading activity, even though the main index fell over the year. Total turnover for the year reached 561.76 trillion yuan, the highest on record, and average daily turnover of 2.32 trillion yuan was also a record. However, the Shanghai Composite Index lost 9.02% in 2026, closing the final session at 3,610.97 points. On the last trading day of the year, the index rose 0.76%, with AI security and cybersecurity stocks leading the gains.",
+      "summary_zh": "中国A股市场以创纪录的交易活跃度结束了2026年，尽管主要指数全年是下跌的。全年成交总额达到561.76万亿元，创历史新高，日均成交2.32万亿元也创下纪录。不过，上证指数2026年累计下跌9.02%，最后一个交易日收于3610.97点。在全年最后一个交易日，上证指数上涨0.76%，AI安全和网络安全板块领涨。",
+      "why_zh": "“成交创纪录、指数却下跌”是一个很有意思的反差，能帮助理解“交易热度”和“涨跌”不是一回事。“turnover（成交额）”和“session（交易时段/交易日）”是财经英语高频词。",
+      "image": "",
+      "image_credit": "",
+      "source": "21st Century Business Herald (21财经); Securities Times (证券时报·数据宝); 10jqka (同花顺财经); East Money (东方财富网); Guandian (觀點網); china.com; ad-hoc-news",
+      "url": "https://www.21jingji.com/article/20261231/herald/022b6ba471884f580a84e05387d97f94.html",
+      "vocab": [
+        {
+          "word": "turnover",
+          "phonetic": "/ˈtɜːnəʊvə/",
+          "pos": "n.",
+          "zh": "成交额；营业额",
+          "example": "Total turnover for the year reached 561.76 trillion yuan, the highest on record, and average daily turnover of 2.32 trillion yuan was also a record."
+        },
+        {
+          "word": "session",
+          "phonetic": "/ˈseʃn/",
+          "pos": "n.",
+          "zh": "（股市的）交易时段，交易日",
+          "example": "However, the Shanghai Composite Index lost 9.02% in 2026, closing the final session at 3,610.97 points."
+        }
+      ],
+      "explain": {
+        "one_liner": "2026年A股“很热闹但没涨”：全年成交额创历史新高，上证指数却全年跌了9.02%。",
+        "facts": [
+          {
+            "icon": "💹",
+            "name": "全年成交561.76万亿元",
+            "text": "创历史新高。"
+          },
+          {
+            "icon": "📊",
+            "name": "日均成交2.32万亿元",
+            "text": "同样是历史最高水平。"
+          },
+          {
+            "icon": "📉",
+            "name": "上证指数全年-9.02%",
+            "text": "最后一个交易日收于3610.97点。"
+          },
+          {
+            "icon": "🔐",
+            "name": "收官日",
+            "text": "上证指数涨0.76%，AI安全和网络安全板块领涨。"
+          }
+        ],
+        "relations": [
+          {
+            "a": "投资者交易",
+            "b": "成交额",
+            "type": "cause",
+            "label": "交易活跃，推高成交额"
+          },
+          {
+            "a": "上证指数",
+            "b": "2026年全年",
+            "type": "bad",
+            "label": "全年下跌9.02%"
+          },
+          {
+            "a": "AI安全和网络安全股",
+            "b": "收官日行情",
+            "type": "good",
+            "label": "领涨"
+          }
+        ],
+        "points": [
+          "A股2026年全年成交561.76万亿元，创纪录。",
+          "日均成交2.32万亿元，也是历史最高。",
+          "上证指数全年下跌9.02%，收于3610.97点。",
+          "最后一个交易日上涨0.76%，AI安全和网络安全股领涨。"
+        ],
+        "relevance": "A股的冷热会影响中国投资者的财富感受和消费信心，也会影响到澳洲的华人客户和中国游客、留学生市场。做营销的人还能从“AI安全、网络安全领涨”看出哪些话题在中国最受关注。",
+        "phrase": {
+          "en": "record trading activity",
+          "zh": "创纪录的交易活跃度"
         }
       }
     },
     {
       "category": "china",
-      "title_en": "China's 2027 trade-in subsidies focus on electric cars, drop phones and appliances",
-      "title_zh": "2027年“国补”定了：重点补新能源车，手机家电退出，没旧车也能补",
-      "search_zh": "2027年 国补 以旧换新 新能源车 新购补贴 6% 最高1.3万元 家电 手机 不再补贴 家庭清洁机器人 400亿元 超长期特别国债",
-      "summary_en": "China has announced its consumer trade-in subsidy programme for 2027, and this time the support is focused mainly on new energy vehicles. Petrol cars, home appliances and smartphones will no longer receive national trade-in subsidies, while household cleaning robots have been added to the list. In a new change, buyers who do not scrap or trade in an old car can also get a subsidy worth 6% of the price of a new energy car, up to 13,000 yuan. China's national planning agency said it had allocated a first batch of 40 billion yuan from ultra-long special treasury bonds so that local governments could start the programme early.",
-      "summary_zh": "中国公布了2027年的消费品以旧换新补贴政策，这次的支持重点主要放在新能源汽车上。燃油车、家电和智能手机将不再享受国家以旧换新补贴，而家庭清洁机器人则被新加入补贴名单。一个新变化是，没有报废或置换旧车的消费者也能获得补贴，金额为新能源车车价的6%，最高1.3万元。中国国家发展改革委表示，已从超长期特别国债中下达第一批400亿元资金，让地方政府能够尽早启动这项政策。",
-      "why_zh": "“国补”关系到国内很多家庭买车、买家电的决定，也是观察中国消费趋势的风向标。“scrap（报废）”和“allocate（拨出、分配）”是商业和政策新闻里的高频词。",
+      "title_en": "China sets a record with 99 space launches in 2026",
+      "title_zh": "99次！中国2026年航天发射创新高，三分之二是商业发射，2027年有望破百",
+      "search_zh": "国家航天局 2026年 航天发射 99次 创历史新高 商业航天 66次 海上发射11次 重复使用运载火箭 回收 单忠德 2027年 超过100次",
+      "summary_en": "China carried out 99 space launches in 2026, a new record for the country, according to the China National Space Administration. About two-thirds of them, 66 launches, were commercial missions, showing how quickly the private space sector is growing. The country also completed 11 launches from the sea, and reusable rockets were recovered both at sea and on land this year. The agency's head, Shan Zhongde, said the number of launches is expected to exceed 100 in 2027.",
+      "summary_zh": "据中国国家航天局消息，中国2026年共进行了99次航天发射，创下历史新高。其中约三分之二、即66次是商业航天发射，显示出商业航天发展之快。中国今年还完成了11次海上发射，可重复使用运载火箭今年实现了海上和陆地回收的双突破。国家航天局局长单忠德表示，预计2027年全年发射次数将超过100次。",
+      "why_zh": "商业航天是中国近年很热的新兴产业，“破百”这样的数字也很有话题性。“exceed（超过）”和“reusable（可重复使用的）”在科技和商业新闻里经常出现。",
       "image": "",
       "image_credit": "",
-      "source": "Reuters (via TimesLIVE); CnEVPost; Sina Finance (新浪财经); ifeng Finance (凤凰网财经); 21st Century Business Herald (21财经); SMM (news.metal.com)",
-      "url": "https://www.timeslive.co.za/news/world/2026-12-29-china-renews-consumer-goods-trade-in-subsidy-scheme-for-2027/",
+      "source": "China National Space Administration (国家航天局); Xinhua (新华网); The Paper (澎湃新闻); 21st Century Business Herald (21财经); SBS (Korea); Interesting Engineering",
+      "url": "https://www.news.cn/tech/20261229/64db235cfd6543c4be229d5543c43b4e/c.html",
       "vocab": [
         {
-          "word": "scrap",
-          "phonetic": "/skræp/",
-          "pos": "v.",
-          "zh": "报废，废弃",
-          "example": "In a new change, buyers who do not scrap or trade in an old car can also get a subsidy worth 6% of the price of a new energy car, up to 13,000 yuan."
+          "word": "reusable",
+          "phonetic": "/ˌriːˈjuːzəbl/",
+          "pos": "adj.",
+          "zh": "可重复使用的",
+          "example": "The country also completed 11 launches from the sea, and reusable rockets were recovered both at sea and on land this year."
         },
         {
-          "word": "allocated",
-          "phonetic": "/ˈæləkeɪtɪd/",
+          "word": "exceed",
+          "phonetic": "/ɪkˈsiːd/",
           "pos": "v.",
-          "zh": "拨出，分配（allocate的过去分词）",
-          "example": "China's national planning agency said it had allocated a first batch of 40 billion yuan from ultra-long special treasury bonds so that local governments could start the programme early."
+          "zh": "超过，超出",
+          "example": "The agency's head, Shan Zhongde, said the number of launches is expected to exceed 100 in 2027."
         }
       ],
       "explain": {
-        "one_liner": "2027年的“国补”换了菜单：钱主要花在新能源车上，手机家电不补了，没有旧车直接买新能源车也能拿补贴。",
+        "one_liner": "中国2026年发射了99次火箭，创下纪录，其中三分之二是商业发射，明年目标是超过100次。",
         "facts": [
           {
-            "icon": "🚗",
-            "name": "新能源车",
-            "text": "2027年以旧换新补贴的重点。"
+            "icon": "🚀",
+            "name": "99次发射",
+            "text": "中国2026年航天发射次数，创历史新高。"
           },
           {
-            "icon": "📱",
-            "name": "手机、家电、燃油车",
-            "text": "不再享受国家以旧换新补贴。"
+            "icon": "🏢",
+            "name": "66次商业发射",
+            "text": "约占三分之二，商业航天发展很快。"
           },
           {
-            "icon": "🤖",
-            "name": "家庭清洁机器人",
-            "text": "新加入补贴名单。"
+            "icon": "🌊",
+            "name": "11次海上发射",
+            "text": "今年从海上完成的发射次数。"
           },
           {
-            "icon": "💰",
-            "name": "直接新购：6%，最高1.3万元",
-            "text": "不用报废或置换旧车，买新能源车也能按车价6%拿补贴。"
+            "icon": "♻️",
+            "name": "可重复使用火箭",
+            "text": "今年实现了海上和陆地回收的双突破。"
           },
           {
-            "icon": "🏦",
-            "name": "第一批400亿元",
-            "text": "国家发展改革委从超长期特别国债中下达，让地方尽早启动。"
+            "icon": "🎯",
+            "name": "2027年：超过100次",
+            "text": "国家航天局局长单忠德给出的预计。"
           }
         ],
         "relations": [
           {
-            "a": "国补政策",
-            "b": "新能源车",
-            "type": "good",
-            "label": "重点支持"
-          },
-          {
-            "a": "国补政策",
-            "b": "手机和家电",
-            "type": "bad",
-            "label": "不再补贴"
-          },
-          {
-            "a": "超长期特别国债",
-            "b": "地方政府",
+            "a": "商业航天公司",
+            "b": "发射次数",
             "type": "cause",
-            "label": "提供第一批400亿元资金"
+            "label": "贡献约三分之二的发射"
+          },
+          {
+            "a": "国家航天局",
+            "b": "2027年发射计划",
+            "type": "neutral",
+            "label": "预计超过100次"
+          },
+          {
+            "a": "可重复使用火箭",
+            "b": "中国航天",
+            "type": "good",
+            "label": "实现海陆回收突破"
           }
         ],
         "points": [
-          "2027年以旧换新补贴主要支持新能源车。",
-          "燃油车、家电和手机退出国家补贴，家庭清洁机器人新加入。",
-          "没有旧车也能补：直接买新能源车补车价6%，最高1.3万元。",
-          "第一批400亿元资金已下达，地方可以提前启动。"
+          "中国2026年航天发射99次，创历史新高。",
+          "其中66次是商业发射，约占三分之二。",
+          "完成11次海上发射，可重复使用火箭实现海上和陆地回收。",
+          "预计2027年发射次数超过100次。"
         ],
-        "relevance": "补贴到哪里，消费热点往往就跟到哪里。做营销的人可以借此观察中国消费者的需求变化，比如新能源车和智能家居品牌的机会；澳洲的华人社区和跨境电商也会关注这些变化。",
+        "relevance": "商业航天正在变成一个新的“大生意”，相关品牌、科技公司和投资话题会越来越多。做营销的人可以关注“航天”这个题材在中国的热度，它常被用于科技品牌、联名和民族自豪感相关的传播。",
         "phrase": {
-          "en": "a trade-in subsidy",
-          "zh": "以旧换新补贴"
+          "en": "set a record",
+          "zh": "创下纪录"
         }
       }
-    },
-    {
-      "category": "entertainment",
-      "title_en": "Jay Chou surprises fans with new single \"Rock Saint\"",
-      "title_zh": "周杰伦新歌《摇滚圣徒》上线：巡演即兴改编变正式单曲，送歌迷新年惊喜",
-      "search_zh": "周杰伦 摇滚圣徒 新单曲 12月30日 嘉年华II 巡演 即兴 柯有伦 杨瑞代 MV",
-      "summary_en": "Mandopop star Jay Chou released a new single, \"Rock Saint\", at midnight on 30 December, Beijing time, as a New Year surprise for fans. The song is a rock version of his track \"Saint\", which he first improvised on stage during his Carnival II world tour. After fans kept asking for an official recording, Chou went into the studio, and guitarists Alan Kuo and Gary Yang joined him on the track. The music video premiered at noon the same day, and the new song quickly became a hot topic on Chinese social media.",
-      "summary_zh": "华语流行天王周杰伦于北京时间12月30日零点发布新单曲《摇滚圣徒》，作为送给歌迷的新年惊喜。这首歌是他的歌曲《圣徒》的摇滚版，最早是他在“嘉年华II”世界巡回演唱会上即兴改编演出的。在歌迷不断呼吁推出正式录音后，周杰伦走进录音室完成录制，吉他手柯有伦和杨瑞代也加入了这首歌的演奏。MV于当天中午12点首播，新歌很快成为中国社交媒体上的热门话题。",
-      "why_zh": "周杰伦是很多华人心中的“青春回忆”，新歌一出就刷屏。“improvise（即兴创作）”和“premiere（首映、首播）”在娱乐新闻里非常常见。",
-      "image": "",
-      "image_credit": "",
-      "source": "Sina Entertainment (新浪娱乐); Tencent News (腾讯新闻); GSM Global News; Stupid Dope",
-      "url": "https://ent.sina.cn/2026-12-30/detail-inkfwcqq9448454.d.html?vt=4",
-      "vocab": [
-        {
-          "word": "improvised",
-          "phonetic": "/ˈɪmprəvaɪzd/",
-          "pos": "v.",
-          "zh": "即兴创作，即兴表演（improvise的过去式）",
-          "example": "The song is a rock version of his track \"Saint\", which he first improvised on stage during his Carnival II world tour."
-        },
-        {
-          "word": "premiered",
-          "phonetic": "/ˈpremieəd/",
-          "pos": "v.",
-          "zh": "首映，首播（premiere的过去式）",
-          "example": "The music video premiered at noon the same day, and the new song quickly became a hot topic on Chinese social media."
-        }
-      ]
     }
   ]
 }
