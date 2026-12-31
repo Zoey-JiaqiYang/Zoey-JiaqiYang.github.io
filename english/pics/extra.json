@@ -15231,5 +15231,209 @@
         ]
       }
     ]
+  },
+  {
+    "id": "animal-idioms",
+    "added": "2027-01-01",
+    "name": "动物习语",
+    "icon": "🐂",
+    "prompt": "这个说法什么意思？",
+    "items": [
+      {
+        "emoji": "🐀",
+        "w": "rat race",
+        "ph": "/ˈræt reɪs/",
+        "pos": "n.",
+        "zh": "激烈的职场竞争，内卷",
+        "ex": "I want to escape the rat race and move to the coast.",
+        "tip": "形容忙碌、无止境的竞争",
+        "accept": [
+          "rat race",
+          "the grind"
+        ],
+        "near": [
+          "monkey business"
+        ]
+      },
+      {
+        "emoji": "🐂",
+        "w": "bull market",
+        "ph": "/ˈbʊl ˌmɑːkɪt/",
+        "pos": "n.",
+        "zh": "牛市",
+        "ex": "Investors are enjoying a bull market.",
+        "tip": "熊市 = bear market",
+        "accept": [
+          "bull market",
+          "bullish"
+        ],
+        "near": [
+          "cash cow"
+        ]
+      },
+      {
+        "emoji": "🐮",
+        "w": "cash cow",
+        "ph": "/ˈkæʃ kaʊ/",
+        "pos": "n.",
+        "zh": "摇钱树，现金牛",
+        "ex": "Subscriptions are the company's cash cow.",
+        "tip": "营销/商业常用词",
+        "accept": [
+          "cash cow",
+          "money-maker"
+        ],
+        "near": [
+          "bull market"
+        ]
+      },
+      {
+        "emoji": "🐅",
+        "w": "paper tiger",
+        "ph": "/ˌpeɪpə ˈtaɪɡə/",
+        "pos": "n.",
+        "zh": "纸老虎",
+        "ex": "The new competitor turned out to be a paper tiger.",
+        "tip": "来自中文“纸老虎”",
+        "accept": [
+          "paper tiger"
+        ],
+        "near": [
+          "rat race"
+        ]
+      },
+      {
+        "emoji": "🐇",
+        "w": "rabbit hole",
+        "ph": "/ˈræbɪt həʊl/",
+        "pos": "n.",
+        "zh": "越陷越深的话题",
+        "ex": "I went down a TikTok rabbit hole last night.",
+        "tip": "go down a rabbit hole 刷着刷着停不下来",
+        "accept": [
+          "rabbit hole"
+        ],
+        "near": [
+          "monkey business"
+        ]
+      },
+      {
+        "emoji": "🐵",
+        "w": "monkey business",
+        "ph": "/ˈmʌŋki ˌbɪznəs/",
+        "pos": "n.",
+        "zh": "胡闹；猫腻",
+        "ex": "No monkey business while I'm away!",
+        "tip": "也指不正当的勾当",
+        "accept": [
+          "monkey business",
+          "funny business"
+        ],
+        "near": [
+          "rabbit hole"
+        ]
+      },
+      {
+        "emoji": "🐽",
+        "w": "pig out",
+        "ph": "/ˌpɪɡ ˈaʊt/",
+        "pos": "phr.",
+        "zh": "大吃大喝",
+        "ex": "We pigged out on leftover pav.",
+        "tip": "pig out on sth 狂吃某物",
+        "accept": [
+          "pig out",
+          "stuff yourself",
+          "binge"
+        ],
+        "near": [
+          "whale"
+        ]
+      },
+      {
+        "emoji": "🐳",
+        "w": "whale",
+        "ph": "/weɪl/",
+        "pos": "n.",
+        "zh": "鲸鱼；（游戏/赌场）大客户",
+        "ex": "Casinos roll out the red carpet for whales.",
+        "tip": "营销/游戏行业指花钱极多的用户",
+        "accept": [
+          "whale",
+          "high roller",
+          "big spender"
+        ],
+        "near": [
+          "cash cow"
+        ]
+      },
+      {
+        "emoji": "🙀",
+        "w": "scaredy-cat",
+        "ph": "/ˈskeədi kæt/",
+        "pos": "n.",
+        "zh": "胆小鬼",
+        "ex": "Don't be a scaredy-cat — jump in!",
+        "tip": "儿童/口语用语",
+        "accept": [
+          "scaredy-cat",
+          "chicken",
+          "wuss"
+        ],
+        "near": [
+          "copycat"
+        ]
+      },
+      {
+        "emoji": "😼",
+        "w": "copycat",
+        "ph": "/ˈkɒpikæt/",
+        "pos": "n./adj.",
+        "zh": "模仿者，抄袭者",
+        "ex": "The brand launched a copycat product.",
+        "tip": "copycat crime 模仿犯罪",
+        "accept": [
+          "copycat",
+          "imitator",
+          "knock-off"
+        ],
+        "near": [
+          "scaredy-cat"
+        ]
+      },
+      {
+        "emoji": "🦊",
+        "w": "sly",
+        "ph": "/slaɪ/",
+        "pos": "adj.",
+        "zh": "狡猾的",
+        "ex": "He's a sly negotiator.",
+        "tip": "as sly as a fox 像狐狸一样狡猾",
+        "accept": [
+          "sly",
+          "cunning",
+          "crafty"
+        ],
+        "near": [
+          "paper tiger"
+        ]
+      },
+      {
+        "emoji": "🐲",
+        "w": "dragon boat",
+        "ph": "/ˈdræɡən bəʊt/",
+        "pos": "n.",
+        "zh": "龙舟",
+        "ex": "Our team races dragon boats on Darling Harbour.",
+        "tip": "Dragon Boat Festival 端午节",
+        "accept": [
+          "dragon boat",
+          "dragon boat racing"
+        ],
+        "near": [
+          "paper tiger"
+        ]
+      }
+    ]
   }
 ]
