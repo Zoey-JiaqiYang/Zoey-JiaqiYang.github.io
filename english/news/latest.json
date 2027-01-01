@@ -1,264 +1,269 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T01:55:31+11:00",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T01:54:48+11:00",
   "items": [
     {
-      "category": "australia",
-      "title_en": "Around a million people welcome 2027 at Sydney Harbour despite the rain",
-      "title_zh": "冒雨也要看！约百万人涌向悉尼港，烟花迎接2027年",
-      "search_zh": "悉尼 跨年烟花 2027 悉尼港 约100万人 冒雨 晚上9点 午夜 4万个烟花效果 海港大桥 歌剧院",
-      "summary_en": "Around a million people gathered around Sydney Harbour on New Year's Eve to watch the city's famous fireworks welcome 2027. Many spectators braved intermittent rain while they waited for the shows to begin. The night featured two displays, a family-friendly show at 9pm and the main fireworks at midnight. More than 40,000 pyrotechnic effects were fired from the Sydney Harbour Bridge, the Opera House, barges and rooftops around the harbour.",
-      "summary_zh": "约100万人在跨年夜聚集在悉尼港周围，观看这座城市著名的烟花表演，迎接2027年。许多观众冒着时断时续的雨，等待表演开始。当晚共有两场烟花表演：晚上9点的家庭场，以及午夜的主场烟花。超过4万个烟花效果从悉尼海港大桥、悉尼歌剧院、驳船和海港周边的屋顶上燃放。",
-      "why_zh": "悉尼跨年烟花是全世界最早、最受关注的跨年活动之一，也是澳洲的一张城市名片。“brave（冒着、勇敢面对）”和“spectator（观众）”是描述大型活动时很常用的词。",
+      "category": "world",
+      "title_en": "The world welcomes 2027 with fireworks from Kiribati to New York",
+      "title_zh": "从基里巴斯到纽约：全世界接力放烟花，迎接2027年",
+      "search_zh": "2027 新年 全球庆祝 基里巴斯 奥克兰 天空塔 迪拜 哈利法塔 伦敦 泰晤士河 巴黎 凯旋门 纽约 时代广场 水晶球",
+      "summary_en": "People around the world welcomed 2027 with fireworks, music and street parties as midnight moved across the time zones. The Pacific nation of Kiribati was the first country to enter the new year, followed soon after by big displays in Auckland and Sydney. Later, fireworks lit up Dubai's Burj Khalifa, the River Thames in London and the Arc de Triomphe in Paris. The celebrations ended in New York, where huge crowds in Times Square watched the famous ball drop at midnight.",
+      "summary_zh": "随着午夜在各个时区依次到来，世界各地的人们用烟花、音乐和街头派对迎接2027年。太平洋岛国基里巴斯是第一个进入新年的国家，紧接着奥克兰和悉尼也上演了大型烟花表演。随后，烟花点亮了迪拜的哈利法塔、伦敦的泰晤士河和巴黎的凯旋门。庆祝活动最后来到纽约，时代广场上的大批人群在午夜观看了著名的水晶球降落。",
+      "why_zh": "跨年是全球同步的“超级话题”，看各国怎么庆祝也很有意思。“time zone（时区）”和“display（表演、展示）”是日常和新闻中都很实用的词。",
       "image": "",
       "image_credit": "",
-      "source": "ABC News; Central Western Daily (AAP); The Guardian; Daily Advertiser; Neos Kosmos; Head Topics",
-      "url": "https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430",
+      "source": "Al Jazeera; CBC News; Euronews; CBS News; Tovima; WTOP; ABC7 New York",
+      "url": "https://www.euronews.com/2027/01/01/europe-welcomes-2027-with-fireworks-grapes-and-hopes-for-peace",
       "vocab": [
         {
-          "word": "braved",
-          "phonetic": "/breɪvd/",
-          "pos": "v.",
-          "zh": "冒着（恶劣天气、危险等）；勇敢面对（brave的过去式）",
-          "example": "Many spectators braved intermittent rain while they waited for the shows to begin."
+          "word": "time zones",
+          "phonetic": "/ˈtaɪm zəʊnz/",
+          "pos": "n.",
+          "zh": "时区（time zone的复数）",
+          "example": "People around the world welcomed 2027 with fireworks, music and street parties as midnight moved across the time zones."
         },
         {
-          "word": "pyrotechnic",
-          "phonetic": "/ˌpaɪrəʊˈteknɪk/",
-          "pos": "adj.",
-          "zh": "烟花的；烟火的",
-          "example": "More than 40,000 pyrotechnic effects were fired from the Sydney Harbour Bridge, the Opera House, barges and rooftops around the harbour."
+          "word": "displays",
+          "phonetic": "/dɪˈspleɪz/",
+          "pos": "n.",
+          "zh": "（烟花等的）表演，展示（display的复数）",
+          "example": "The Pacific nation of Kiribati was the first country to enter the new year, followed soon after by big displays in Auckland and Sydney."
         }
       ],
       "explain": {
-        "one_liner": "下着雨也挡不住热情：约100万人在悉尼港看烟花，一起迎接2027年。",
+        "one_liner": "午夜像接力棒一样绕地球一圈：从太平洋小岛基里巴斯开始，到纽约时代广场结束，全世界一起迎来2027年。",
         "facts": [
           {
-            "icon": "👥",
-            "name": "约100万人",
-            "text": "跨年夜聚集在悉尼港周围看烟花。"
-          },
-          {
-            "icon": "🌧️",
-            "name": "时断时续的雨",
-            "text": "很多人冒着阵雨等待表演开始。"
-          },
-          {
-            "icon": "🕘",
-            "name": "两场表演",
-            "text": "晚上9点的家庭场，加上午夜的主场烟花。"
+            "icon": "🏝️",
+            "name": "基里巴斯",
+            "text": "太平洋岛国，第一个进入2027年的国家。"
           },
           {
             "icon": "🎆",
-            "name": "超过4万个烟花效果",
-            "text": "从海港大桥、歌剧院、驳船和周边屋顶燃放。"
+            "name": "奥克兰和悉尼",
+            "text": "紧随其后，上演大型烟花表演。"
+          },
+          {
+            "icon": "🏙️",
+            "name": "迪拜哈利法塔",
+            "text": "烟花点亮了这座著名的高楼。"
+          },
+          {
+            "icon": "🇪🇺",
+            "name": "伦敦和巴黎",
+            "text": "烟花分别照亮泰晤士河和凯旋门。"
+          },
+          {
+            "icon": "🗽",
+            "name": "纽约时代广场",
+            "text": "大批人群在午夜观看水晶球降落，为庆祝画上句号。"
           }
         ],
         "relations": [
           {
-            "a": "雨天",
-            "b": "观众",
-            "type": "bad",
-            "label": "天气不好，但没挡住人群"
+            "a": "时区",
+            "b": "跨年时间",
+            "type": "cause",
+            "label": "各地依次迎来午夜"
+          },
+          {
+            "a": "基里巴斯",
+            "b": "纽约",
+            "type": "neutral",
+            "label": "一个最早开始，一个最后收尾"
           },
           {
             "a": "烟花表演",
-            "b": "约100万观众",
-            "type": "cause",
-            "label": "吸引人群涌向悉尼港"
-          },
-          {
-            "a": "海港大桥和歌剧院",
-            "b": "烟花表演",
+            "b": "人群",
             "type": "good",
-            "label": "主要燃放地点"
+            "label": "吸引大批人一起庆祝"
           }
         ],
         "points": [
-          "约100万人在悉尼港迎接2027年。",
-          "很多观众冒着阵雨等待。",
-          "当晚有晚上9点和午夜两场烟花。",
-          "超过4万个烟花效果从海港大桥、歌剧院、驳船和屋顶燃放。"
+          "世界各地用烟花、音乐和街头派对迎接2027年。",
+          "基里巴斯第一个进入新年，奥克兰和悉尼紧随其后。",
+          "迪拜、伦敦、巴黎都有烟花表演。",
+          "纽约时代广场的水晶球降落为庆祝收尾。"
         ],
-        "relevance": "悉尼跨年烟花是全球直播的超级“城市广告”，很多品牌和旅游机构都会借势做营销。做市场的人可以留意：大型公共活动怎样带动人流、话题和消费，天气等意外因素又怎样影响活动体验和传播内容。",
+        "relevance": "跨年夜是全球品牌的“黄金广告时段”：城市地标、烟花直播和社交媒体话题会同时爆发。做营销的人可以留意不同城市怎样用地标和直播做城市形象宣传，这些都是节日营销的好案例。",
         "phrase": {
-          "en": "brave the rain",
-          "zh": "冒雨（做某事）"
+          "en": "ring in the new year",
+          "zh": "迎接新年"
         }
       }
     },
     {
       "category": "markets",
-      "title_en": "China's stock market ends 2026 with record trading but a yearly fall",
-      "title_zh": "A股2026年收官：全年成交561.76万亿创纪录，上证指数却全年下跌9.02%",
-      "search_zh": "A股 2026年 收官 全年成交 561.76万亿元 创纪录 日均成交2.32万亿元 上证指数 下跌9.02% 3610.97点 AI安全 网络安全",
-      "summary_en": "China's A-share stock market finished 2026 with record trading activity, even though the main index fell over the year. Total turnover for the year reached 561.76 trillion yuan, the highest on record, and average daily turnover of 2.32 trillion yuan was also a record. However, the Shanghai Composite Index lost 9.02% in 2026, closing the final session at 3,610.97 points. On the last trading day of the year, the index rose 0.76%, with AI security and cybersecurity stocks leading the gains.",
-      "summary_zh": "中国A股市场以创纪录的交易活跃度结束了2026年，尽管主要指数全年是下跌的。全年成交总额达到561.76万亿元，创历史新高，日均成交2.32万亿元也创下纪录。不过，上证指数2026年累计下跌9.02%，最后一个交易日收于3610.97点。在全年最后一个交易日，上证指数上涨0.76%，AI安全和网络安全板块领涨。",
-      "why_zh": "“成交创纪录、指数却下跌”是一个很有意思的反差，能帮助理解“交易热度”和“涨跌”不是一回事。“turnover（成交额）”和“session（交易时段/交易日）”是财经英语高频词。",
+      "title_en": "Wall Street ends 2026 with its smallest yearly gain since 2022",
+      "title_zh": "美股2026年收官：标普500全年涨约6%，是2022年以来最小年度涨幅",
+      "search_zh": "美股 2026年 收官 标普500 全年上涨约6% 7265.61点 2022年以来最小涨幅 连续四个交易日下跌 道指 纳指 人工智能 通胀",
+      "summary_en": "US stocks finished 2026 with modest gains after a bumpy year, even though they slipped on the final trading day. The S&P 500 fell 0.9% on 31 December to close at 7,265.61, its fourth losing session in a row. Over the whole year, the index rose about 6%, its smallest annual gain since 2022, while the Dow and the Nasdaq also ended the year higher. The market swung between strong rallies in artificial intelligence stocks and sharp drops as investors worried about inflation and rising bond yields.",
+      "summary_zh": "经历了起伏不定的一年后，美国股市以小幅上涨结束2026年，尽管在最后一个交易日出现下跌。标普500指数12月31日下跌0.9%，收于7265.61点，连续第四个交易日下跌。全年来看，该指数上涨约6%，是2022年以来最小的年度涨幅，道琼斯指数和纳斯达克指数全年也都收涨。这一年，市场在人工智能股票的强劲上涨和投资者担忧通胀及债券收益率上升引发的急跌之间来回摇摆。",
+      "why_zh": "美股是全球市场的“风向标”，会直接影响澳洲股市和大家的养老金（super）。“modest（不大的、适度的）”和“swing（摇摆、大幅波动）”是财经报道中的常用词。",
       "image": "",
       "image_credit": "",
-      "source": "21st Century Business Herald (21财经); Securities Times (证券时报·数据宝); 10jqka (同花顺财经); East Money (东方财富网); Guandian (觀點網); china.com; ad-hoc-news",
-      "url": "https://www.21jingji.com/article/20261231/herald/022b6ba471884f580a84e05387d97f94.html",
+      "source": "Associated Press (via Yahoo Finance); Yahoo Finance; CoinPaper; KuCoin News; Unbiased Headlines; Express Gazette",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-end-bumpy-2026-215406862.html",
       "vocab": [
         {
-          "word": "turnover",
-          "phonetic": "/ˈtɜːnəʊvə/",
-          "pos": "n.",
-          "zh": "成交额；营业额",
-          "example": "Total turnover for the year reached 561.76 trillion yuan, the highest on record, and average daily turnover of 2.32 trillion yuan was also a record."
+          "word": "modest",
+          "phonetic": "/ˈmɒdɪst/",
+          "pos": "adj.",
+          "zh": "不大的，适度的",
+          "example": "US stocks finished 2026 with modest gains after a bumpy year, even though they slipped on the final trading day."
         },
         {
-          "word": "session",
-          "phonetic": "/ˈseʃn/",
-          "pos": "n.",
-          "zh": "（股市的）交易时段，交易日",
-          "example": "However, the Shanghai Composite Index lost 9.02% in 2026, closing the final session at 3,610.97 points."
+          "word": "swung",
+          "phonetic": "/swʌŋ/",
+          "pos": "v.",
+          "zh": "摇摆，（大幅）波动（swing的过去式）",
+          "example": "The market swung between strong rallies in artificial intelligence stocks and sharp drops as investors worried about inflation and rising bond yields."
         }
       ],
       "explain": {
-        "one_liner": "2026年A股“很热闹但没涨”：全年成交额创历史新高，上证指数却全年跌了9.02%。",
+        "one_liner": "美股2026年“涨了，但涨得不多”：标普500全年涨约6%，是2022年以来最弱的一年，而且最后几天连跌。",
         "facts": [
           {
-            "icon": "💹",
-            "name": "全年成交561.76万亿元",
-            "text": "创历史新高。"
-          },
-          {
-            "icon": "📊",
-            "name": "日均成交2.32万亿元",
-            "text": "同样是历史最高水平。"
-          },
-          {
             "icon": "📉",
-            "name": "上证指数全年-9.02%",
-            "text": "最后一个交易日收于3610.97点。"
+            "name": "12月31日",
+            "text": "标普500下跌0.9%，收于7265.61点。"
           },
           {
-            "icon": "🔐",
-            "name": "收官日",
-            "text": "上证指数涨0.76%，AI安全和网络安全板块领涨。"
+            "icon": "🔁",
+            "name": "连跌四天",
+            "text": "年底最后一天是连续第四个下跌的交易日。"
+          },
+          {
+            "icon": "📈",
+            "name": "全年约+6%",
+            "text": "标普500的年度涨幅，是2022年以来最小。"
+          },
+          {
+            "icon": "🏦",
+            "name": "道指和纳指",
+            "text": "全年也都收涨。"
+          },
+          {
+            "icon": "🤖",
+            "name": "人工智能股",
+            "text": "强劲上涨，是这一年市场的重要推动力。"
           }
         ],
         "relations": [
           {
-            "a": "投资者交易",
-            "b": "成交额",
-            "type": "cause",
-            "label": "交易活跃，推高成交额"
-          },
-          {
-            "a": "上证指数",
-            "b": "2026年全年",
-            "type": "bad",
-            "label": "全年下跌9.02%"
-          },
-          {
-            "a": "AI安全和网络安全股",
-            "b": "收官日行情",
+            "a": "人工智能股",
+            "b": "美股",
             "type": "good",
-            "label": "领涨"
+            "label": "带动强劲上涨"
+          },
+          {
+            "a": "通胀和债券收益率上升",
+            "b": "美股",
+            "type": "bad",
+            "label": "引发投资者担忧和下跌"
+          },
+          {
+            "a": "标普500",
+            "b": "2026年全年",
+            "type": "neutral",
+            "label": "上涨约6%，涨幅较小"
           }
         ],
         "points": [
-          "A股2026年全年成交561.76万亿元，创纪录。",
-          "日均成交2.32万亿元，也是历史最高。",
-          "上证指数全年下跌9.02%，收于3610.97点。",
-          "最后一个交易日上涨0.76%，AI安全和网络安全股领涨。"
+          "标普500最后一个交易日跌0.9%，收于7265.61点。",
+          "全年上涨约6%，是2022年以来最小的年度涨幅。",
+          "道指和纳指全年也收涨。",
+          "AI股票上涨和通胀、债券收益率担忧让市场起伏很大。"
         ],
-        "relevance": "A股的冷热会影响中国投资者的财富感受和消费信心，也会影响到澳洲的华人客户和中国游客、留学生市场。做营销的人还能从“AI安全、网络安全领涨”看出哪些话题在中国最受关注。",
+        "relevance": "美股的走势会影响澳洲股市、澳元和大家的super收益，也会影响企业和消费者的信心，进而影响广告和营销预算。了解“AI热”和“通胀担忧”这些关键词，也有助于理解客户和品牌在新一年的投放态度。",
         "phrase": {
-          "en": "record trading activity",
-          "zh": "创纪录的交易活跃度"
+          "en": "a bumpy year",
+          "zh": "起伏不定的一年"
         }
       }
     },
     {
       "category": "china",
-      "title_en": "China sets a record with 99 space launches in 2026",
-      "title_zh": "99次！中国2026年航天发射创新高，三分之二是商业发射，2027年有望破百",
-      "search_zh": "国家航天局 2026年 航天发射 99次 创历史新高 商业航天 66次 海上发射11次 重复使用运载火箭 回收 单忠德 2027年 超过100次",
-      "summary_en": "China carried out 99 space launches in 2026, a new record for the country, according to the China National Space Administration. About two-thirds of them, 66 launches, were commercial missions, showing how quickly the private space sector is growing. The country also completed 11 launches from the sea, and reusable rockets were recovered both at sea and on land this year. The agency's head, Shan Zhongde, said the number of launches is expected to exceed 100 in 2027.",
-      "summary_zh": "据中国国家航天局消息，中国2026年共进行了99次航天发射，创下历史新高。其中约三分之二、即66次是商业航天发射，显示出商业航天发展之快。中国今年还完成了11次海上发射，可重复使用运载火箭今年实现了海上和陆地回收的双突破。国家航天局局长单忠德表示，预计2027年全年发射次数将超过100次。",
-      "why_zh": "商业航天是中国近年很热的新兴产业，“破百”这样的数字也很有话题性。“exceed（超过）”和“reusable（可重复使用的）”在科技和商业新闻里经常出现。",
+      "title_en": "China's New Year's Day box office passes 100 million yuan",
+      "title_zh": "元旦当天全国电影票房破亿！《复联5》《沙丘3》等影片领跑",
+      "search_zh": "2027年元旦 电影票房 破亿 灯塔专业版 1.85亿 复仇者联盟5 无名之辈：意义非凡 沙丘3",
+      "summary_en": "Cinemas across China had a busy start to 2027, with New Year's Day box office takings passing 100 million yuan by early afternoon. The figures came from the ticketing data platform Beacon, which tracks ticket sales in real time. By 9pm on 1 January, the day's total had reached about 185 million yuan. At that point, the Hollywood blockbuster Avengers: Doomsday led the daily chart, followed by the Chinese film Wu Ming Zhi Bei: Yi Yi Fei Fan and Dune: Part Three.",
+      "summary_zh": "中国各地影院迎来了2027年的热闹开局，元旦当天的电影票房在下午早些时候就突破了1亿元。这些数据来自实时追踪票房的票务数据平台灯塔专业版。截至1月1日晚上9点，当天票房总额已达到约1.85亿元。当时，好莱坞大片《复仇者联盟5：毁灭之日》位居单日票房榜首，国产电影《无名之辈：意义非凡》和《沙丘3》紧随其后。",
+      "why_zh": "元旦票房是观察中国节假日消费和观影热情的一个“小窗口”。“takings（收入、进账）”和“blockbuster（大片、卖座片）”是娱乐和商业新闻里的高频词。",
       "image": "",
       "image_credit": "",
-      "source": "China National Space Administration (国家航天局); Xinhua (新华网); The Paper (澎湃新闻); 21st Century Business Herald (21财经); SBS (Korea); Interesting Engineering",
-      "url": "https://www.news.cn/tech/20261229/64db235cfd6543c4be229d5543c43b4e/c.html",
+      "source": "The Paper (澎湃新闻); Jiemian (界面新闻); IT Home (IT之家); Sina Tech (新浪科技); ifeng (凤凰网); MyDrivers (快科技)",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34835501",
       "vocab": [
         {
-          "word": "reusable",
-          "phonetic": "/ˌriːˈjuːzəbl/",
-          "pos": "adj.",
-          "zh": "可重复使用的",
-          "example": "The country also completed 11 launches from the sea, and reusable rockets were recovered both at sea and on land this year."
+          "word": "takings",
+          "phonetic": "/ˈteɪkɪŋz/",
+          "pos": "n.",
+          "zh": "（商店、影院等的）收入，进账",
+          "example": "Cinemas across China had a busy start to 2027, with New Year's Day box office takings passing 100 million yuan by early afternoon."
         },
         {
-          "word": "exceed",
-          "phonetic": "/ɪkˈsiːd/",
-          "pos": "v.",
-          "zh": "超过，超出",
-          "example": "The agency's head, Shan Zhongde, said the number of launches is expected to exceed 100 in 2027."
+          "word": "blockbuster",
+          "phonetic": "/ˈblɒkbʌstə/",
+          "pos": "n.",
+          "zh": "大片；非常卖座的电影",
+          "example": "At that point, the Hollywood blockbuster Avengers: Doomsday led the daily chart, followed by the Chinese film Wu Ming Zhi Bei: Yi Yi Fei Fan and Dune: Part Three."
         }
       ],
       "explain": {
-        "one_liner": "中国2026年发射了99次火箭，创下纪录，其中三分之二是商业发射，明年目标是超过100次。",
+        "one_liner": "新年第一天，很多人选择去电影院：元旦当天全国票房下午就破了1亿元，晚上9点已到约1.85亿元。",
         "facts": [
           {
-            "icon": "🚀",
-            "name": "99次发射",
-            "text": "中国2026年航天发射次数，创历史新高。"
+            "icon": "🎬",
+            "name": "破1亿元",
+            "text": "元旦当天全国票房在下午早些时候突破1亿元。"
           },
           {
-            "icon": "🏢",
-            "name": "66次商业发射",
-            "text": "约占三分之二，商业航天发展很快。"
+            "icon": "📊",
+            "name": "灯塔专业版",
+            "text": "实时追踪票房的票务数据平台，数据来源。"
           },
           {
-            "icon": "🌊",
-            "name": "11次海上发射",
-            "text": "今年从海上完成的发射次数。"
+            "icon": "🕘",
+            "name": "约1.85亿元",
+            "text": "截至1月1日晚上9点的当天票房总额。"
           },
           {
-            "icon": "♻️",
-            "name": "可重复使用火箭",
-            "text": "今年实现了海上和陆地回收的双突破。"
-          },
-          {
-            "icon": "🎯",
-            "name": "2027年：超过100次",
-            "text": "国家航天局局长单忠德给出的预计。"
+            "icon": "🏆",
+            "name": "前三名",
+            "text": "《复仇者联盟5：毁灭之日》《无名之辈：意义非凡》《沙丘3》（晚上9点时）。"
           }
         ],
         "relations": [
           {
-            "a": "商业航天公司",
-            "b": "发射次数",
+            "a": "元旦假期",
+            "b": "电影票房",
             "type": "cause",
-            "label": "贡献约三分之二的发射"
+            "label": "假期带动观影人数"
           },
           {
-            "a": "国家航天局",
-            "b": "2027年发射计划",
+            "a": "好莱坞大片",
+            "b": "国产电影",
             "type": "neutral",
-            "label": "预计超过100次"
+            "label": "同台竞争，一起进入前三"
           },
           {
-            "a": "可重复使用火箭",
-            "b": "中国航天",
-            "type": "good",
-            "label": "实现海陆回收突破"
+            "a": "灯塔专业版",
+            "b": "票房数据",
+            "type": "neutral",
+            "label": "实时追踪和发布"
           }
         ],
         "points": [
-          "中国2026年航天发射99次，创历史新高。",
-          "其中66次是商业发射，约占三分之二。",
-          "完成11次海上发射，可重复使用火箭实现海上和陆地回收。",
-          "预计2027年发射次数超过100次。"
+          "元旦当天全国电影票房下午早些时候就破了1亿元。",
+          "数据来自票务数据平台灯塔专业版。",
+          "截至晚上9点，当天票房约1.85亿元。",
+          "《复联5》暂列第一，《无名之辈：意义非凡》和《沙丘3》紧随其后。"
         ],
-        "relevance": "商业航天正在变成一个新的“大生意”，相关品牌、科技公司和投资话题会越来越多。做营销的人可以关注“航天”这个题材在中国的热度，它常被用于科技品牌、联名和民族自豪感相关的传播。",
+        "relevance": "节假日票房是衡量中国消费热度的常用指标，也显示了哪些电影和题材最受欢迎。做营销的人可以关注电影IP带来的联名、广告和社交媒体话题机会，这些在澳洲华人市场同样有影响力。",
         "phrase": {
-          "en": "set a record",
-          "zh": "创下纪录"
+          "en": "a busy start to the year",
+          "zh": "新年的热闹开局"
         }
       }
     }
