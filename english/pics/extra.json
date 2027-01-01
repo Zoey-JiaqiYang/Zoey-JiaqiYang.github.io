@@ -15435,5 +15435,216 @@
         ]
       }
     ]
+  },
+  {
+    "id": "office-admin",
+    "added": "2027-01-02",
+    "name": "办公室文书",
+    "icon": "📁",
+    "prompt": "这个东西叫什么？",
+    "items": [
+      {
+        "emoji": "📁",
+        "w": "manila folder",
+        "ph": "/məˌnɪlə ˈfəʊldə/",
+        "pos": "n.",
+        "zh": "牛皮纸文件夹",
+        "ex": "The contracts are in the manila folder.",
+        "tip": "manila 读 ma-NIL-a",
+        "accept": [
+          "manila folder",
+          "folder",
+          "file folder"
+        ],
+        "near": [
+          "handbook"
+        ]
+      },
+      {
+        "emoji": "📄",
+        "w": "one-pager",
+        "ph": "/ˌwʌn ˈpeɪdʒə/",
+        "pos": "n.",
+        "zh": "一页纸简报",
+        "ex": "Can you send me a one-pager on the campaign?",
+        "tip": "营销/咨询常用：一页纸讲清楚",
+        "accept": [
+          "one-pager",
+          "one-page summary",
+          "brief"
+        ],
+        "near": [
+          "handbook"
+        ]
+      },
+      {
+        "emoji": "📇",
+        "w": "contact list",
+        "ph": "/ˈkɒntækt lɪst/",
+        "pos": "n.",
+        "zh": "联系人名单",
+        "ex": "Add her to the client contact list.",
+        "tip": "Rolodex 老式名片架",
+        "accept": [
+          "contact list",
+          "contacts",
+          "Rolodex"
+        ],
+        "near": [
+          "junk mail"
+        ]
+      },
+      {
+        "emoji": "📔",
+        "w": "diary",
+        "ph": "/ˈdaɪəri/",
+        "pos": "n.",
+        "zh": "日程本；日记",
+        "ex": "Let me check my diary for Tuesday.",
+        "tip": "澳/英 diary = 日程；美国多说 calendar/planner",
+        "accept": [
+          "diary",
+          "planner",
+          "calendar"
+        ],
+        "near": [
+          "handbook"
+        ]
+      },
+      {
+        "emoji": "📘",
+        "w": "handbook",
+        "ph": "/ˈhændbʊk/",
+        "pos": "n.",
+        "zh": "手册",
+        "ex": "Read the staff handbook before you start.",
+        "tip": "manual 说明书",
+        "accept": [
+          "handbook",
+          "manual",
+          "guide"
+        ],
+        "near": [
+          "one-pager"
+        ]
+      },
+      {
+        "emoji": "📨",
+        "w": "unread",
+        "ph": "/ʌnˈred/",
+        "pos": "adj.",
+        "zh": "未读的",
+        "ex": "I have 200 unread emails after leave.",
+        "tip": "mark as unread 标为未读",
+        "accept": [
+          "unread",
+          "unread emails"
+        ],
+        "near": [
+          "inbox zero"
+        ]
+      },
+      {
+        "emoji": "📭",
+        "w": "inbox zero",
+        "ph": "/ˌɪnbɒks ˈzɪərəʊ/",
+        "pos": "n.",
+        "zh": "清空收件箱",
+        "ex": "I finally hit inbox zero!",
+        "tip": "职场梗：把邮件全处理完",
+        "accept": [
+          "inbox zero",
+          "empty inbox"
+        ],
+        "near": [
+          "unread"
+        ]
+      },
+      {
+        "emoji": "📫",
+        "w": "junk mail",
+        "ph": "/ˈdʒʌŋk meɪl/",
+        "pos": "n.",
+        "zh": "垃圾信件/广告传单",
+        "ex": "Put a 'No junk mail' sign on your letterbox.",
+        "tip": "澳洲信箱常贴 No junk mail",
+        "accept": [
+          "junk mail",
+          "spam",
+          "flyers"
+        ],
+        "near": [
+          "unread"
+        ]
+      },
+      {
+        "emoji": "📩",
+        "w": "forward",
+        "ph": "/ˈfɔːwəd/",
+        "pos": "v.",
+        "zh": "转发",
+        "ex": "Can you forward me that email?",
+        "tip": "FW: 邮件标题里的“转发”",
+        "accept": [
+          "forward",
+          "fwd",
+          "fw"
+        ],
+        "near": [
+          "unread"
+        ]
+      },
+      {
+        "emoji": "🔏",
+        "w": "confidential",
+        "ph": "/ˌkɒnfɪˈdenʃl/",
+        "pos": "adj.",
+        "zh": "机密的",
+        "ex": "This report is strictly confidential.",
+        "tip": "NDA 保密协议",
+        "accept": [
+          "confidential",
+          "private",
+          "classified"
+        ],
+        "near": [
+          "top priority"
+        ]
+      },
+      {
+        "emoji": "🔝",
+        "w": "top priority",
+        "ph": "/ˌtɒp praɪˈɒrəti/",
+        "pos": "n.",
+        "zh": "头等大事",
+        "ex": "Fixing the website is our top priority.",
+        "tip": "prioritise 澳/英拼写（美 prioritize）",
+        "accept": [
+          "top priority",
+          "number one priority",
+          "high priority"
+        ],
+        "near": [
+          "confidential"
+        ]
+      },
+      {
+        "emoji": "🔎",
+        "w": "zoom in",
+        "ph": "/ˌzuːm ˈɪn/",
+        "pos": "phr.",
+        "zh": "放大；聚焦",
+        "ex": "Let's zoom in on the Q3 numbers.",
+        "tip": "反义 zoom out 看大局",
+        "accept": [
+          "zoom in",
+          "drill down",
+          "focus on"
+        ],
+        "near": [
+          "top priority"
+        ]
+      }
+    ]
   }
 ]
